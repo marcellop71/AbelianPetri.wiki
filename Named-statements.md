@@ -13,35 +13,28 @@ published as a CA open point (`OpenPoints.lean`).
 
 ### Named statement (The canonical sequence)
 
-For $`K`$ canonical, the map $`\iota \colon H^0(A)^\vee \otimes \mathcal{O}_X \to E_{C,A}`$ dual to
-$`E^\vee \subset H^0(A) \otimes \mathcal{O}_X`$ is injective, its cokernel is $`i_*N`$ for a line
-bundle $`N`$ on $`C`$ of degree $`\deg K_C - \deg A`$ (all [proved](Results#cs)). The statement: there
-are maps $`\varphi_k \colon N \to L|_C`$, one for each section $`s_k`$ of $`A`$, not all zero, such that
-$`\sum_k v_k \varphi_k = 0`$ for every local section $`v`$ of $`E^\vee`$. Then $`A \cong L|_C \otimes N^{-1}`$
-by equal degrees, so $`N \cong A^\vee \otimes K_C`$ and $`0 \to \mathcal{O}_X^h \to E_{C,A} \to i_*(A^\vee \otimes K_C) \to 0`$ is exact (classically, $`\mathcal{E}xt^1(i_*A, \mathcal{O}_X) \cong i_*(A^\vee \otimes K_C)`$, p. 8, §3).
+For $`K`$ canonical, the map $`\iota \colon H^0(A)^\vee \otimes \mathcal{O}_X \to E_{C,A}`$ is
+injective with cokernel $`i_*N`$, $`N`$ a line bundle on $`C`$ of degree $`\deg K_C - \deg A`$, and maps
+$`\varphi_k \colon N \to L|_C`$, one for each section of $`A`$, not all zero, satisfy the relation of
+$`E^\vee`$ on every stalk (all [proved](Results#cs)). The statement is general: for a closed
+immersion $`i`$, $`N`$ invertible and maps $`\varphi_k \colon N \to M`$, a relation
+$`\sum_k v_k \varphi_k = 0`$ that holds on stalks holds for the map
+$`\mathcal{O}^h \to i_*(M \otimes N^{-1})`$. Then $`A \cong L|_C \otimes N^{-1}`$, so $`N \cong A^\vee \otimes K_C`$ and $`0 \to \mathcal{O}_X^h \to E_{C,A} \to i_*(A^\vee \otimes K_C) \to 0`$ is exact.
 
 > **Named statement**, not yet proved.
->
-> CA: `OpenTwistFamily`: `9gyBrf7XaJt1bmrZTjFtcSkRxLihEgWzTu9DMvkULWZi` (open)
 
-<details><summary>Lean: <code>AbelianPetri.TwistFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/CokernelTwist.lean#L229">CokernelTwist.lean:229</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.StalkTwistRelation</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/TwistFamilyProof.lean#L315">TwistFamilyProof.lean:315</a>)</summary>
 
 ```lean
-def TwistFamily (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
-    (L : X.left.Modules) [Stacks.Ample.IsInvertibleModule X.left L] : Prop :=
-  ∀ (t : Γ(L, ⊤)) [IsProper (curveOf X L t)] [Smooth (curveOf X L t)] [IsCurve ℂ (curveOf X L t)]
-    [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
-    (D K : ClosedPoint (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme →₀ ℤ)
-    (s : Fin (h0 (curveOf X L t) D) → (pushedLineBundle L t D).sections),
-    IsCanonicalDivisor (curveOf X L t) K → IsBasePointFree (curveOf X L t) D →
-    IsLMData L t D s →
-    ∀ (N : (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.Modules)
-      [SheafOfModules.IsInvertible
-        (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.presheaf
-        (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.ringCatSheaf.2 N],
-      Nonempty ((Scheme.Modules.pushforward (curveι L t)).obj N ≅ cokernel (lmIota _ s)) →
-    ∃ (φ : Fin (h0 (curveOf X L t) D) → (N ⟶ (Scheme.Modules.pullback (curveι L t)).obj L)),
-      (∃ k, φ k ≠ 0) ∧ kernel.ι (evalMapX s) ≫ twistFamilyMap (curveι L t) φ = 0
+def StalkTwistRelation : Prop :=
+  ∀ {Y C : Scheme.{0}} (i : C ⟶ Y) [IsClosedImmersion i] (N M : C.Modules)
+    [SheafOfModules.IsInvertible C.presheaf C.ringCatSheaf.2 N] {h : ℕ} (φ : Fin h → (N ⟶ M))
+    (F E : Y.Modules) (g : F ⟶ trivialSheaf Y h) (π : E ⟶ (Scheme.Modules.pushforward i).obj N),
+    Epi π →
+    (∀ (y : Y) (v : modStalk F y) (ψ : modStalk E y),
+      ∑ k, coordK y k (stalkHom g y v) •
+        stalkHom (π ≫ (Scheme.Modules.pushforward i).map (φ k)) y ψ = 0) →
+    g ≫ twistFamilyMap i φ = 0
 ```
 
 </details>
@@ -73,7 +66,7 @@ effective Cartier divisor on $`C_1`$.
 >
 > CA: `OpenCurveCut`: `AahA5nruk6DUd5sU1sBEVT4AJwjV65rap8cEuVjtCj4k` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CurveCut</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/Koszul.lean#L67">Koszul.lean:67</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CurveCut</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/Koszul.lean#L67">Koszul.lean:67</a>)</summary>
 
 ```lean
 def CurveCut (hd : topologicalKrullDim X.left ≤ ((2 : ℕ) : WithBot ℕ∞)) : Prop :=
@@ -102,7 +95,7 @@ $`\chi(\mathrm{pr}_1^* L \otimes \mathrm{pr}_2^* L^\vee) = \chi(L)\,\chi(L^\vee)
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ChiProduct</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/KLRiemannRoch.lean#L44">KLRiemannRoch.lean:44</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiProduct</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/KLRiemannRoch.lean#L44">KLRiemannRoch.lean:44</a>)</summary>
 
 ```lean
 def ChiProduct : Prop :=
@@ -120,7 +113,7 @@ $`i = 2`$, with length one at each point.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
 
 ```lean
 def ChiKernelLe : Prop := chi (X ⊗ X) (mumfordBundle X L) ≤ Nat.card (kernelSet X L)
@@ -140,7 +133,7 @@ extension $`A_\varepsilon`$ along $`V(t + \varepsilon u)`$ with $`h^0(A_\varepsi
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsPiecesWithTangentBounds</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/SardBaseChange.lean#L364">SardBaseChange.lean:364</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsPiecesWithTangentBounds</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/SardBaseChange.lean#L364">SardBaseChange.lean:364</a>)</summary>
 
 ```lean
 def ExistsPiecesWithTangentBounds : Prop :=
@@ -160,7 +153,7 @@ statement, $`A`$ extends with all its sections.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.H0EpsUpperBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/SardBaseChange.lean#L297">SardBaseChange.lean:297</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.H0EpsUpperBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/SardBaseChange.lean#L297">SardBaseChange.lean:297</a>)</summary>
 
 ```lean
 def H0EpsUpperBound : Prop :=
@@ -189,7 +182,7 @@ If $`V(a + \varepsilon w)`$ is a first-order deformation of $`C_t`$, then $`V(a)
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ZeroSchemeClosedFibre</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/SardBaseChange.lean#L237">SardBaseChange.lean:237</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ZeroSchemeClosedFibre</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/SardBaseChange.lean#L237">SardBaseChange.lean:237</a>)</summary>
 
 ```lean
 def ZeroSchemeClosedFibre : Prop :=
@@ -216,7 +209,7 @@ unit.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.SameZeroSchemeUnit</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/SardBaseChange.lean#L252">SardBaseChange.lean:252</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.SameZeroSchemeUnit</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/SardBaseChange.lean#L252">SardBaseChange.lean:252</a>)</summary>
 
 ```lean
 def SameZeroSchemeUnit : Prop :=
@@ -244,7 +237,7 @@ where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Se
 >
 > CA: `OpenPareschi18Split`: `9ezQq85SPTgUxXWLAuZWrFtDSP4chu9kHKibJQWQunm9` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
 
 ```lean
 def Pareschi18Split (n : ℕ) : Prop :=
@@ -266,4 +259,4 @@ def Pareschi18Split (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@c973b1a3](https://github.com/marcellop71/AbelianPetri/tree/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@42fae25f](https://github.com/marcellop71/AbelianPetri/tree/42fae25f96663c3095fca9e4c934fda0e93878ed) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

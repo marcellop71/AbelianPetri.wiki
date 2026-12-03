@@ -23,9 +23,9 @@ In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic
 
 > **Proved from** the named statements [The canonical sequence](Named-statements#cs), [The cut on a curve](Named-statements#len), [Closed fibre](Named-statements#lin), [Same zero scheme](Named-statements#unit), [Sections over $`\mathbb{C}[\varepsilon]`$](Named-statements#heps), [Prop. 1.8 [Pareschi]](Named-statements#par).
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `5FL9ume7nDrhPHfDzJUBe3RssZeFsvVZUQHRXij4n2Sr` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `GyhmZA9RX3Ef3XFu9zbAz9GsM3oM8Lfu1PBgw5xfrd5z` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,13 +50,13 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/OpenPoints.lean#L664">OpenPoints.lean:664</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/OpenPoints.lean#L677">OpenPoints.lean:677</a>)</summary>
 
 ```lean
-theorem mainTheorem_of_openPoints (hc : OpenTwistFamily) (hcut : OpenCurveCut)
-    (hkun : OpenKLChiProduct) (hler : OpenKLChiKernelLe) (hF : Sard.ZeroSchemeClosedFibre)
-    (hU : Sard.SameZeroSchemeUnit) (hE : Sard.H0EpsUpperBound) (hB : OpenPiecesWithTangentBounds)
-    (hp : OpenPareschi18Split) : MainTheorem
+theorem mainTheorem_of_openPoints (hst : CanSeq.TwistFam.StalkTwistRelation)
+    (hcut : OpenCurveCut) (hkun : OpenKLChiProduct) (hler : OpenKLChiKernelLe)
+    (hF : Sard.ZeroSchemeClosedFibre) (hU : Sard.SameZeroSchemeUnit) (hE : Sard.H0EpsUpperBound)
+    (hB : OpenPiecesWithTangentBounds) (hp : OpenPareschi18Split) : MainTheorem
 ```
 
 </details>
@@ -96,4 +96,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@c973b1a3](https://github.com/marcellop71/AbelianPetri/tree/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@42fae25f](https://github.com/marcellop71/AbelianPetri/tree/42fae25f96663c3095fca9e4c934fda0e93878ed) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
