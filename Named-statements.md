@@ -39,38 +39,12 @@ $`K(L)`$, which is closed and finite (all [proved](Results#bert)); $`\chi(M) \le
 each stalk has length one. What is left:
 
 The reducedness of $`K(L)`$ (the maximal ideal of $`\mathcal{O}_{X,x}`$ kills the stalk of
-$`R^2 \mathrm{pr}_{1*} M`$ at each $`x \in K(L)`$) is [proved](Results#kl) from its first-order points:
-along a non-constant $`b : \operatorname{Spec} \mathbb{C}[\varepsilon] \to X`$ through $`x`$ with
-$`R^2`$ of length 2, the Mumford bundle is trivial (top-degree Serre duality on $`X[\varepsilon]`$ with
-$`\omega_X \cong \mathcal{O}_X`$), so $`d\varphi_L`$ kills the tangent vector of $`b`$, and
-$`T_0 K(L) = 0`$ (Cartier) makes $`b`$ constant. What is left:
-
-<a id="kl"></a>
-
-### Named statement (First-order points of $`K(L)`$)
-
-If the stalk of $`R^2 \mathrm{pr}_{1*} M`$ at $`x \in K(L)`$ is not killed by the maximal ideal, there is
-a non-constant $`\mathbb{C}[\varepsilon]`$-point of $`X`$ through $`x`$ along which $`R^2`$ has length 2.
-(The algebra, a surjection of the Artinian stalk onto $`\mathbb{C}[\varepsilon]`$ killing the
-annihilator, is proved; the point of $`X`$ is what is left.)
-
-> **Named statement**, not yet proved.
->
-> CA: `OpenDualPointOfNonReduced`: `E6nFL53675xSSyWb5aq7Nmm2UgTQUae9i2SmFfMqDb8j` (open)
-
-<details><summary>Lean: <code>AbelianPetri.DualPointOfNonReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0d43b1e2e5d9993c4bedab57b0f8384e28cbc74a/AbelianPetri/KLReduced.lean#L393">KLReduced.lean:393</a>)</summary>
-
-```lean
-def DualPointOfNonReduced : Prop :=
-  ¬ MumfordRTwoStalkReduced X L →
-    ∃ a ∈ kernelSet X L, ∃ (b : Spec (.of (DualNumber ℂ)) ⟶ X.left)
-      (hb : b ≫ X.hom = dualStructure), dualClosedPoint ≫ b = a.left ∧
-      b ≠ dualStructure ≫ a.left ∧
-      Module.length Γ(Spec (.of (DualNumber ℂ)), ⊤)
-        Γ((Scheme.Modules.pullback b).obj (R2 X L), ⊤) = 2
-```
-
-</details>
+$`R^2 \mathrm{pr}_{1*} M`$ at each $`x \in K(L)`$) is [proved](Results#kl). If a stalk is not killed,
+the Artinian stalk maps onto $`\mathbb{C}[\varepsilon]`$ killing the annihilator (Nakayama), which
+gives a non-constant $`b : \operatorname{Spec} \mathbb{C}[\varepsilon] \to X`$ through $`x`$ along which
+$`R^2`$ has length 2. Along such a point the Mumford bundle is trivial (top-degree Serre duality on
+$`X[\varepsilon]`$ with $`\omega_X \cong \mathcal{O}_X`$), so $`d\varphi_L`$ kills the tangent vector of $`b`$,
+and $`T_0 K(L) = 0`$ (Cartier) makes $`b`$ constant.
 
 Over $`\mathbb{A}^n = H^0(L)`$ the universal curve $`V(\sum x_i b_i) \subset X \times \mathbb{A}^n`$ is
 defined; restricted along $`c + \varepsilon u`$ it is $`V(t + \varepsilon u)`$, and a line bundle on a
@@ -87,7 +61,7 @@ restriction to each curve $`C_c`$ at a point $`(c, D)`$ is $`\mathcal{O}(D)`$.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0d43b1e2e5d9993c4bedab57b0f8384e28cbc74a/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0851d19887958a0bccbca6a43407ec36185601fe/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
 
 ```lean
 def ExistsBNStratumPoincare : Prop :=
@@ -116,7 +90,7 @@ on every affine chart.
 >
 > CA: `OpenPetriClosedOnStratum`: `C24oJV8JcSBGFXV3rgoQTn9u7puUhHffcp43w5Q9ar37` (open)
 
-<details><summary>Lean: <code>AbelianPetri.PetriClosedOnStratum</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0d43b1e2e5d9993c4bedab57b0f8384e28cbc74a/AbelianPetri/BNStrata.lean#L928">BNStrata.lean:928</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.PetriClosedOnStratum</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0851d19887958a0bccbca6a43407ec36185601fe/AbelianPetri/BNStrata.lean#L928">BNStrata.lean:928</a>)</summary>
 
 ```lean
 def PetriClosedOnStratum : Prop :=
@@ -135,44 +109,13 @@ $`a + \varepsilon w`$ (flat base change, [proved](Results#l110)). Every deformat
 of the form $`V(t + \varepsilon u)`$ ([proved](Results#l110): zero schemes commute with restriction to the closed
 fibre, and two sections with the same zero scheme differ by a unit).
 
-The independence of the translations modulo the restrictions is [proved](Results#l110): the normal
-section of a translation is linear in the tangent vector, and $`T_0K(L) = 0`$ (Cartier, through a
-finite group scheme at the origin). What is left is the vanishing:
-
-<a id="par"></a>
-
-### Named statement (Prop. 1.8 [Pareschi])
-
-Two families of first-order deformations of $`C = V(t)`$ in $`X`$ are built: $`V(t + \varepsilon s)`$
-for $`s \in H^0(L)`$ (flat over $`\mathbb{C}[\varepsilon]`$ with closed fibre $`C`$), with normal
-section $`s|_C`$, and the translation $`c \mapsto c + \varepsilon\xi`$ by a tangent vector $`\xi`$ of
-$`X`$ at the origin. The restrictions $`s|_C`$ have codimension at most 2 in $`H^0(N_C)`$
-([proved](Results#l110)). The statement: there is a normal map $`n_T`$ of the translations whose
-images span 2 dimensions modulo the restrictions, and if $`A`$ extends with all its sections along
-the deformation with normal section $`u`$, then $`\nu(u)`$ vanishes on the image of $`\delta(C, A)`$,
-where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Serre duality.
-
-> **Named statement**, not yet proved.
->
-> CA: `OpenPareschi18Vanishing`: `BTBV5vofPHCeuHsqE82rmWU84YTr7cLvN6FACh2RgBan` (open)
-
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Vanishing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0d43b1e2e5d9993c4bedab57b0f8384e28cbc74a/AbelianPetri/PareschiSplit.lean#L167">PareschiSplit.lean:167</a>)</summary>
-
-```lean
-def Pareschi18Vanishing (n : ℕ) (nT : ∀ t : Γ(L, ⊤), TangentVector X → H0N L t) : Prop :=
-  ∀ (t : Γ(L, ⊤)) [IsProper (curveOf X L t)] [Smooth (curveOf X L t)] [IsCurve ℂ (curveOf X L t)]
-    [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
-    (D K : ClosedPoint (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme →₀ ℤ),
-    IsCanonicalDivisor (curveOf X L t) K → IsBasePointFree (curveOf X L t) D →
-    2 ≤ h0 (curveOf X L t) D → divDeg D < n →
-    ∀ s, IsLMData L t D s →
-    t ≠ 0 ∧ ∃ (c : Costruzione L t D K s) (d : cohomologyOverField ℂ (curveOf X L t) c.S.X₃ 0 ⟶
-        cohomologyOverField ℂ (curveOf X L t) c.S.X₁ 1) (α : normalBundle L t ≅ omegaC L t),
-      Function.Exact (cohomologyOverFieldMap ℂ (curveOf X L t) c.S.g 0) d ∧
-      LinearVanishing c d α ∧ TranslationVanishing c d α (nT t)
-```
-
-</details>
+Pareschi's Prop 1.8 is [proved](Results#l110). Along $`V(t + \varepsilon s)`$ and along the
+translation $`c \mapsto c + \varepsilon\xi`$, if $`A`$ extends with all its sections then
+$`\nu(u)`$ vanishes on the image of $`\delta(C, A)`$, where $`u`$ is the normal section and
+$`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Serre duality: the restriction
+of $`A`$ to the first-order curve splits ($`\varepsilon`$-sequences, the projection formula, the twist of
+a translation by $`\varepsilon`$ times its normal section). The normal sections of the translations are
+independent modulo $`H^0(L)|_C`$ ($`T_0K(L) = 0`$).
 
 ---
-*Generated from [AbelianPetri@0d43b1e2](https://github.com/marcellop71/AbelianPetri/tree/0d43b1e2e5d9993c4bedab57b0f8384e28cbc74a) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@0851d198](https://github.com/marcellop71/AbelianPetri/tree/0851d19887958a0bccbca6a43407ec36185601fe) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

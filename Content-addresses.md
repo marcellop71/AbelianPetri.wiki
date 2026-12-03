@@ -8,15 +8,16 @@ without coordinating.
 
 `lake build` writes the project's registry to `registry/`: for each published declaration its
 statement id, its statement as a unit anyone can re-hash without Lean, and its status. The
-theorem, `mainTheorem_of_openPoints`, is recorded as **conditional** on the named statements left (3 at present),
+theorem, `mainTheorem_of_petriClosed`, is recorded as **conditional** on the named statement left (1 at present),
 each closed over the setting as an **open point**. When one of them is proved, here or in another
 project stating it over the same definitions, the status follows from the ids alone.
 
 | declaration | status | statement id |
 |---|---|---|
 | `CanSeq.TwistFam.twistFamily_of_stalkTwistRelation` | conditional on 1 open points | `CFYoLAEQFLZxDJrXvdfdT7zi2jo9VQ4EpoigL4mqvey6` |
-| `mainTheoremFull_of_openPoints` | conditional on 3 open points | `FE3KvpMa5Px2hQWcmZgzNBiwXVTGMha6kdaZVMMUuME` |
-| [Paris 2000](Home#main) | conditional on 3 open points | `2x6wva7P9HN7WV2bJo3yjV2ijXmEeWt529fAqk4fF2vD` |
+| `mainTheoremFull_of_openPoints` | conditional on 2 open points | `96YGXh8kNfx5hchgR3gLk69NJ98TY789J7nMWRwJ7KWL` |
+| `mainTheoremFull_of_petriClosed` | conditional on 1 open points | `97Fzy37RhdHEnrUEjybhstq4pptMPrCq8PzZixabvw6S` |
+| `mainTheorem_of_openPoints` | conditional on 2 open points | `GxiEpQM5piuG4jHYP1DQwHT9X9FUsz6bBkjdZu1U5q2q` |
 | `mainTheorem_of_openPoints_baseLocus` | conditional on 7 open points | `4wg3yz6yyN9nw1Qzqnytzsv1Qim7EAgcCe6Jh7DE9tws` |
 | `mainTheorem_of_openPoints_bertini` | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
@@ -28,6 +29,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_cokernel` | conditional on 4 open points | `imPymc4ex7Sze7WAq3rrgvFK6abiCoDmfEncmRR2qU1` |
 | `mainTheorem_of_openPoints_curveCut` | conditional on 8 open points | `hX7MpWN8aXvSKiFiZjiLM4i7xgixtTUeP8xuqqGWfot` |
 | `mainTheorem_of_openPoints_deformations` | conditional on 4 open points | `HqMV2Tnasa3DEyvSHq2JLtSU99rukipbXe1KR1Kbg9WC` |
+| `mainTheorem_of_openPoints_dualPetriVan` | conditional on 3 open points | `2x6wva7P9HN7WV2bJo3yjV2ijXmEeWt529fAqk4fF2vD` |
 | `mainTheorem_of_openPoints_family` | conditional on 6 open points | `6eichW3mE9G9dgBxXX3RLsUyEDHUFvy2WZ3Ni7pE5VK2` |
 | `mainTheorem_of_openPoints_five` | conditional on 5 open points | `BxWPuVY7Cf3awE7Z3FTjzw7QgwrFmyJmSEKCop7p8uuL` |
 | `mainTheorem_of_openPoints_grauert` | conditional on 4 open points | `5Q9iFfGWNZbWZW53VoJ4HsErZm317aVF6S3jAbbDfMxN` |
@@ -51,16 +53,13 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_twoTerm` | conditional on 4 open points | `ELQwzhMQV2wwW6gu9M2wgKGYiBwxtfvK7A6jbSUiUy4V` |
 | `mainTheorem_of_openPoints_univ` | conditional on 5 open points | `8AEYvMw33DbFeHfXN7TEQKcZWKMQJQ3jAtFThjZhPBKN` |
 | `mainTheorem_of_openPoints_zeroScheme` | conditional on 9 open points | `GyhmZA9RX3Ef3XFu9zbAz9GsM3oM8Lfu1PBgw5xfrd5z` |
+| [Paris 2000](Home#main) | conditional on 1 open points | `3XxWTS7jo5djeUwvNjgG29df8o7TJMYmboCitnrR7fCF` |
 | `openBNStratumPoincare_of_petri` | conditional on 1 open points | `7qdpgh6QNuPmWgnpXnXs8QcU9LsNh9ydkUdjaszKH8Wf` |
 | `openBNStratumPoincare_of_split` | conditional on 2 open points | `3MkigfUU6HJfh6ARNqm4HrEajPyV2gpQw9R1NJdR38iZ` |
 | `openBaseLengthBound_of` | conditional on 3 open points | `4BD6p7jCc2Uh22sPdFNQGHxzceZZEXfcysVqQ3iSb5A1` |
 | `openCanonicalMap_of` | conditional on 2 open points | `5wG4YdVM6psze7JWNcroWWUWhVovksUSugkPpTrsBqdd` |
-| `openKLChiKernelLe_of_reduced` | conditional on 1 open points | `CVwinmGJ1ACPMdrmrwQkACgEEBZHiCrM9ZbxsQatNkze` |
-| `openKLChiKernelLe_of_seesaw` | conditional on 1 open points | `FEFeyxYi4PxyPdUYEd7bXEWGQ44W1sdpcfLhvNWjVW1Q` |
 | `openKLOrderChiLower_of_kunneth_le` | conditional on 2 open points | `6rby4PBTTEuGYqZ9XHQsmptjMfftopaURHhU3mvi982i` |
-| [Bertini in characteristic 0](Results#bert) | conditional on 1 open points | `FxJz5RgGAgibKZbCF7EBb1bjvYW1iHvPzZMozM58DKRN` |
 | `openKLTranslations_of` | conditional on 2 open points | `8ju78iYAZ6SbbfpFZ4k1UnqfhyFABcvSNvGtQHNPRMoN` |
-| `openPareschi18Split_of_vanishing` | conditional on 1 open points | `By5Nv2RFXXyKiR5f9XS8ajsvafnFm541Ji2zmDD2DJM6` |
 | `openProp315_of` | conditional on 2 open points | `FpGCB19N3TfZ7cg22w4JAQgnxQtyEc5N9RC8uDNJWD2K` |
 | `CanSeq.TwistFam.StalkTwistRelation` | open | `DGEQZZQfuTMTqVk3sLBFkQEzpPRcuJcJDmNeFsxMid4C` |
 | `OpenBNStratumFamily` | open | `5wLzaAmHmpRmbXCJBKDLKmj9BYiT8qFcc7zbwTQoiVtu` |
@@ -75,7 +74,6 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenCokernelClassInv` | open | `2Grzq1UqceQYscPKJupDt5F9EipUtGPgVAw2B3RFpfeV` |
 | `OpenCokernelOnCurve` | open | `BErxECd1XUEGBJ4ZhDA9VbBDgFCwgjBWNMBvpR3AgszW` |
 | `OpenCokernelPairing` | open | `BzMTs2vLJJBYAXALhFEyqyWJ1e5xY8adRwnvPVsy9EML` |
-| `OpenDualPointOfNonReduced` | open | `E6nFL53675xSSyWb5aq7Nmm2UgTQUae9i2SmFfMqDb8j` |
 | `OpenExistsBNFamily` | open | `51UG54oPrdAHfCfGoGWoMgBMEimrAMCcC9CCgv3rXDY8` |
 | `OpenExistsBNPieces` | open | `FNvhMZhGPJz2w4mFHdEzJw2RCqVnk3b68GxKLm6sn67A` |
 | `OpenExistsPiecesWithTangents` | open | `7fuDYV2oQJyZA885Aru7XBRx5qUnrVSzx4kbvDeMq2Zg` |
@@ -84,7 +82,6 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenKLChiKernelLe` | open | `A1poByuYb4HeGAgBKKjPCnib6EptweQaYtCKck591ioe` |
 | `OpenKLOrderChi` | open | `22CZRn3ikwsBSG7KQhQGfgKHwoxvFuyqY4PbzxBtpKGT` |
 | `OpenKLOrderChiLower` | open | `411goJj92xS5fQ7j4o3HDJUXSnmAJayexihm7BGjWe3d` |
-| `OpenKLStalkReduced` | open | `v2BCNmTM3JZu5Ca63zehVxNXHW5RHypz2TmQ5LcSDNe` |
 | `OpenKLTranslations` | open | `H7aqK3FE1EqgvPg7XMv8H4XZqHmx1Xob13dJ5dWLkrt1` |
 | `OpenKoszulIdentity` | open | `G2PP1NfVnuHV4A5RW2vAzTWoSH1GAsL5hwL8FLdqUJpe` |
 | `OpenLMStableE` | open | `A4tBrwDqgxaFcRbSdVWpLJJjzhBtTZUmLfkEEzzk5CTR` |
@@ -94,8 +91,6 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenPareschi18Explicit` | open | `HxVjwbkVrSGCHsY6Rx8L2U4wTo5UiYPJkxxWeqtAMnP` |
 | `OpenPareschi18Normal` | open | `547Nj43iEBVMtr32wtyPGL7Jw9h3PG35sDMrcQPfQ3gC` |
 | `OpenPareschi18NormalSpan` | open | `Aws1KPSorAXzPN8fTFwEvaQDxfj3dyzw8mUNd72w2cof` |
-| `OpenPareschi18Split` | open | `9ezQq85SPTgUxXWLAuZWrFtDSP4chu9kHKibJQWQunm9` |
-| `OpenPareschi18Vanishing` | open | `BTBV5vofPHCeuHsqE82rmWU84YTr7cLvN6FACh2RgBan` |
 | `OpenPetriClosedOnStratum` | open | `C24oJV8JcSBGFXV3rgoQTn9u7puUhHffcp43w5Q9ar37` |
 | `OpenPiecesUniversal` | open | `2uPyymwmFUsz5z1z8BGkVYExjBn4VJWpQcPS48uRBAC4` |
 | `OpenPiecesWithTangentBounds` | open | `3c972KGpTE1VySg1g28ndac5TEEgih1hFStNPtKzGcQa` |
@@ -154,16 +149,20 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenChiStructureZero` | proved | `5DFxa48LkbpYD33aDHJ9xDLwWp5rFqBo3vHZh9HpMXwC` |
 | `OpenCurveCut` | proved | `AahA5nruk6DUd5sU1sBEVT4AJwjV65rap8cEuVjtCj4k` |
 | `OpenDegreeDivisible` | proved | `ETWnFtJzczG3Lw16pQmfz2XQL16Nk9hSpBifxB6WdKM1` |
+| `OpenDualPointOfNonReduced` | proved | `E6nFL53675xSSyWb5aq7Nmm2UgTQUae9i2SmFfMqDb8j` |
 | `OpenExtensionStable` | proved | `2h8neUPkzUiumtdANS5iRdDMmViKM7QA6UXfMM92WXVJ` |
 | `OpenFlatInTrivial` | proved | `DjC6ytQuwvEs6CAji8ZThQH79cyvtD53SGKGNhif2Qsq` |
 | `OpenH1StructureTwo` | proved | `8rstBkfRZF56x7EaijckA4HAt23MgD1B5Gf9havGpuPX` |
 | `OpenHomCount` | proved | `54E5yoXkQX7b2kBbJHHkHHvMaASfSAXH3tLt1K1gJZ9Y` |
 | `OpenImageOnCurve` | proved | `BvEyNF3GVdTVrLfanXaFdZVV2ZUY5zRAiDj3KkgurHZE` |
 | `OpenKLChiProduct` | proved | `G4f6EEMCcao5JZxKPpWN2VpQ5gJvLkAP2o7EACyPrsfH` |
+| `OpenKLStalkReduced` | proved | `v2BCNmTM3JZu5Ca63zehVxNXHW5RHypz2TmQ5LcSDNe` |
 | `OpenLMGeneration` | proved | `35KzbdJxz9S1h8eLi778QWiivsqYcdh6YTBPyytZsM7s` |
 | `OpenLMStability` | proved | `2PiLquc8oTsRixXtfkjjEKzjKsM4HNLiGyjrWTa3YhVE` |
 | `OpenLineBundleH0` | proved | `23G79ggzU6KsS2cLT6qyJwn1VFA17LNgrVUFbkxKVi3i` |
 | `OpenLocalLengthOne` | proved | `8rw6mqjPo2MjRBamXg6PwaSH5Xb8CSPPr4NPQ3b5vfR8` |
+| `OpenPareschi18Split` | proved | `9ezQq85SPTgUxXWLAuZWrFtDSP4chu9kHKibJQWQunm9` |
+| `OpenPareschi18Vanishing` | proved | `BTBV5vofPHCeuHsqE82rmWU84YTr7cLvN6FACh2RgBan` |
 | `OpenTwistFamily` | proved | `9gyBrf7XaJt1bmrZTjFtcSkRxLihEgWzTu9DMvkULWZi` |
 | `OpenUniversalCurveBaseChange` | proved | `egD4eTKBvYHvrLut3yUW2kgYYJfCtxkAxtZMQC3BF8d` |
 | `OpenZeroDimLength` | proved | `GuLeo9ZjsRumPQcibG5yfGBmEKWX4rTZS8ggvMWaN38S` |
@@ -190,6 +189,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `Sard.trivialExtends_of` | conditional on 1 open points | `7VNQ928VL1ab8ZkGB2cRSUHEFE73T5R2XiWVdQvVZMjN` |
 | `Sard.zeroSchemeClosedFibre` | proved | `A2RXvsWiYTiNXZGS9rDLXDdYeG9B9uNkpXMh5SzAjtB1` |
 | `SimpleBertini.forGeneral_smooth_of_simpleBasePoints` | proved | `FPNPUK2Dc5bS8D2PqoTLq18ApJmL4wp7tCwovY2B2BRc` |
+| `TwistProof.translationTwist` | proved | `BLYVnd4rkfMmTAL6ghQ7JrJ1fHbKJAMUNxgau98KibiN` |
 | [Adjunction](Results#r-adj) | proved | `9t7yZFvAcmunX4RiuLTgUtwQtXCkxAZTyEZHaXTfbyTT` |
 | [Bertini in characteristic 0](Results#bert) | proved | `swcR8F2QTQy5gzgVnE85uB4ZZCehBdSHHcoU5cMsyJ7` |
 | `basePointRemoval` | proved | `CjTHWFgHC7BfdG5ZPehQGKM5sWYDn2ZCZeEMrT1qQRd6` |
@@ -280,6 +280,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `openChiStructureZero_of_h1` | conditional on 1 open points | `C2SEGbunhzN7XmeKrgthrQRb2t6wAJg3P1QWPehQybxn` |
 | `openCurveCut` | proved | `H15twD4wCHhB7V518pz2uYpiztq1BNWwVVTFpofnodvG` |
 | `openDegreeDivisible` | proved | `3uZo2YrrEVy4oksmw8fmBzbf7LiyrWAJXGWGj35nsTr3` |
+| `openDualPointOfNonReduced` | proved | `FFGxj5SM91x1fyHyqsYnjvj9Q2HzzWPDFEoBK6tMQb7y` |
 | `openExtensionStable` | proved | `D2Xk7TjUyrGphoCiFifJzDwsbtqezkD3SnQ3qfiZc3xz` |
 | `openFlatInTrivial` | proved | `BecntmxCqYSfJhqkM6f5UXVrfUGEcmvHopERuCCkSvFa` |
 | `openH1StructureTwo` | proved | `HHiWHR3DmTSPjqDyVvVrgmVyzVuFUHwoo3XQt35QUeSu` |
@@ -289,6 +290,8 @@ project stating it over the same definitions, the status follows from the ids al
 | `openKLChiKernelLe_of_finite` | proved | `HWfxuvLFCWqGMVUpHFr6SomjvrkSYuDzKpa76o7rWzJ9` |
 | `openKLChiKernelLe_of_global` | proved | `8NUPSGvBrc6ogPP1zGoXv7JoxDTXNcTdWoajgYjYu7ZY` |
 | `openKLChiKernelLe_of_mumford` | proved | `9YzVVUjgeHjLSTvjjesd8sATEFSbTLHCmidfXPpaDGDz` |
+| `openKLChiKernelLe_of_reduced` | conditional on 1 open points | `CVwinmGJ1ACPMdrmrwQkACgEEBZHiCrM9ZbxsQatNkze` |
+| `openKLChiKernelLe_of_seesaw` | conditional on 1 open points | `FEFeyxYi4PxyPdUYEd7bXEWGQ44W1sdpcfLhvNWjVW1Q` |
 | `openKLChiProduct` | proved | `7b6HzFV7vmMkq24DbvfEGD1LPPJBEeRXh1JntxUyv5aU` |
 | [Bertini in characteristic 0](Results#bert) | proved | `Kego2HaYS33b76j6Z5MNbfWQV1T17BnLKKbXoiZ3db2` |
 | [Bertini in characteristic 0](Results#bert) | proved | `AhrpFWt3qneF7BBN9n8MQA5ndNYTACYBCPoZfFZwLG8i` |
@@ -296,6 +299,8 @@ project stating it over the same definitions, the status follows from the ids al
 | `openKLGlobalVanishM` | proved | `7Wp3BcuFHn2BVTxRdqc7dDQe6qNHGT7uydgjVQKMrj2j` |
 | `openKLMumfordBaseChange` | proved | `9pKTodpzrDM6RQwXt4xWNSU3icjpi3audHDwJLuhwq8C` |
 | `openKLOrderChiLower_of_edge'` | proved | `2iQdxz5f1rpxTniuk7pbffZQ1ruU5zCjhomCkDxNVR2z` |
+| [Bertini in characteristic 0](Results#bert) | proved | `B4bd6neTnxatCtNpgAo8WcbtW37NN9KXT2xsnhXDYQ1J` |
+| [Bertini in characteristic 0](Results#bert) | conditional on 1 open points | `FxJz5RgGAgibKZbCF7EBb1bjvYW1iHvPzZMozM58DKRN` |
 | `openLMGeneration` | proved | `m6UQ9BhQEsiGWpTRSxRAn9kxTubdLwbSxMUTYad5o5F` |
 | `openLMStability` | proved | `F94SGQeu18iUXqusnyfgjsYp6gojXDVMnpeLrtWVv5qL` |
 | `openLMStability_of` | conditional on 2 open points | `FVZT1p5hEhFQJnUB1cp22jrfaDbP9rKoJr2rkXZPnrbj` |
@@ -303,7 +308,10 @@ project stating it over the same definitions, the status follows from the ids al
 | `openLineBundleDivisorInvariant` | proved | `cQCDyYb3h8D7DaRz1cQJ79176XkRDou2bcbAJ4528vV` |
 | `openLineBundleH0` | proved | `9QAeby6Ed3ZPj6Ahny9W6DwkpaPTBc7bVRWwZusH7qom` |
 | `openLocalLengthOne` | proved | `oqHvZhvTDH3ZCxV1uqYfRZtkH7A1rAYCd36ztMYGND3` |
+| [Bertini in characteristic 0](Results#bert) | proved | `3oEFY1E17aQkem5HzMw7TvjtuAvdVqPMfos6tRi2Ruug` |
 | `openPareschi18Split_of_decomp` | proved | `Dv6xqwaEHskc2Mwtz2buJq1fdFaMCgtZWN7nrStjFtt5` |
+| `openPareschi18Split_of_vanishing` | conditional on 1 open points | `By5Nv2RFXXyKiR5f9XS8ajsvafnFm541Ji2zmDD2DJM6` |
+| `openPareschi18Vanishing` | proved | `7dvwNotjczT1gDeLnzxeZwgo5Nc86gJK768NBEd4c3v9` |
 | `openPicardAtlas` | proved | `6osKdUf3yZWQ16zyawFX5iUQfKE2ihZ6WwUC5ZMxwtJE` |
 | `openSmoothLocus` | proved | `5xkTtUbLPYXL8mnZBcoBBDvAYhiS6ZUC38TMfrjWFDNq` |
 | [Bertini in characteristic 0](Results#bert) | proved | `49at9FkL4hrStWKP5J9kKfmc8UssNa8BnF6LF6nY2Aj5` |
@@ -344,4 +352,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@0d43b1e2](https://github.com/marcellop71/AbelianPetri/tree/0d43b1e2e5d9993c4bedab57b0f8384e28cbc74a) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@0851d198](https://github.com/marcellop71/AbelianPetri/tree/0851d19887958a0bccbca6a43407ec36185601fe) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
