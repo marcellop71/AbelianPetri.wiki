@@ -21,11 +21,11 @@ with $`n \ge 2`$, so that every smooth $`C \in |H|`$ has genus $`g = n+1`$. Then
 
 In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic}\,X = \mathbb{Z}[L] + \mathrm{Pic}^0 X`$; the curves of $`|L|`$ are the zero schemes $`C_t`$ of the sections $`t \ne 0`$; *generic* means off the zero set of a nonzero polynomial in the coordinates of a basis of $`H^0(X, L)`$.
 
-> **Proved from** the named statements [Petri failure on the strata](Named-statements#petri).
+> **Proved.**
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_petriClosed`: `3XxWTS7jo5djeUwvNjgG29df8o7TJMYmboCitnrR7fCF` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem`: `56xtt1MELewNkQNc4A1qUUDQX8chaVCk7YMjdW6Pokq5` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0851d19887958a0bccbca6a43407ec36185601fe/AbelianPetri/Statement.lean#L158">Statement.lean:158</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/73098abade8fb62c5cf4aef675cec90a56360270/AbelianPetri/Statement.lean#L158">Statement.lean:158</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,25 +50,26 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_petriClosed</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0851d19887958a0bccbca6a43407ec36185601fe/AbelianPetri/KLFirstOrder.lean#L560">KLFirstOrder.lean:560</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/73098abade8fb62c5cf4aef675cec90a56360270/AbelianPetri/Petri/MainProof.lean#L30">Petri/MainProof.lean:30</a>)</summary>
 
 ```lean
-theorem mainTheorem_of_petriClosed (hP : OpenPetriClosedOnStratum) : MainTheorem
+theorem mainTheorem : MainTheorem
 ```
 
 </details>
 
 ## Where the proof stands
 
-The theorem is proved from **one named statement**: a proposition the formalization does not
-prove yet. It is a hypothesis of the theorems that use it, never an axiom, so `#print axioms`
-shows only `propext`, `Classical.choice` and `Quot.sound`, and the list of named statements is
-exactly what the theorem still rests on.
+The theorem is **proved**: `mainTheorem : MainTheorem`, with no hypothesis left. `#print axioms`
+shows only `propext`, `Classical.choice` and `Quot.sound`, and there is no `sorry`. The results the
+thesis cites (Pareschi's Proposition 1.8, Lazarsfeld–Mukai bundles, Bogomolov's inequality,
+Bertini, the Brill–Noether strata in the relative Picard scheme) are proved as well. The table
+lists the statements the proof went through.
 
 | kind | statements |
 |---|---|
-| named statements | 2: [Brill–Noether strata over $`L`$ (reduced)](Named-statements#sard), [Petri failure on the strata](Named-statements#petri) |
-| CA status of the theorem | conditional, on 2 open points |
+| named statements | 1: [Brill–Noether strata over $`L`$ (reduced)](Named-statements#sard) |
+| CA status of the theorem | proved, on 2 open points |
 
 ## How to read these pages
 
@@ -95,4 +96,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@0851d198](https://github.com/marcellop71/AbelianPetri/tree/0851d19887958a0bccbca6a43407ec36185601fe) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@73098aba](https://github.com/marcellop71/AbelianPetri/tree/73098abade8fb62c5cf4aef675cec90a56360270) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

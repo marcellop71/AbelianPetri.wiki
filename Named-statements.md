@@ -61,7 +61,7 @@ restriction to each curve $`C_c`$ at a point $`(c, D)`$ is $`\mathcal{O}(D)`$.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0851d19887958a0bccbca6a43407ec36185601fe/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/73098abade8fb62c5cf4aef675cec90a56360270/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
 
 ```lean
 def ExistsBNStratumPoincare : Prop :=
@@ -76,29 +76,15 @@ $`d + 2n`$ of the universal curve over the smooth locus, twisted by $`L^{-1}`$: 
 $`n + 1`$ every class of degree $`\ge g`$ is effective), as are the $`h^0`$ of the family on each fibre
 and the invariance under $`\mathcal{O}(D) \cong \mathcal{O}(D')`$. Base-point freeness is open on each stratum
 ([proved](Results#sard): the frames of the free sections span every fibre, and the common zeros of
-the frames have closed image under the proper map). What is left:
+the frames have closed image under the proper map).
 
-<a id="petri"></a>
+The failure of the Petri map
+$`\mu_0 : H^0(A) \otimes H^0(K_C - A) \to H^0(K_C)`$ is cut out by minors on every affine chart of
+each stratum $`h^0(A) = r + 1`$ ([proved](Results#sard)): $`H^0`$ of the Poincaré family and of the
+complementary family $`\mathcal{A}^\vee \otimes \mathrm{pr}_X^* L`$ are kernels of matrices natural in
+the base, both free on the pieces where a minor is invertible, and multiplication of sections is a
+matrix in these coordinates, compatible with base change.
 
-### Named statement (Petri failure on the strata)
-
-On each stratum $`h^0(A) = r + 1`$, the points where the Petri map
-$`\mu_0 : H^0(A) \otimes H^0(K_C - A) \to H^0(K_C)`$ fails to be injective are cut out by minors
-on every affine chart.
-
-> **Named statement**, not yet proved.
->
-> CA: `OpenPetriClosedOnStratum`: `C24oJV8JcSBGFXV3rgoQTn9u7puUhHffcp43w5Q9ar37` (open)
-
-<details><summary>Lean: <code>AbelianPetri.PetriClosedOnStratum</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0851d19887958a0bccbca6a43407ec36185601fe/AbelianPetri/BNStrata.lean#L928">BNStrata.lean:928</a>)</summary>
-
-```lean
-def PetriClosedOnStratum : Prop :=
-  ∀ (b : Fin n → Γ(L, ⊤)) (r d : ℕ) (A : PicardAtlas X L n b d),
-    OnStratumCharts A r (PetriFailsAt X L n A.p A.𝒜)
-```
-
-</details>
 
 Grauert over $`\mathbb{C}[\varepsilon]`$ (constant $`h^0`$ on the fibres of a proper flat family over a
 reduced base gives $`h^0 \ge 2m`$ at every $`\mathbb{C}[\varepsilon]`$-point) is
@@ -118,4 +104,4 @@ a translation by $`\varepsilon`$ times its normal section). The normal sections 
 independent modulo $`H^0(L)|_C`$ ($`T_0K(L) = 0`$).
 
 ---
-*Generated from [AbelianPetri@0851d198](https://github.com/marcellop71/AbelianPetri/tree/0851d19887958a0bccbca6a43407ec36185601fe) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@73098aba](https://github.com/marcellop71/AbelianPetri/tree/73098abade8fb62c5cf4aef675cec90a56360270) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
