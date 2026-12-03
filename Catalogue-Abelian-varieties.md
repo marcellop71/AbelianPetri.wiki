@@ -341,4 +341,4 @@ component.
 - **Hypotheses in Lean:** setting form.
 
 ---
-*Generated from [AbelianPetri@302cdcb3](https://github.com/marcellop71/AbelianPetri/tree/302cdcb32957e5abe8ac502be6c19d28f281f7e9) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@05dca685](https://github.com/marcellop71/AbelianPetri/tree/05dca685f62d420f4ed560a916c1a73e8b9eaae0) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
