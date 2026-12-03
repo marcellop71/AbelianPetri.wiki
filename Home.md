@@ -23,9 +23,9 @@ In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic
 
 > **Proved from** the named statements [Riemann–Roch for $`\mathrm{End}\,F`$](Named-statements#chiend), [The canonical sequence](Named-statements#cs), [The infinitesimal criterion](Named-statements#inf).
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `AfswTh7A5WQ3stmVAJfxeG1UTciWbM69PHGBw7JXD1J5` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `91mH8Zjh3dioPvuyGXQJneCaBtikDehmFcVmpczkp5j` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/62ffae282280e3a1a1ab3801645e138b21ef34f8/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2083d5ef3044fb5e97c09cacbdf96edcba8f73dd/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,11 +50,11 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/62ffae282280e3a1a1ab3801645e138b21ef34f8/AbelianPetri/OpenPoints.lean#L209">OpenPoints.lean:209</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2083d5ef3044fb5e97c09cacbdf96edcba8f73dd/AbelianPetri/OpenPoints.lean#L227">OpenPoints.lean:227</a>)</summary>
 
 ```lean
 theorem mainTheorem_of_openPoints (hC : OpenChiEndFormula)
-    (hcs : OpenCanonicalSequence) (h1 : OpenInfinitesimalCriterion) : MainTheorem
+    (hq : OpenCokernelOnCurve) (h1 : OpenInfinitesimalCriterion) : MainTheorem
 ```
 
 </details>
@@ -94,4 +94,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@62ffae28](https://github.com/marcellop71/AbelianPetri/tree/62ffae282280e3a1a1ab3801645e138b21ef34f8) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@2083d5ef](https://github.com/marcellop71/AbelianPetri/tree/2083d5ef3044fb5e97c09cacbdf96edcba8f73dd) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
