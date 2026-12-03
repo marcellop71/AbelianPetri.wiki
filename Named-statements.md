@@ -47,7 +47,7 @@ $`x \in K(L)`$; this is the reducedness of $`K(L)`$ (Cartier, characteristic $`0
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.MumfordRTwoStalkReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3a67a4e837d8d2d6f8c211e70aa5e3b8cbb7c0db/AbelianPetri/MumfordStalks.lean#L259">MumfordStalks.lean:259</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MumfordRTwoStalkReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/21c63d1b3430a20c43069b7e7321c61c0a26d697/AbelianPetri/MumfordStalks.lean#L259">MumfordStalks.lean:259</a>)</summary>
 
 ```lean
 def MumfordRTwoStalkReduced : Prop :=
@@ -73,7 +73,7 @@ restriction to each curve $`C_c`$ at a point $`(c, D)`$ is $`\mathcal{O}(D)`$.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3a67a4e837d8d2d6f8c211e70aa5e3b8cbb7c0db/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/21c63d1b3430a20c43069b7e7321c61c0a26d697/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
 
 ```lean
 def ExistsBNStratumPoincare : Prop :=
@@ -109,7 +109,7 @@ where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Se
 >
 > CA: `OpenPareschi18Split`: `9ezQq85SPTgUxXWLAuZWrFtDSP4chu9kHKibJQWQunm9` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3a67a4e837d8d2d6f8c211e70aa5e3b8cbb7c0db/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/21c63d1b3430a20c43069b7e7321c61c0a26d697/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
 
 ```lean
 def Pareschi18Split (n : ℕ) : Prop :=
@@ -131,4 +131,4 @@ def Pareschi18Split (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@3a67a4e8](https://github.com/marcellop71/AbelianPetri/tree/3a67a4e837d8d2d6f8c211e70aa5e3b8cbb7c0db) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@21c63d1b](https://github.com/marcellop71/AbelianPetri/tree/21c63d1b3430a20c43069b7e7321c61c0a26d697) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
