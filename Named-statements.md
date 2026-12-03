@@ -18,7 +18,7 @@ There is a nonzero surjection $`E_{C,A} \to i_*(A^\vee \otimes K_C)`$ (§3).
 >
 > CA: `OpenCanonicalMap`: `GndjDM2jZPMAA6YVqE14VJbMR8EHuQ7oxJoNha3hTrYo` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CanonicalMap</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/607a899713300c78791308c4422cafb755e07930/AbelianPetri/HomFromKernels.lean#L60">HomFromKernels.lean:60</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CanonicalMap</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/b9fed96703fcd62023fe40d691b453c8d00a36f8/AbelianPetri/HomFromKernels.lean#L60">HomFromKernels.lean:60</a>)</summary>
 
 ```lean
 def CanonicalMap : Prop :=
@@ -45,7 +45,7 @@ $`\lambda(F) \ge 0`$ for every $`\mu_H`$-semistable $`F`$ (p. 14).
 >
 > CA: `OpenBogomolovSemistable`: `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` (open)
 
-<details><summary>Lean: <code>AbelianPetri.BogomolovSemistable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/607a899713300c78791308c4422cafb755e07930/AbelianPetri/NoLineBundle.lean#L96">NoLineBundle.lean:96</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.BogomolovSemistable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/b9fed96703fcd62023fe40d691b453c8d00a36f8/AbelianPetri/NoLineBundle.lean#L96">NoLineBundle.lean:96</a>)</summary>
 
 ```lean
 def BogomolovSemistable : Prop :=
@@ -65,7 +65,7 @@ $`c_1 \cdot H = 0`$ and $`\chi = 0`$, is homogeneous (Mukai 4.6, 4.14).
 >
 > CA: `OpenMukaiKernelHomogeneous`: `5KYqAWCZj8iiLqMKpF8injgiK4SFsL78aKkAxhhh4Y1t` (open)
 
-<details><summary>Lean: <code>AbelianPetri.MukaiKernelHomogeneous</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/607a899713300c78791308c4422cafb755e07930/AbelianPetri/Homogeneous.lean#L55">Homogeneous.lean:55</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MukaiKernelHomogeneous</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/b9fed96703fcd62023fe40d691b453c8d00a36f8/AbelianPetri/Homogeneous.lean#L55">Homogeneous.lean:55</a>)</summary>
 
 ```lean
 def MukaiKernelHomogeneous : Prop :=
@@ -94,7 +94,7 @@ nonzero $`\varphi`$ is unipotent.
 >
 > CA: `OpenProp314`: `2GhUzqMC9hYrUvetagiKXgpKKj2v67dcJbjHDcepjgjo` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Prop314</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/607a899713300c78791308c4422cafb755e07930/AbelianPetri/HomFromKernels.lean#L71">HomFromKernels.lean:71</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Prop314</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/b9fed96703fcd62023fe40d691b453c8d00a36f8/AbelianPetri/HomFromKernels.lean#L71">HomFromKernels.lean:71</a>)</summary>
 
 ```lean
 def Prop314 : Prop :=
@@ -121,7 +121,7 @@ $`e \circ \mathrm{can}`$ for a nonzero endomorphism $`e`$ of $`E`$.
 >
 > CA: `OpenProp315`: `82rLAicrKKYC1mQ9TKAZvS4myGAKfkh9BYPZww6q5bnj` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Prop315</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/607a899713300c78791308c4422cafb755e07930/AbelianPetri/HomFromKernels.lean#L97">HomFromKernels.lean:97</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Prop315</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/b9fed96703fcd62023fe40d691b453c8d00a36f8/AbelianPetri/HomFromKernels.lean#L97">HomFromKernels.lean:97</a>)</summary>
 
 ```lean
 def Prop315 : Prop :=
@@ -151,7 +151,7 @@ injective on the generic one (Prop. 1.8 [Pareschi], Cor. 1.9, Lemma 1.10).
 >
 > CA: `OpenInfinitesimalCriterion`: `9Y8R3hLr8onsh9ZyAPBV2yNDgfapZLKEGnpDygvPVZtC` (open)
 
-<details><summary>Lean: <code>AbelianPetri.InfinitesimalCriterion</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/607a899713300c78791308c4422cafb755e07930/AbelianPetri/GenericPetri.lean#L113">GenericPetri.lean:113</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.InfinitesimalCriterion</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/b9fed96703fcd62023fe40d691b453c8d00a36f8/AbelianPetri/GenericPetri.lean#L113">GenericPetri.lean:113</a>)</summary>
 
 ```lean
 def InfinitesimalCriterion (X : Over (Spec (.of ℂ))) (L : X.left.Modules) (n : ℕ) : Prop :=
@@ -161,4 +161,4 @@ def InfinitesimalCriterion (X : Over (Spec (.of ℂ))) (L : X.left.Modules) (n :
 </details>
 
 ---
-*Generated from [AbelianPetri@607a8997](https://github.com/marcellop71/AbelianPetri/tree/607a899713300c78791308c4422cafb755e07930) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@b9fed967](https://github.com/marcellop71/AbelianPetri/tree/b9fed96703fcd62023fe40d691b453c8d00a36f8) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

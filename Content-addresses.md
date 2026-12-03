@@ -14,9 +14,11 @@ project stating it over the same definitions, the status follows from the ids al
 
 | declaration | status | statement id |
 |---|---|---|
-| [Paris 2000](Home#main) | conditional on 6 open points | `B3vXhEG2xSBhtauhVsHBKSpHSAYdqqm7pFzfJ7Po5k2C` |
+| [Paris 2000](Home#main) | conditional on 6 open points | `GRXTXtaWuQeUkwEv8VipbKGtQCKLbyFRXkMnJbj4Atrb` |
+| `openCanonicalMap_of` | conditional on 2 open points | `5wG4YdVM6psze7JWNcroWWUWhVovksUSugkPpTrsBqdd` |
 | `OpenBogomolovSemistable` | open | `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` |
 | `OpenCanonicalMap` | open | `GndjDM2jZPMAA6YVqE14VJbMR8EHuQ7oxJoNha3hTrYo` |
+| `OpenCanonicalQuotientOnCurve` | open | `9H3VW8aREAJRhdXEPbpChxoUofSmZRvAZeZVxjGYs87q` |
 | `OpenInfinitesimalCriterion` | open | `9Y8R3hLr8onsh9ZyAPBV2yNDgfapZLKEGnpDygvPVZtC` |
 | `OpenLMStableE` | open | `A4tBrwDqgxaFcRbSdVWpLJJjzhBtTZUmLfkEEzzk5CTR` |
 | `OpenMukaiKernelHomogeneous` | open | `5KYqAWCZj8iiLqMKpF8injgiK4SFsL78aKkAxhhh4Y1t` |
@@ -37,6 +39,7 @@ project stating it over the same definitions, the status follows from the ids al
 | [Adjunction](Results#r-adj) | proved | `9t7yZFvAcmunX4RiuLTgUtwQtXCkxAZTyEZHaXTfbyTT` |
 | `basePointRemoval` | proved | `CjTHWFgHC7BfdG5ZPehQGKM5sWYDn2ZCZeEMrT1qQRd6` |
 | [Bogomolov for stable sheaves](The-argument#bogomolov) | proved | `2wNyA595r4rwrHW69DQPWGEy3wYkhJzjUBJ5GAEdD5Yu` |
+| `canonicalMap_of_quotient` | proved | `7iE4YpijRbcVEyaqdhkUg8VeYCEUn8hEPTUcwUoWge43` |
 | [The Euler characteristic of the structure sheaf](Results#chi) | proved | `FXmCttEyPU18Eux4KoVtAjMJgJduhEFp5KgKPpqFuJjp` |
 | [The Euler characteristic of the structure sheaf](Results#r-chi) | proved | `GEQMAMY9Wt5pTyY7kaTjVx7fiePspCidn3qZ8aQs1WDN` |
 | [Serre duality for vector bundles](Results#r-bundle) | proved | `2a11gM9mjVHAaVfeg3nzZ2RGyRn2CaCPCRT8RexNFJpu` |
@@ -47,6 +50,7 @@ project stating it over the same definitions, the status follows from the ids al
 | [Quotients on the curve](Results#r-quot) | proved | `GL6VxLjMMYdtrpKPz7xALjvaVieW1pah1qj1CgRuRzvq` |
 | [The invariants of $`E`$ (Prop. 2.1)](Results#lminv) | proved | `EWsz8HGpisGU6xnjrmoQW14qNE8b8EZ5t6YRniDHSHqt` |
 | [Degrees are divisible](Results#div) | proved | `Fcf4d1JawyRU6nnWPrQSCwbVmcrh13FJBcz11hTBMhqV` |
+| `divisorClass_canonical_eq_restriction` | proved | `3bKoG975ZMdo7vuEWr9A22e34hgFR8g5Umy5eLMooQct` |
 | [Elementary modification](The-argument#elem) | proved | `DXMqWJxNApFQM3DJpMf7snngS6YTY6bmT6pEuJhmgEA2` |
 | [The evaluation map is onto](Results#r-evalepi) | proved | `9ngBvz4L2Wd1ou3YAs2oGC26jBXSirVdacFhhBNnhCbR` |
 | [A base-point-free divisor generates its line bundle](Results#r-gen) | proved | `BiLR47D7Bgh8r7myL4UkEaQTsmzSH42icKEcH4HjpMvN` |
@@ -83,6 +87,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_44` | proved | `3TwZzq7izJXCLnTJfGZeL4bwspE8esaXUtJSso3yadVf` |
 | `mainTheorem_of_45` | proved | `8KCZcjeYaamauQKDoixdqdjVHBuoNNzCbxo97wQNMEgA` |
 | `mainTheorem_of_46` | proved | `GvDctJpbNjQqiDzNGYuwZwNjYxdm9SxjMrEDmz6ugcWB` |
+| `mainTheorem_of_47` | proved | `ENZpTEeMGCqdRr4dt4G6wW5LxgyC58rWxyCkEMHLkgS4` |
 | [Injective endomorphisms](Results#r-monoend) | proved | `5F7mkdKhmPS868NCS6fkFyFXXRKBKe9VfUmoyLovqVJe` |
 | [The zero section is not a curve](Notes-on-the-thesis#zero) | proved | `5vj85smGtFxCdfoxvNGvQQEuHApZDXLa5r4HCEDEzxZR` |
 | `openChiStructureZero` | proved | `F8RDLWmM8Kior6eH2y7bajxsCWEFCGvUyweDBonCBnfW` |
@@ -127,4 +132,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@607a8997](https://github.com/marcellop71/AbelianPetri/tree/607a899713300c78791308c4422cafb755e07930) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@b9fed967](https://github.com/marcellop71/AbelianPetri/tree/b9fed96703fcd62023fe40d691b453c8d00a36f8) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

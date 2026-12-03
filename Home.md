@@ -21,11 +21,11 @@ with $`n \ge 2`$, so that every smooth $`C \in |H|`$ has genus $`g = n+1`$. Then
 
 In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic}\,X = \mathbb{Z}[L] + \mathrm{Pic}^0 X`$; the curves of $`|L|`$ are the zero schemes $`C_t`$ of the sections $`t \ne 0`$; *generic* means off the zero set of a nonzero polynomial in the coordinates of a basis of $`H^0(X, L)`$.
 
-> **Proved from** the named statements [The canonical map](Named-statements#can), [Bogomolov's inequality](Named-statements#bog), [Mukai, homogeneous kernels](Named-statements#mukai), [Prop. 3.14](Named-statements#p314), [Prop. 3.15](Named-statements#p315), [The infinitesimal criterion](Named-statements#inf).
+> **Proved from** the named statements [Bogomolov's inequality](Named-statements#bog), [Mukai, homogeneous kernels](Named-statements#mukai), [Prop. 3.14](Named-statements#p314), [Prop. 3.15](Named-statements#p315), [The infinitesimal criterion](Named-statements#inf).
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `B3vXhEG2xSBhtauhVsHBKSpHSAYdqqm7pFzfJ7Po5k2C` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `GRXTXtaWuQeUkwEv8VipbKGtQCKLbyFRXkMnJbj4Atrb` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/607a899713300c78791308c4422cafb755e07930/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/b9fed96703fcd62023fe40d691b453c8d00a36f8/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,11 +50,11 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/607a899713300c78791308c4422cafb755e07930/AbelianPetri/OpenPoints.lean#L148">OpenPoints.lean:148</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/b9fed96703fcd62023fe40d691b453c8d00a36f8/AbelianPetri/OpenPoints.lean#L160">OpenPoints.lean:160</a>)</summary>
 
 ```lean
 theorem mainTheorem_of_openPoints
-    (hcan : OpenCanonicalMap) (hBog : OpenBogomolovSemistable)
+    (hq : OpenCanonicalQuotientOnCurve) (hBog : OpenBogomolovSemistable)
     (hM : OpenMukaiKernelHomogeneous) (h314 : OpenProp314)
     (h315 : OpenProp315) (h1 : OpenInfinitesimalCriterion) :
     MainTheorem
@@ -97,4 +97,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@607a8997](https://github.com/marcellop71/AbelianPetri/tree/607a899713300c78791308c4422cafb755e07930) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@b9fed967](https://github.com/marcellop71/AbelianPetri/tree/b9fed96703fcd62023fe40d691b453c8d00a36f8) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
