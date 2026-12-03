@@ -23,9 +23,9 @@ In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic
 
 > **Proved from** the named statements [The canonical sequence](Named-statements#cs), [Closed base points](Named-statements#bert), [Multiplicities](Named-statements#len), [Deformations inside $`L`$](Named-statements#lin), [Brill–Noether pieces over $`L`$](Named-statements#sard), [Flat base change for $`H^0`$](Named-statements#triv), [Prop. 1.8 [Pareschi]](Named-statements#par).
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `GaZnifGJ9bgkRo8EqGzHUSWc23YThhXBi1j6MMYwWrbM` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `9Csbsdt4vnec1RN5FhaojfZFgwaVo9uUWLyTDvrgKqYc` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/acd9cb05587223ac524a293856a532fe2d29455e/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c92985dbfe0d73d58ff5a7758680db34c174f83d/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,13 +50,13 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/acd9cb05587223ac524a293856a532fe2d29455e/AbelianPetri/OpenPoints.lean#L508">OpenPoints.lean:508</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c92985dbfe0d73d58ff5a7758680db34c174f83d/AbelianPetri/OpenPoints.lean#L519">OpenPoints.lean:519</a>)</summary>
 
 ```lean
 theorem mainTheorem_of_openPoints (hc : OpenTwistFamily) (hcl : OpenBasePointsClosed)
     (hlen : OpenBaseLengthBound) (hK : OpenKLOrderChiLower) (hA : OpenLinearIsDirection)
     (hP : OpenExistsPiecesWithTangents) (hT : Sard.TrivialH0)
-    (hp : OpenPareschi18NormalSpan) : MainTheorem
+    (hp : OpenPareschi18Explicit) : MainTheorem
 ```
 
 </details>
@@ -96,4 +96,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@acd9cb05](https://github.com/marcellop71/AbelianPetri/tree/acd9cb05587223ac524a293856a532fe2d29455e) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@c92985db](https://github.com/marcellop71/AbelianPetri/tree/c92985dbfe0d73d58ff5a7758680db34c174f83d) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
