@@ -25,7 +25,7 @@ In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic
 >
 > CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `5Q9iFfGWNZbWZW53VoJ4HsErZm317aVF6S3jAbbDfMxN` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/053e2b8536e44ccd1d53e9984caaa3ad05c07f8a/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/25d51c633cc8653805a50e3bb39716a732da6e22/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,7 +50,7 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/053e2b8536e44ccd1d53e9984caaa3ad05c07f8a/AbelianPetri/OpenPoints.lean#L836">OpenPoints.lean:836</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/25d51c633cc8653805a50e3bb39716a732da6e22/AbelianPetri/OpenPoints.lean#L853">OpenPoints.lean:853</a>)</summary>
 
 ```lean
 theorem mainTheorem_of_openPoints (hler : OpenKLChiKernelLe) (hG : Sard.GrauertDualNumbers)
@@ -94,4 +94,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@053e2b85](https://github.com/marcellop71/AbelianPetri/tree/053e2b8536e44ccd1d53e9984caaa3ad05c07f8a) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@25d51c63](https://github.com/marcellop71/AbelianPetri/tree/25d51c633cc8653805a50e3bb39716a732da6e22) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

@@ -45,7 +45,7 @@ $`i = 2`$, with length one at each point.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/053e2b8536e44ccd1d53e9984caaa3ad05c07f8a/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/25d51c633cc8653805a50e3bb39716a732da6e22/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
 
 ```lean
 def ChiKernelLe : Prop := chi (X ⊗ X) (mumfordBundle X L) ≤ Nat.card (kernelSet X L)
@@ -68,7 +68,7 @@ $`\deg A = d`$, carrying a line bundle on the universal curve over $`W`$ whose f
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/053e2b8536e44ccd1d53e9984caaa3ad05c07f8a/AbelianPetri/SardFamily.lean#L615">SardFamily.lean:615</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/25d51c633cc8653805a50e3bb39716a732da6e22/AbelianPetri/SardFamily.lean#L615">SardFamily.lean:615</a>)</summary>
 
 ```lean
 def ExistsBNStratumFamily : Prop :=
@@ -87,7 +87,7 @@ restriction to any $`\mathbb{C}[\varepsilon]`$-point has $`h^0 \ge 2m`$.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.GrauertDualNumbers</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/053e2b8536e44ccd1d53e9984caaa3ad05c07f8a/AbelianPetri/SardFamily.lean#L559">SardFamily.lean:559</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.GrauertDualNumbers</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/25d51c633cc8653805a50e3bb39716a732da6e22/AbelianPetri/SardFamily.lean#L559">SardFamily.lean:559</a>)</summary>
 
 ```lean
 def GrauertDualNumbers : Prop :=
@@ -126,7 +126,7 @@ where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Se
 >
 > CA: `OpenPareschi18Split`: `9ezQq85SPTgUxXWLAuZWrFtDSP4chu9kHKibJQWQunm9` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/053e2b8536e44ccd1d53e9984caaa3ad05c07f8a/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/25d51c633cc8653805a50e3bb39716a732da6e22/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
 
 ```lean
 def Pareschi18Split (n : ℕ) : Prop :=
@@ -148,4 +148,4 @@ def Pareschi18Split (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@053e2b85](https://github.com/marcellop71/AbelianPetri/tree/053e2b8536e44ccd1d53e9984caaa3ad05c07f8a) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@25d51c63](https://github.com/marcellop71/AbelianPetri/tree/25d51c633cc8653805a50e3bb39716a732da6e22) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
