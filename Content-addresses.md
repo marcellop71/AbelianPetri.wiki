@@ -264,7 +264,10 @@ project stating it over the same definitions, the status follows from the ids al
 | `openKLChiKernelLe_of_global` | proved | `8NUPSGvBrc6ogPP1zGoXv7JoxDTXNcTdWoajgYjYu7ZY` |
 | `openKLChiKernelLe_of_mumford` | proved | `9YzVVUjgeHjLSTvjjesd8sATEFSbTLHCmidfXPpaDGDz` |
 | `openKLChiKernelLe_of_reduced` | proved | `CVwinmGJ1ACPMdrmrwQkACgEEBZHiCrM9ZbxsQatNkze` |
+| `openKLChiKernelLe_of_seesaw` | proved | `FEFeyxYi4PxyPdUYEd7bXEWGQ44W1sdpcfLhvNWjVW1Q` |
 | `openKLChiProduct` | proved | `7b6HzFV7vmMkq24DbvfEGD1LPPJBEeRXh1JntxUyv5aU` |
+| [Bertini in characteristic 0](Results#bert) | proved | `Kego2HaYS33b76j6Z5MNbfWQV1T17BnLKKbXoiZ3db2` |
+| [Bertini in characteristic 0](Results#bert) | proved | `AhrpFWt3qneF7BBN9n8MQA5ndNYTACYBCPoZfFZwLG8i` |
 | `openKLGlobalVanishM` | proved | `7Wp3BcuFHn2BVTxRdqc7dDQe6qNHGT7uydgjVQKMrj2j` |
 | `openKLMumfordBaseChange` | proved | `9pKTodpzrDM6RQwXt4xWNSU3icjpi3audHDwJLuhwq8C` |
 | `openKLOrderChiLower_of_edge'` | proved | `2iQdxz5f1rpxTniuk7pbffZQ1ruU5zCjhomCkDxNVR2z` |
@@ -308,4 +311,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@39b5190d](https://github.com/marcellop71/AbelianPetri/tree/39b5190d3d8ab060b22f63740fdf464ae839d46f) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@7ba39b80](https://github.com/marcellop71/AbelianPetri/tree/7ba39b804f1b33e4d978f38319f1c716314cd4b6) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
