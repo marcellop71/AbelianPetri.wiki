@@ -14,16 +14,18 @@ project stating it over the same definitions, the status follows from the ids al
 
 | declaration | status | statement id |
 |---|---|---|
-| [Paris 2000](Home#main) | conditional on 4 open points | `H4FkEdCtaGvp4KgJdSRuUgrne6F5irjTVxZvoCgRAT4R` |
+| [Paris 2000](Home#main) | conditional on 4 open points | `9emDoXWyUaLMfBX1tRbV7yTLm1nqhKVzSW1dwZyPjPWY` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
 | `mainTheorem_of_openPoints_cokernel` | conditional on 4 open points | `imPymc4ex7Sze7WAq3rrgvFK6abiCoDmfEncmRR2qU1` |
 | `mainTheorem_of_openPoints_deformations` | conditional on 4 open points | `HqMV2Tnasa3DEyvSHq2JLtSU99rukipbXe1KR1Kbg9WC` |
 | `mainTheorem_of_openPoints_five` | conditional on 5 open points | `BxWPuVY7Cf3awE7Z3FTjzw7QgwrFmyJmSEKCop7p8uuL` |
 | `mainTheorem_of_openPoints_sequence` | conditional on 3 open points | `AfswTh7A5WQ3stmVAJfxeG1UTciWbM69PHGBw7JXD1J5` |
 | `mainTheorem_of_openPoints_six` | conditional on 6 open points | `GRXTXtaWuQeUkwEv8VipbKGtQCKLbyFRXkMnJbj4Atrb` |
+| `mainTheorem_of_openPoints_smooth` | conditional on 4 open points | `H4FkEdCtaGvp4KgJdSRuUgrne6F5irjTVxZvoCgRAT4R` |
 | `mainTheorem_of_openPoints_three` | conditional on 3 open points | `91mH8Zjh3dioPvuyGXQJneCaBtikDehmFcVmpczkp5j` |
 | `openCanonicalMap_of` | conditional on 2 open points | `5wG4YdVM6psze7JWNcroWWUWhVovksUSugkPpTrsBqdd` |
 | `openProp315_of` | conditional on 2 open points | `FpGCB19N3TfZ7cg22w4JAQgnxQtyEc5N9RC8uDNJWD2K` |
+| `OpenBertiniInput` | open | `4pnXyLsLPUjANzijj9XukAqq9kwDdLdEisDjmg36Lhb1` |
 | `OpenCanonicalMap` | open | `GndjDM2jZPMAA6YVqE14VJbMR8EHuQ7oxJoNha3hTrYo` |
 | `OpenCanonicalQuotientOnCurve` | open | `9H3VW8aREAJRhdXEPbpChxoUofSmZRvAZeZVxjGYs87q` |
 | `OpenCanonicalSequence` | open | `DJkUAx7bExbP8jx5TAUKgKuGA27bDaFganvQVznUW2Sn` |
@@ -46,11 +48,13 @@ project stating it over the same definitions, the status follows from the ids al
 | `CanSeq.cokernel_lmIota_mem_essImage` | proved | `8CPLd1wvZXdEuXZPDymHNcRRQaRD18KQkn535G26HXYw` |
 | `CanSeq.essImage_of_germ` | proved | `7bQZxGFcvrVVZjSTkCpAraMkmgZQQ98HXe7ZjhWEy153` |
 | `CanSeq.mono_lmIota` | proved | `4FCSsmcZ9q4L97rmRkewub7irPgvXuMMmooYUGSHbKjB` |
+| `CharZeroBertini.forGeneral_smooth_of_charZero` | proved | `2NfN4yJ1egT2suMHPacafT41MJcJYV5HCbXKUpdco7nS` |
 | `ChiEndCore.detCore` | proved | `F96EzrB3T4oWRsDnJZVtLFVNebn27maLFy6U5FCgiURu` |
 | [Lemma 1.10 and the infinitesimal criterion](Results#l110) | proved | `EUBWFRXL34fdfWN3CznSnHbU7y6x41B7F1iMryaDU77X` |
 | `EndCoh.endCohomology` | proved | `4Rk1uMmyJcmkujNG7mNkkUzWtgh3h5XWjEnxTxRz2Xk7` |
 | `ExtMin.minimalExtensionStable` | proved | `27P34bDdHMqK1sRCgCx8UX15nzQGZoTpuYDJ9FbS77o8` |
 | `ExtSplit.extSplitOff` | proved | `DVrhYETQkjM1UzKQFrYrGsGz7sCQCZEcZQXsFdSYZq5Y` |
+| `GenericAlg.genericSmoothCurve_of_generates` | proved | `4yc9LzFxFnyTgQD4Lkczk6i1jvKa6duY9oLwLDCd55vE` |
 | `InfBN.corollary19_of` | proved | `GqxPrG1nQJcGHrd4bXYmZ5BaX5TsUsyYTszpUFqgXRMP` |
 | `InfBN.normalIsCanonical` | proved | `5ffK6Ahu6Mqn2amAHczHNVqJRMH5sa9EyyLY1G3D3NNd` |
 | `InfBN.nu_separates` | proved | `C1L4tK9TzXrKRQhmYuk5SRkjw6fEcCSDLWXXRachP98Z` |
@@ -131,6 +135,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_52` | proved | `CSP3YxQqcy3Gjzp4jxcVGKsbm6sRpV3dY1stU4NtyQ8W` |
 | `mainTheorem_of_53` | proved | `9MK7oVKznknY38DEQWf8mFBQhcfeQY7iLuLx7CSzPTfL` |
 | `mainTheorem_of_54` | proved | `41jNqprbwo8X86yiVc9zjwoUQTMwX8sCQtmw68Hfxh8X` |
+| `mainTheorem_of_55` | proved | `J1WxKym5J5FSd4Z37fdFXjZ3mmoQbHzNE38PQGYRTtNW` |
 | [Injective endomorphisms](Results#r-monoend) | proved | `5F7mkdKhmPS868NCS6fkFyFXXRKBKe9VfUmoyLovqVJe` |
 | [The zero section is not a curve](Notes-on-the-thesis#zero) | proved | `5vj85smGtFxCdfoxvNGvQQEuHApZDXLa5r4HCEDEzxZR` |
 | `openBogomolovSemistable` | proved | `G3NppNFGVytXPUuJ19PUGjJJEHbv5joAL5p121AWjoMV` |
@@ -178,4 +183,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@93bca364](https://github.com/marcellop71/AbelianPetri/tree/93bca364e7032bb49745ed50af84d41675400b78) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@33c84ebb](https://github.com/marcellop71/AbelianPetri/tree/33c84ebb83c282275161ddbeb7b29b6ddb636072) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
