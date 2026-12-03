@@ -118,8 +118,10 @@ project stating it over the same definitions, the status follows from the ids al
 | `ExtMin.minimalExtensionStable` | proved | `27P34bDdHMqK1sRCgCx8UX15nzQGZoTpuYDJ9FbS77o8` |
 | `ExtSplit.extSplitOff` | proved | `DVrhYETQkjM1UzKQFrYrGsGz7sCQCZEcZQXsFdSYZq5Y` |
 | `GenericAlg.genericSmoothCurve_of_generates` | proved | `4yc9LzFxFnyTgQD4Lkczk6i1jvKa6duY9oLwLDCd55vE` |
+| `InfBN.ENU.embeddedNormalUnique` | proved | `3fTiusk9tFhoURYWExHggienUU3gMVqNPsWUdZo3mqxb` |
 | `InfBN.corollary19_of` | proved | `GqxPrG1nQJcGHrd4bXYmZ5BaX5TsUsyYTszpUFqgXRMP` |
 | `InfBN.linearZero_flat` | proved | `GiqE7ipcqMdh9jgFQHjc6qBaMLp1QefjZkEpBmFM8evC` |
+| `InfBN.nTransSMul` | proved | `8cXtkfc1yoM9U2vt1SqHbAoYdc6QeSkFWejZszj7fYpc` |
 | `InfBN.normalIsCanonical` | proved | `5ffK6Ahu6Mqn2amAHczHNVqJRMH5sa9EyyLY1G3D3NNd` |
 | `InfBN.nu_separates` | proved | `C1L4tK9TzXrKRQhmYuk5SRkjw6fEcCSDLWXXRachP98Z` |
 | `InfBN.pareschi18For_of_explicit` | proved | `CsqS2U2eG6tGuxqivrpQa6o8DdL9WBqridnRpfBS17xD` |
@@ -288,6 +290,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `openLineBundleDivisorInvariant` | proved | `cQCDyYb3h8D7DaRz1cQJ79176XkRDou2bcbAJ4528vV` |
 | `openLineBundleH0` | proved | `9QAeby6Ed3ZPj6Ahny9W6DwkpaPTBc7bVRWwZusH7qom` |
 | `openLocalLengthOne` | proved | `oqHvZhvTDH3ZCxV1uqYfRZtkH7A1rAYCd36ztMYGND3` |
+| `openPareschi18Split_of_decomp` | proved | `Dv6xqwaEHskc2Mwtz2buJq1fdFaMCgtZWN7nrStjFtt5` |
 | `openPicardAtlas` | proved | `6osKdUf3yZWQ16zyawFX5iUQfKE2ihZ6WwUC5ZMxwtJE` |
 | `openSmoothLocus` | proved | `5xkTtUbLPYXL8mnZBcoBBDvAYhiS6ZUC38TMfrjWFDNq` |
 | `openTwistFamily` | proved | `CNiRg6rYWoDFuxL7yprxi6TZUSKba2hieUtyuBVxX6Bw` |
@@ -327,4 +330,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@49759bc3](https://github.com/marcellop71/AbelianPetri/tree/49759bc3211a93c8b140d34d7fadce2c30d25432) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@56f2a246](https://github.com/marcellop71/AbelianPetri/tree/56f2a2461512fd3827bdc3b29b6d59b1d3db4a66) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
