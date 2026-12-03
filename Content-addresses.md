@@ -15,7 +15,7 @@ project stating it over the same definitions, the status follows from the ids al
 | declaration | status | statement id |
 |---|---|---|
 | `CanSeq.TwistFam.twistFamily_of_stalkTwistRelation` | conditional on 1 open points | `CFYoLAEQFLZxDJrXvdfdT7zi2jo9VQ4EpoigL4mqvey6` |
-| [Paris 2000](Home#main) | conditional on 5 open points | `8AEYvMw33DbFeHfXN7TEQKcZWKMQJQ3jAtFThjZhPBKN` |
+| [Paris 2000](Home#main) | conditional on 4 open points | `5Q9iFfGWNZbWZW53VoJ4HsErZm317aVF6S3jAbbDfMxN` |
 | `mainTheorem_of_openPoints_baseLocus` | conditional on 7 open points | `4wg3yz6yyN9nw1Qzqnytzsv1Qim7EAgcCe6Jh7DE9tws` |
 | `mainTheorem_of_openPoints_bertini` | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
@@ -42,6 +42,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_stalk` | conditional on 7 open points | `GdbWb6frPJguwSZZz78AptdousiVisQ7hLuTY7Uiy8j` |
 | `mainTheorem_of_openPoints_three` | conditional on 3 open points | `91mH8Zjh3dioPvuyGXQJneCaBtikDehmFcVmpczkp5j` |
 | `mainTheorem_of_openPoints_twist` | conditional on 9 open points | `5FL9ume7nDrhPHfDzJUBe3RssZeFsvVZUQHRXij4n2Sr` |
+| `mainTheorem_of_openPoints_univ` | conditional on 5 open points | `8AEYvMw33DbFeHfXN7TEQKcZWKMQJQ3jAtFThjZhPBKN` |
 | `mainTheorem_of_openPoints_zeroScheme` | conditional on 9 open points | `GyhmZA9RX3Ef3XFu9zbAz9GsM3oM8Lfu1PBgw5xfrd5z` |
 | `openBaseLengthBound_of` | conditional on 3 open points | `4BD6p7jCc2Uh22sPdFNQGHxzceZZEXfcysVqQ3iSb5A1` |
 | `openCanonicalMap_of` | conditional on 2 open points | `5wG4YdVM6psze7JWNcroWWUWhVovksUSugkPpTrsBqdd` |
@@ -49,6 +50,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `openKLTranslations_of` | conditional on 2 open points | `8ju78iYAZ6SbbfpFZ4k1UnqfhyFABcvSNvGtQHNPRMoN` |
 | `openProp315_of` | conditional on 2 open points | `FpGCB19N3TfZ7cg22w4JAQgnxQtyEc5N9RC8uDNJWD2K` |
 | `CanSeq.TwistFam.StalkTwistRelation` | open | `DGEQZZQfuTMTqVk3sLBFkQEzpPRcuJcJDmNeFsxMid4C` |
+| `OpenBNStratumFamily` | open | `5wLzaAmHmpRmbXCJBKDLKmj9BYiT8qFcc7zbwTQoiVtu` |
 | `OpenBaseLengthBound` | open | `7ouUauJ27JptNaHbyFCWCvybhtAAZmTHDMuVjQr9sTtE` |
 | `OpenBaseLocus` | open | `EVjENqpQc39DAPqxEA2zRQ3EjrjAxfjPiWcABcUYEK4q` |
 | `OpenBertiniInput` | open | `4pnXyLsLPUjANzijj9XukAqq9kwDdLdEisDjmg36Lhb1` |
@@ -84,8 +86,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenSardStep` | open | `31LR4hMeMFxaKuJj1r5tspU787iv7BQGEsn9cdBoLwmA` |
 | `OpenSmoothGenerically` | open | `9NXxDvYSWqiafkzP5jPBjKLoGtbjX2ebhGaN8ESs6G2k` |
 | `OpenTrivialExtends` | open | `3aQ3aGJTAwZJRkQc4yARSuhNmrzY1VXX138aQQhqAAoz` |
-| `OpenUniversalCurveBaseChange` | open | `egD4eTKBvYHvrLut3yUW2kgYYJfCtxkAxtZMQC3BF8d` |
-| `Sard.EpsSequence` | open | `GfVvmCdFLYuwWEzCjAryBM3ZjKQjRYkyuTL8x3wvexcR` |
+| `Sard.GrauertDualNumbers` | open | `47SNmd4qcukyRp5PLrkYKhumfXBSCsDBj8yTFBArirkf` |
 | `Sard.H0EpsUpperBound` | open | `NRGma6nnADSw5TAYGbccfgP2pq6my17kViL7f235d5E` |
 | `Bogo.bogomolovSemistable_of_bogomolov` | proved | `97w91EyKzcn6bCG9n862vWUVpjp1fRKDT28J78UgFpNG` |
 | `Bogo.stableReflexiveReduction` | proved | `BDqfTKo8WYw4HQ6zMr41itcNQTQ47mKe3tv2QUfCTCAB` |
@@ -136,15 +137,18 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenLineBundleH0` | proved | `23G79ggzU6KsS2cLT6qyJwn1VFA17LNgrVUFbkxKVi3i` |
 | `OpenLocalLengthOne` | proved | `8rw6mqjPo2MjRBamXg6PwaSH5Xb8CSPPr4NPQ3b5vfR8` |
 | `OpenTwistFamily` | proved | `9gyBrf7XaJt1bmrZTjFtcSkRxLihEgWzTu9DMvkULWZi` |
+| `OpenUniversalCurveBaseChange` | proved | `egD4eTKBvYHvrLut3yUW2kgYYJfCtxkAxtZMQC3BF8d` |
 | `OpenZeroDimLength` | proved | `GuLeo9ZjsRumPQcibG5yfGBmEKWX4rTZS8ggvMWaN38S` |
 | `P315.homIsOne_of_canonicalSequence` | proved | `AGQGMBwpQrei9Ydv4Xecxc9yd4xbsMJYfQauSLnc4w98` |
 | `P315.prop315_of_canonicalSequence` | proved | `pZB3dmM7vFcJ5BycXDHMKCQ6tVyvMFPi1Qy25vcfoN2` |
 | `Sard.DegreeBound` | proved | `5WczScWj8gXfgP1NPTCWW9r796yUWx4cAUJUxgitTvDB` |
+| `Sard.EpsSequence` | proved | `GfVvmCdFLYuwWEzCjAryBM3ZjKQjRYkyuTL8x3wvexcR` |
 | `Sard.ExistsSmoothPiece` | proved | `BNo4ZvxTEUSxCCcjTw21BbXDirSHnVNLz4EzyWd1Mt1g` |
 | `Sard.SameZeroSchemeUnit` | proved | `J3AeRqCswk9nJ45BFafbctV5rVjGBRJHVwyuSyzGzA4g` |
 | `Sard.TrivialH0` | proved | `AQ7B1Pvqu49Ajqa5ZE2jL57G5x5wUH9Du4fmdXVAMJVj` |
 | `Sard.ZeroSchemeClosedFibre` | proved | `XmqUDNLsR4L3FB4UpDTSKeoeBehTE9Y8mkkMJ4sFEfm` |
 | `Sard.corollary19_of_decomposed` | conditional on 1 open points | `BihcXSPfhdYpkpSQPBeDiZNnSHoHxRkrcsqwC255aVNK` |
+| `Sard.epsSequence` | proved | `8zoAt1kGWhPAo99HQKYCDAic8npVXwKHobRV4zENQCuC` |
 | `Sard.existsBNPieces_of` | proved | `HiESWVqjYzeMi7s1T6pskpzcHQRSEaTRwe4CfdvnkedX` |
 | `Sard.liftAtSmoothPoint` | proved | `Ci7FYZtavUsDPZt4fbe2x6VnsBj8M9Sy4UQb7tRWhdKY` |
 | `Sard.sameZeroSchemeUnit` | proved | `CQ5qEuugrymb9a2mgnRRfUkFQzPqxmDK9HWwvFGE2V4T` |
@@ -252,6 +256,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `openLineBundleH0` | proved | `9QAeby6Ed3ZPj6Ahny9W6DwkpaPTBc7bVRWwZusH7qom` |
 | `openLocalLengthOne` | proved | `oqHvZhvTDH3ZCxV1uqYfRZtkH7A1rAYCd36ztMYGND3` |
 | `openTwistFamily` | proved | `CNiRg6rYWoDFuxL7yprxi6TZUSKba2hieUtyuBVxX6Bw` |
+| `openUniversalCurveBaseChange` | proved | `GVtXD7xyu7T7igKKqyRxwTHZVL79NXPpZaP4YnrLJGzE` |
 | `openZeroDimLength` | proved | `GQNNg8g6s3gfsADpfAvEjXjg9Hu48HZwuzByEzUhUUoi` |
 | [Part 1, Cor. 2.2](The-argument#part1) | proved | `CpVJQiphfzPFoMS15PAwrTVrvPABHk7X4ePfZzmCYbCx` |
 | [Part 2, Prop. 3.2](The-argument#part2) | proved | `EM2Cjvs2hYxke9ouzjeLzDMx3rvFB5YsqrsQqeRGFaEN` |
@@ -284,4 +289,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@3de851b1](https://github.com/marcellop71/AbelianPetri/tree/3de851b146afb8842298fd185910cabf7528a47f) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@15e33e9c](https://github.com/marcellop71/AbelianPetri/tree/15e33e9c49e85a37210597370646f618999f1861) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

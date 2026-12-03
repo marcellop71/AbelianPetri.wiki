@@ -1,6 +1,6 @@
 # The named statements
 
-These five propositions are what the theorem still rests on. Everything else is proved:
+These four propositions are what the theorem still rests on. Everything else is proved:
 among other things [Prop. 2.1](Results#lmstab), [stable extensions](Results#ext),
 [Bogomolov's inequality](Results#bog), [Prop. 3.15](Results#p315), whose new proof makes
 Mukai's theorem and Prop. 3.14 unnecessary, and [Lemma 1.10](Results#l110). Each is stated in
@@ -45,7 +45,7 @@ $`i = 2`$, with length one at each point.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3de851b146afb8842298fd185910cabf7528a47f/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/15e33e9c49e85a37210597370646f618999f1861/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
 
 ```lean
 def ChiKernelLe : Prop := chi (X ⊗ X) (mumfordBundle X L) ≤ Nat.card (kernelSet X L)
@@ -54,71 +54,52 @@ def ChiKernelLe : Prop := chi (X ⊗ X) (mumfordBundle X L) ≤ Nat.card (kernel
 </details>
 
 Over $`\mathbb{A}^n = H^0(L)`$ the universal curve $`V(\sum x_i b_i) \subset X \times \mathbb{A}^n`$ is
-defined; two statements give the Brill–Noether pieces:
+defined; restricted along $`c + \varepsilon u`$ it is $`V(t + \varepsilon u)`$, and a line bundle on a
+first-order deformation fits in $`0 \to A \to A_\varepsilon \to A \to 0`$ (both [proved](Results#l110)).
+Two statements give the Brill–Noether pieces:
 
 <a id="sard"></a>
 
-### Named statement (Brill–Noether strata over the universal curve)
+### Named statement (Brill–Noether strata over $`L`$)
 
-For each $`(r, d)`$ there is a scheme $`W`$ of finite type over $`\mathbb{A}^n`$ (the relative $`W^r_d`$)
-whose points cover the curves on which the Petri map fails with $`h^0(A) = r + 1`$, $`\deg A = d`$,
-such that whenever a tangent direction $`u`$ lifts to $`W`$, $`A`$ has an invertible extension over the
-universal curve restricted to $`u`$ with $`h^0 \ge 2h^0(A)`$ (Grauert on the reduced stratum).
+For each $`(r, d)`$ there is a reduced scheme $`W`$ of finite type over $`\mathbb{A}^n`$ (the relative
+$`W^r_d`$) whose points cover the curves on which the Petri map fails with $`h^0(A) = r + 1`$,
+$`\deg A = d`$, carrying a line bundle on the universal curve over $`W`$ whose fibres are the $`A`$.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsPiecesUniversal</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3de851b146afb8842298fd185910cabf7528a47f/AbelianPetri/SardUniversal.lean#L544">SardUniversal.lean:544</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/15e33e9c49e85a37210597370646f618999f1861/AbelianPetri/SardFamily.lean#L615">SardFamily.lean:615</a>)</summary>
 
 ```lean
-def ExistsPiecesUniversal : Prop :=
+def ExistsBNStratumFamily : Prop :=
   ∀ b : Fin n → Γ(L, ⊤), IsCoordBasis X L b → ∀ r d : ℕ, 1 ≤ r → d < n →
-    Nonempty (PieceUniversal X L n b r d)
-```
-
-</details>
-
-<a id="ucb"></a>
-
-### Named statement (The universal curve along a tangent vector)
-
-The universal curve restricted along the $`\mathbb{C}[\varepsilon]`$-point $`c + \varepsilon u`$ of
-$`\mathbb{A}^n`$ is $`V(t + \varepsilon u) \subset X \times \operatorname{Spec}\mathbb{C}[\varepsilon]`$.
-
-> **Named statement**, not yet proved.
->
-> CA: `OpenUniversalCurveBaseChange`: `egD4eTKBvYHvrLut3yUW2kgYYJfCtxkAxtZMQC3BF8d` (open)
-
-<details><summary>Lean: <code>AbelianPetri.UniversalCurveBaseChange</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3de851b146afb8842298fd185910cabf7528a47f/AbelianPetri/SardUniversal.lean#L506">SardUniversal.lean:506</a>)</summary>
-
-```lean
-def UniversalCurveBaseChange [Stacks.Ample.IsInvertibleModule X.left L] : Prop :=
-  ∀ (b : Fin n → Γ(L, ⊤)) (c u : Fin n → ℂ),
-    ∃ e : pullback (univQ b) (dualPt c u) ≅ (linZ b c u).subscheme,
-      e.hom ≫ (linZ b c u).subschemeι = univToXeps b (dualPt c u) (dualPt_affStr c u)
+    Nonempty (BNStratumFamily X L n b r d)
 ```
 
 </details>
 
 <a id="heps"></a>
 
-### Named statement (Sections over $`\mathbb{C}[\varepsilon]`$)
+### Named statement (Grauert over $`\mathbb{C}[\varepsilon]`$)
 
-On a first-order deformation $`Z`$ of $`C`$, a line bundle $`A_\varepsilon`$ extending $`A`$ fits in
-$`0 \to A \to A_\varepsilon \to A \to 0`$ (multiplication by $`\varepsilon`$; $`Z`$ is flat over
-$`\mathbb{C}[\varepsilon]`$). Hence $`h^0(A_\varepsilon) \le 2h^0(A)`$, and with the strata, $`A`$ extends
-with all its sections.
+For a proper flat family over a reduced base of finite type with $`h^0 = m`$ on every fibre, the
+restriction to any $`\mathbb{C}[\varepsilon]`$-point has $`h^0 \ge 2m`$.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.EpsSequence</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3de851b146afb8842298fd185910cabf7528a47f/AbelianPetri/SardUniversal.lean#L202">SardUniversal.lean:202</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.GrauertDualNumbers</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/15e33e9c49e85a37210597370646f618999f1861/AbelianPetri/SardFamily.lean#L559">SardFamily.lean:559</a>)</summary>
 
 ```lean
-def EpsSequence : Prop :=
-  ∀ (X : Over (Spec (.of ℂ))) (L : X.left.Modules) (t : Γ(L, ⊤)) (v : EmbeddedFirstOrder X L t)
-    (Aε : v.Z.Modules), Stacks.Ample.IsInvertibleModule v.Z Aε →
-    ∃ S : ShortComplex v.Z.Modules, S.ShortExact ∧ Nonempty (S.X₂ ≅ Aε) ∧
-      Nonempty (S.X₁ ≅ (Scheme.Modules.pushforward v.j).obj ((Scheme.Modules.pullback v.j).obj Aε)) ∧
-      Nonempty (S.X₃ ≅ (Scheme.Modules.pushforward v.j).obj ((Scheme.Modules.pullback v.j).obj Aε))
+def GrauertDualNumbers : Prop :=
+  ∀ (W : Scheme.{0}) [IsReduced W] (s : W ⟶ Spec (.of ℂ)) [LocallyOfFiniteType s]
+    (P : Scheme.{0}) (q : P ⟶ W) [IsProper q] [Flat q] (𝒜 : P.Modules)
+    [Stacks.Ample.IsInvertibleModule P 𝒜] (m : ℕ),
+    (∀ w : Spec (.of ℂ) ⟶ W, w ≫ s = 𝟙 _ →
+      Module.finrank ℂ (cohomologyOverField ℂ (pullback.snd q w)
+        ((Scheme.Modules.pullback (pullback.fst q w)).obj 𝒜) 0) = m) →
+    ∀ ξ' : Spec (.of (DualNumber ℂ)) ⟶ W, ξ' ≫ s = dualStructure →
+      2 * m ≤ Module.finrank ℂ (cohomologyOverField ℂ (pullback.snd q ξ' ≫ dualStructure)
+        ((Scheme.Modules.pullback (pullback.fst q ξ')).obj 𝒜) 0)
 ```
 
 </details>
@@ -145,7 +126,7 @@ where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Se
 >
 > CA: `OpenPareschi18Split`: `9ezQq85SPTgUxXWLAuZWrFtDSP4chu9kHKibJQWQunm9` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3de851b146afb8842298fd185910cabf7528a47f/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/15e33e9c49e85a37210597370646f618999f1861/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
 
 ```lean
 def Pareschi18Split (n : ℕ) : Prop :=
@@ -167,4 +148,4 @@ def Pareschi18Split (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@3de851b1](https://github.com/marcellop71/AbelianPetri/tree/3de851b146afb8842298fd185910cabf7528a47f) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@15e33e9c](https://github.com/marcellop71/AbelianPetri/tree/15e33e9c49e85a37210597370646f618999f1861) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
