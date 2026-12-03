@@ -35,6 +35,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `basePointRemoval` | proved | `CjTHWFgHC7BfdG5ZPehQGKM5sWYDn2ZCZeEMrT1qQRd6` |
 | [Bogomolov for stable sheaves](The-argument#bogomolov) | proved | `2wNyA595r4rwrHW69DQPWGEy3wYkhJzjUBJ5GAEdD5Yu` |
 | [The Euler characteristic of the structure sheaf](Results#r-chi) | proved | `GEQMAMY9Wt5pTyY7kaTjVx7fiePspCidn3qZ8aQs1WDN` |
+| [Serre duality for vector bundles](Results#r-bundle) | proved | `2a11gM9mjVHAaVfeg3nzZ2RGyRn2CaCPCRT8RexNFJpu` |
 | [χ(L) = h⁰(L)](Results#r-chih0) | proved | `5X3L2N9JPSe5tkM7ChPRJjv58tQTqjWyx1DzL3La72xn` |
 | [The Euler characteristic of the structure sheaf](Results#r-chi) | proved | `Cbo3VkGBsAH4WL3ioJr1KGF175jFGTSTrUYv33LiJwaG` |
 | [Degree on the curve](Results#r-curvedeg) | proved | `8mR4oc7HmNmstXBqqNZJDXfGPi21NMD2etJFCP7d9Jx2` |
@@ -42,10 +43,12 @@ project stating it over the same definitions, the status follows from the ids al
 | [Elementary modification](The-argument#elem) | proved | `DXMqWJxNApFQM3DJpMf7snngS6YTY6bmT6pEuJhmgEA2` |
 | [The evaluation map is onto](Results#r-evalepi) | proved | `9ngBvz4L2Wd1ou3YAs2oGC26jBXSirVdacFhhBNnhCbR` |
 | [A base-point-free divisor generates its line bundle](Results#r-gen) | proved | `BiLR47D7Bgh8r7myL4UkEaQTsmzSH42icKEcH4HjpMvN` |
+| [Serre duality for vector bundles](Results#r-bundle) | proved | `FJ7PgLCkYkXdT8crTigZyT463zwPqwa4earMDg6EuLQm` |
 | [The base case on the generic curve](The-argument#genericpetri) | proved | `CWjaJptAwEiB8rtkprj6UhdshyfPTq96Wyu8avH2bPwC` |
 | [The Euler characteristic of the structure sheaf](Results#r-chi) | proved | `HqohFgthu2NcSn8MXjsn5HYUFNCccKKn8ftkKBYas7U6` |
 | [Homomorphisms from homogeneous kernels](The-argument#homkernels) | proved | `C7M69xmmsWa74oQQTjEgHgjAWj45dazW2VUMfowomGJx` |
 | [One homomorphism to the curve](The-argument#homone) | proved | `4VQ3xsCHeCz5SWZ5V8W7JQpPRPrGQsrM9QeZDhvgcJxk` |
+| [Serre duality for vector bundles](Results#r-bundle) | proved | `FaDmqbeao7ZMwwGWovsTAxaGADhoiggziduah5AUX3yK` |
 | [Prop. 2.1, the Lazarsfeld–Mukai sheaf is stable](The-argument#lmstab) | proved | `7uZUHS2sGD3mXLbPBCEaYuiSgC3a3kwXWJqzsEVdGp6o` |
 | [The Lazarsfeld–Mukai kernel](The-argument#lmkernel) | proved | `AshGSd1Tv3uWEFbT61bbRtiwY4WFPTuLEYuPnebasR6m` |
 | [Global generation by a basis (Costruzione, p. 8)](Results#gen) | proved | `8xmFAsghP714mTim2q2mYDPCkSAjzDuBDc1ZCjGvYMYf` |
@@ -82,4 +85,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Trivial sheaves are semistable](Results#r-trivial) | definition | `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` |
 
 ---
-*Generated from [AbelianPetri@cbbf054a](https://github.com/marcellop71/AbelianPetri/tree/cbbf054a7a33efe7194cc25639a50a2c6b0e44bf) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@2d477353](https://github.com/marcellop71/AbelianPetri/tree/2d4773534698bc860637f00e87156c44d7150ffa) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
