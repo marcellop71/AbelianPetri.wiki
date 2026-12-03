@@ -17,7 +17,9 @@ project stating it over the same definitions, the status follows from the ids al
 | `Sard.corollary19_of_decomposed` | conditional on 1 open points | `BihcXSPfhdYpkpSQPBeDiZNnSHoHxRkrcsqwC255aVNK` |
 | `mainTheorem_of_56` | conditional on 1 open points | `CYgD4aPKnj9omQNcfEWCGgkNMpRfoayNRfFVrX9ZMb8e` |
 | `mainTheorem_of_57` | conditional on 1 open points | `89G1X7L3HAym29gLAGHQpGbdeNmqXKR4oLaBUDmCXacV` |
-| [Paris 2000](Home#main) | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
+| `mainTheorem_of_58` | conditional on 1 open points | `EPpp57B4MAret1oViA86egp5LmgythUgpG9sJEZYN95t` |
+| [Paris 2000](Home#main) | conditional on 6 open points | `6eichW3mE9G9dgBxXX3RLsUyEDHUFvy2WZ3Ni7pE5VK2` |
+| `mainTheorem_of_openPoints_bertini` | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
 | `mainTheorem_of_openPoints_class` | conditional on 6 open points | `AiuxhT9RH38LPcggVHVzeyMrKfhmiU7zLn74wXn83puj` |
 | `mainTheorem_of_openPoints_cokernel` | conditional on 4 open points | `imPymc4ex7Sze7WAq3rrgvFK6abiCoDmfEncmRR2qU1` |
@@ -30,6 +32,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_three` | conditional on 3 open points | `91mH8Zjh3dioPvuyGXQJneCaBtikDehmFcVmpczkp5j` |
 | `openCanonicalMap_of` | conditional on 2 open points | `5wG4YdVM6psze7JWNcroWWUWhVovksUSugkPpTrsBqdd` |
 | `openProp315_of` | conditional on 2 open points | `FpGCB19N3TfZ7cg22w4JAQgnxQtyEc5N9RC8uDNJWD2K` |
+| `OpenBaseLocus` | open | `EVjENqpQc39DAPqxEA2zRQ3EjrjAxfjPiWcABcUYEK4q` |
 | `OpenBertiniInput` | open | `4pnXyLsLPUjANzijj9XukAqq9kwDdLdEisDjmg36Lhb1` |
 | `OpenCanonicalMap` | open | `GndjDM2jZPMAA6YVqE14VJbMR8EHuQ7oxJoNha3hTrYo` |
 | `OpenCanonicalQuotientOnCurve` | open | `9H3VW8aREAJRhdXEPbpChxoUofSmZRvAZeZVxjGYs87q` |
@@ -86,8 +89,10 @@ project stating it over the same definitions, the status follows from the ids al
 | `P315.homIsOne_of_canonicalSequence` | proved | `AGQGMBwpQrei9Ydv4Xecxc9yd4xbsMJYfQauSLnc4w98` |
 | `P315.prop315_of_canonicalSequence` | proved | `pZB3dmM7vFcJ5BycXDHMKCQ6tVyvMFPi1Qy25vcfoN2` |
 | `Sard.liftAtSmoothPoint` | proved | `Ci7FYZtavUsDPZt4fbe2x6VnsBj8M9Sy4UQb7tRWhdKY` |
+| `SimpleBertini.forGeneral_smooth_of_simpleBasePoints` | proved | `FPNPUK2Dc5bS8D2PqoTLq18ApJmL4wp7tCwovY2B2BRc` |
 | [Adjunction](Results#r-adj) | proved | `9t7yZFvAcmunX4RiuLTgUtwQtXCkxAZTyEZHaXTfbyTT` |
 | `basePointRemoval` | proved | `CjTHWFgHC7BfdG5ZPehQGKM5sWYDn2ZCZeEMrT1qQRd6` |
+| `bertiniInput_of` | proved | `HfXe1oMgvckmbyz3kJ2cQVYCAaZUWijduGkFGF2Gyu52` |
 | [Bogomolov's inequality](Results#bog) | proved | `9aBnqhakhPvqNLecmg5LkUHECzSKM3tjtqf3R95SEYC8` |
 | [Bogomolov for stable sheaves](The-argument#bogomolov) | proved | `2wNyA595r4rwrHW69DQPWGEy3wYkhJzjUBJ5GAEdD5Yu` |
 | `canonicalMap_of_quotient` | proved | `7iE4YpijRbcVEyaqdhkUg8VeYCEUn8hEPTUcwUoWge43` |
@@ -196,4 +201,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@0eb6c670](https://github.com/marcellop71/AbelianPetri/tree/0eb6c67075a2d34a87b34a52d536a3f2fd64db9b) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@3e6b8e15](https://github.com/marcellop71/AbelianPetri/tree/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

@@ -21,11 +21,11 @@ with $`n \ge 2`$, so that every smooth $`C \in |H|`$ has genus $`g = n+1`$. Then
 
 In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic}\,X = \mathbb{Z}[L] + \mathrm{Pic}^0 X`$; the curves of $`|L|`$ are the zero schemes $`C_t`$ of the sections $`t \ne 0`$; *generic* means off the zero set of a nonzero polynomial in the coordinates of a basis of $`H^0(X, L)`$.
 
-> **Proved from** the named statements [The canonical sequence](Named-statements#cs), [The linear system](Named-statements#bert), [A Brill–Noether family over $`L`$](Named-statements#sard), [Generic smoothness at a point](Named-statements#smooth), [Trivial deformations](Named-statements#triv), [Prop. 1.8 [Pareschi]](Named-statements#par).
+> **Proved from** the named statements [The canonical sequence](Named-statements#cs), [The base locus](Named-statements#bert), [A Brill–Noether family over $`L`$](Named-statements#sard), [Generic smoothness at a point](Named-statements#smooth), [Trivial deformations](Named-statements#triv), [Prop. 1.8 [Pareschi]](Named-statements#par).
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `6eichW3mE9G9dgBxXX3RLsUyEDHUFvy2WZ3Ni7pE5VK2` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0eb6c67075a2d34a87b34a52d536a3f2fd64db9b/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,10 +50,10 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0eb6c67075a2d34a87b34a52d536a3f2fd64db9b/AbelianPetri/OpenPoints.lean#L350">OpenPoints.lean:350</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116/AbelianPetri/OpenPoints.lean#L368">OpenPoints.lean:368</a>)</summary>
 
 ```lean
-theorem mainTheorem_of_openPoints (hc : OpenCokernelClassInv) (hb : OpenBertiniInput)
+theorem mainTheorem_of_openPoints (hc : OpenCokernelClassInv) (hb : OpenBaseLocus)
     (hF : OpenExistsBNFamily) (hS : Sard.ExistsSmoothPiece) (htriv : OpenTrivialExtends)
     (hp : OpenPareschi18NormalSpan) : MainTheorem
 ```
@@ -69,7 +69,7 @@ exactly what the theorem still rests on.
 
 | kind | statements |
 |---|---|
-| named statements | 6: [The canonical sequence](Named-statements#cs), [The linear system](Named-statements#bert), [A Brill–Noether family over $`L`$](Named-statements#sard), [Generic smoothness at a point](Named-statements#smooth), [Trivial deformations](Named-statements#triv), [Prop. 1.8 [Pareschi]](Named-statements#par) |
+| named statements | 6: [The canonical sequence](Named-statements#cs), [The base locus](Named-statements#bert), [A Brill–Noether family over $`L`$](Named-statements#sard), [Generic smoothness at a point](Named-statements#smooth), [Trivial deformations](Named-statements#triv), [Prop. 1.8 [Pareschi]](Named-statements#par) |
 | CA status of the theorem | conditional, on 6 open points |
 
 ## How to read these pages
@@ -95,4 +95,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@0eb6c670](https://github.com/marcellop71/AbelianPetri/tree/0eb6c67075a2d34a87b34a52d536a3f2fd64db9b) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@3e6b8e15](https://github.com/marcellop71/AbelianPetri/tree/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

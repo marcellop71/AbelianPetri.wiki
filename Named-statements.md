@@ -22,7 +22,7 @@ $`0 \to \mathcal{O}_X^h \to E_{C,A} \to i_*(A^\vee \otimes K_C) \to 0`$ is exact
 >
 > CA: `OpenCokernelClassInv`: `2Grzq1UqceQYscPKJupDt5F9EipUtGPgVAw2B3RFpfeV` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CokernelClassInv</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0eb6c67075a2d34a87b34a52d536a3f2fd64db9b/AbelianPetri/CokernelInvertible.lean#L345">CokernelInvertible.lean:345</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CokernelClassInv</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116/AbelianPetri/CokernelInvertible.lean#L345">CokernelInvertible.lean:345</a>)</summary>
 
 ```lean
 def CokernelClassInv (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
@@ -59,23 +59,25 @@ abstractly trivial, so $`A`$ extends along them for free.
 
 <a id="bert"></a>
 
-### Named statement (The linear system)
+### Named statement (The base locus)
 
-For $`n \ge 3`$, $`|L|`$ has no base points; for $`n = 2`$, the generic $`C \in |L|`$ is smooth (there
-$`|L|`$ has 4 base points, at which the members meet transversally). Bertini in characteristic 0
-for a base-point-free system is [proved](Results#bert), so for $`n \ge 3`$ the generic
-$`C \in |L|`$ is smooth of genus $`n + 1`$.
+For $`n \ge 3`$, $`|L|`$ has no base points; for $`n = 2`$, its base points are closed and simple
+(some member is smooth at each). Bertini in characteristic 0 is [proved](Results#bert) for such
+systems, so the generic $`C \in |L|`$ is smooth of genus $`n + 1`$. Classically: a $`(1, n)`$
+polarisation with $`n \ge 3`$ has base points only along an elliptic curve $`E`$ with $`E \cdot L = 1`$,
+excluded when $`\mathrm{NS}(X) = \mathbb{Z}L`$; for $`n = 2`$ the 4 base points are permuted freely by
+$`K(L) \cong (\mathbb{Z}/2)^2`$ and $`L^2 = 4`$, so the members meet transversally there.
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenBertiniInput`: `4pnXyLsLPUjANzijj9XukAqq9kwDdLdEisDjmg36Lhb1` (open)
+> CA: `OpenBaseLocus`: `EVjENqpQc39DAPqxEA2zRQ3EjrjAxfjPiWcABcUYEK4q` (open)
 
-<details><summary>Lean: <code>AbelianPetri.BertiniInput</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0eb6c67075a2d34a87b34a52d536a3f2fd64db9b/AbelianPetri/CharZeroBertini.lean#L877">CharZeroBertini.lean:877</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.BaseLocus</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116/AbelianPetri/SimpleBasePoints.lean#L646">SimpleBasePoints.lean:646</a>)</summary>
 
 ```lean
-def BertiniInput (X : Over (Spec (.of ℂ))) (L : X.left.Modules)
+def BaseLocus (X : Over (Spec (.of ℂ))) (L : X.left.Modules)
     [Stacks.Ample.IsInvertibleModule X.left L] (n : ℕ) : Prop :=
-  (3 ≤ n → LinearSystemBasePointFree X L) ∧ (n = 2 → InfBN.SmoothGenerically X L n)
+  (3 ≤ n → LinearSystemBasePointFree X L) ∧ (n = 2 → SimpleBasePoints X L)
 ```
 
 </details>
@@ -94,7 +96,7 @@ $`V(t + \varepsilon u)`$.
 >
 > CA: `OpenExistsBNFamily`: `51UG54oPrdAHfCfGoGWoMgBMEimrAMCcC9CCgv3rXDY8` (open)
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0eb6c67075a2d34a87b34a52d536a3f2fd64db9b/AbelianPetri/SardDecomposition.lean#L450">SardDecomposition.lean:450</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116/AbelianPetri/SardDecomposition.lean#L450">SardDecomposition.lean:450</a>)</summary>
 
 ```lean
 def ExistsBNFamily : Prop := ∀ b : Fin n → Γ(L, ⊤), IsCoordBasis X L b → Nonempty (BNFamily X L n b)
@@ -111,7 +113,7 @@ Zariski-dense image, has a complex point of a piece smooth over $`\mathbb{A}^m`$
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsSmoothPiece</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0eb6c67075a2d34a87b34a52d536a3f2fd64db9b/AbelianPetri/SardDecomposition.lean#L297">SardDecomposition.lean:297</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsSmoothPiece</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116/AbelianPetri/SardDecomposition.lean#L297">SardDecomposition.lean:297</a>)</summary>
 
 ```lean
 def ExistsSmoothPiece : Prop :=
@@ -135,7 +137,7 @@ sections.
 >
 > CA: `OpenTrivialExtends`: `3aQ3aGJTAwZJRkQc4yARSuhNmrzY1VXX138aQQhqAAoz` (open)
 
-<details><summary>Lean: <code>AbelianPetri.TrivialExtends</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0eb6c67075a2d34a87b34a52d536a3f2fd64db9b/AbelianPetri/SardDecomposition.lean#L97">SardDecomposition.lean:97</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.TrivialExtends</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116/AbelianPetri/SardDecomposition.lean#L97">SardDecomposition.lean:97</a>)</summary>
 
 ```lean
 def TrivialExtends : Prop :=
@@ -164,7 +166,7 @@ and abstractly trivial ones (vector fields of $`X`$); together they span $`H^0(N
 >
 > CA: `OpenPareschi18NormalSpan`: `Aws1KPSorAXzPN8fTFwEvaQDxfj3dyzw8mUNd72w2cof` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18NormalSpan</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0eb6c67075a2d34a87b34a52d536a3f2fd64db9b/AbelianPetri/SardDecomposition.lean#L132">SardDecomposition.lean:132</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18NormalSpan</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116/AbelianPetri/SardDecomposition.lean#L132">SardDecomposition.lean:132</a>)</summary>
 
 ```lean
 def Pareschi18NormalSpan (n : ℕ) : Prop :=
@@ -188,4 +190,4 @@ def Pareschi18NormalSpan (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@0eb6c670](https://github.com/marcellop71/AbelianPetri/tree/0eb6c67075a2d34a87b34a52d536a3f2fd64db9b) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@3e6b8e15](https://github.com/marcellop71/AbelianPetri/tree/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
