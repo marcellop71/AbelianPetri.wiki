@@ -23,9 +23,9 @@ In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic
 
 > **Proved from** the named statements [Prop. 1.8 [Pareschi]](Named-statements#par).
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `3wuyDvUweA8dwahDiHMpK4VaKahjkAhL13jQx7j2qsMy` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `36PAQTcafirzDtaufoNyyKy1GwBeSTvP68FDzkWGYJom` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/7ba39b804f1b33e4d978f38319f1c716314cd4b6/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3a67a4e837d8d2d6f8c211e70aa5e3b8cbb7c0db/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,10 +50,10 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/7ba39b804f1b33e4d978f38319f1c716314cd4b6/AbelianPetri/OpenPoints.lean#L1104">OpenPoints.lean:1104</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3a67a4e837d8d2d6f8c211e70aa5e3b8cbb7c0db/AbelianPetri/OpenPoints.lean#L1120">OpenPoints.lean:1120</a>)</summary>
 
 ```lean
-theorem mainTheorem_of_openPoints (hler : OpenKLChiKernelLe) (hS : OpenBNStratumPoincare)
+theorem mainTheorem_of_openPoints (hred : OpenKLStalkReduced) (hS : OpenBNStratumPoincare)
     (hp : OpenPareschi18Split) : MainTheorem
 ```
 
@@ -68,7 +68,7 @@ exactly what the theorem still rests on.
 
 | kind | statements |
 |---|---|
-| named statements | 3: [Leray along the first factor](Named-statements#kl), [Brill–Noether strata over $`L`$](Named-statements#sard), [Prop. 1.8 [Pareschi]](Named-statements#par) |
+| named statements | 3: [$`K(L)`$ is reduced](Named-statements#kl), [Brill–Noether strata over $`L`$](Named-statements#sard), [Prop. 1.8 [Pareschi]](Named-statements#par) |
 | CA status of the theorem | conditional, on 3 open points |
 
 ## How to read these pages
@@ -94,4 +94,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@7ba39b80](https://github.com/marcellop71/AbelianPetri/tree/7ba39b804f1b33e4d978f38319f1c716314cd4b6) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@3a67a4e8](https://github.com/marcellop71/AbelianPetri/tree/3a67a4e837d8d2d6f8c211e70aa5e3b8cbb7c0db) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

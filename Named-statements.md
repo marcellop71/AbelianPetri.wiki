@@ -34,21 +34,26 @@ and translations by it preserve the base locus and act freely on its points ([pr
 Its order is at least $`\chi(L)^2 = n^2`$ by Mumford's argument on $`X \times X`$ with
 $`M = \mu^* L \otimes \mathrm{pr}_2^* L^\vee`$: the shear $`(x, y) \mapsto (x + y, y)`$ carries
 $`\mathrm{pr}_1^* L \otimes \mathrm{pr}_2^* L^\vee`$ to $`M`$ (proved), and Künneth $`\chi(\mathrm{pr}_1^* L \otimes \mathrm{pr}_2^* L^\vee) = \chi(L)\chi(L^\vee)`$ is
-[proved](Results#bert) (Leray along the second factor). What is left:
+[proved](Results#bert) (Leray along the second factor). $`R^i \mathrm{pr}_{1*} M`$ vanishes for $`i \ne 2`$ and $`R^2`$ lives on
+$`K(L)`$, which is closed and finite (all [proved](Results#bert)); $`\chi(M) \le |K(L)|`$ follows once
+each stalk has length one. What is left:
 
 <a id="kl"></a>
 
-### Named statement (Leray along the first factor)
+### Named statement ($`K(L)`$ is reduced)
 
-$`\chi(M) \le |K(L)|`$: the higher direct images $`R^i \mathrm{pr}_{1*} M`$ live on $`K(L)`$, only for
-$`i = 2`$, with length one at each point.
+The maximal ideal of $`\mathcal{O}_{X,x}`$ kills the stalk of $`R^2 \mathrm{pr}_{1*} M`$ at each point
+$`x \in K(L)`$; this is the reducedness of $`K(L)`$ (Cartier, characteristic $`0`$).
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/7ba39b804f1b33e4d978f38319f1c716314cd4b6/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MumfordRTwoStalkReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3a67a4e837d8d2d6f8c211e70aa5e3b8cbb7c0db/AbelianPetri/MumfordStalks.lean#L259">MumfordStalks.lean:259</a>)</summary>
 
 ```lean
-def ChiKernelLe : Prop := chi (X ⊗ X) (mumfordBundle X L) ≤ Nat.card (kernelSet X L)
+def MumfordRTwoStalkReduced : Prop :=
+  ∀ x ∈ _root_.SheafOfModules.supp (R2 X L),
+    ∀ r ∈ IsLocalRing.maximalIdeal (X.left.presheaf.stalk x),
+      ∀ f : (Scheme.Modules.presheaf (R2 X L)).stalk x, r • f = 0
 ```
 
 </details>
@@ -68,7 +73,7 @@ restriction to each curve $`C_c`$ at a point $`(c, D)`$ is $`\mathcal{O}(D)`$.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/7ba39b804f1b33e4d978f38319f1c716314cd4b6/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3a67a4e837d8d2d6f8c211e70aa5e3b8cbb7c0db/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
 
 ```lean
 def ExistsBNStratumPoincare : Prop :=
@@ -104,7 +109,7 @@ where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Se
 >
 > CA: `OpenPareschi18Split`: `9ezQq85SPTgUxXWLAuZWrFtDSP4chu9kHKibJQWQunm9` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/7ba39b804f1b33e4d978f38319f1c716314cd4b6/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3a67a4e837d8d2d6f8c211e70aa5e3b8cbb7c0db/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
 
 ```lean
 def Pareschi18Split (n : ℕ) : Prop :=
@@ -126,4 +131,4 @@ def Pareschi18Split (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@7ba39b80](https://github.com/marcellop71/AbelianPetri/tree/7ba39b804f1b33e4d978f38319f1c716314cd4b6) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@3a67a4e8](https://github.com/marcellop71/AbelianPetri/tree/3a67a4e837d8d2d6f8c211e70aa5e3b8cbb7c0db) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
