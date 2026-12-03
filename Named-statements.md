@@ -15,18 +15,17 @@ published as a CA open point (`OpenPoints.lean`).
 
 For $`K`$ canonical, the map $`\iota \colon H^0(A)^\vee \otimes \mathcal{O}_X \to E_{C,A}`$ dual to
 $`E^\vee \subset H^0(A) \otimes \mathcal{O}_X`$ is injective and its cokernel is $`i_*N`$ for a sheaf
-$`N`$ on $`C`$ (both [proved](Results#cs)). The statement: $`N`$ is a line bundle with
-$`N \otimes A \cong L|_C`$; classically $`\mathcal{E}xt^1(i_*A, \mathcal{O}_X) \cong i_*(A^\vee \otimes K_C)`$ (p. 8, §3). Then
+$`N`$ on $`C`$, a line bundle (all [proved](Results#cs)). The statement: $`N \otimes A \cong L|_C`$; classically $`\mathcal{E}xt^1(i_*A, \mathcal{O}_X) \cong i_*(A^\vee \otimes K_C)`$ (p. 8, §3). Then
 $`0 \to \mathcal{O}_X^h \to E_{C,A} \to i_*(A^\vee \otimes K_C) \to 0`$ is exact.
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenCokernelClass`: `6kFX9rZA1UtJTL6tWMc1TieceDmJhMu1Bsuu4cuHaQYk` (open)
+> CA: `OpenCokernelClassInv`: `2Grzq1UqceQYscPKJupDt5F9EipUtGPgVAw2B3RFpfeV` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CokernelClass</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/764aa62f8553b4667044e499eb1556ae9fdeba35/AbelianPetri/CokernelImage.lean#L293">CokernelImage.lean:293</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CokernelClassInv</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/14f966199baeb63899b83882f9a93e68717adf6f/AbelianPetri/CokernelInvertible.lean#L345">CokernelInvertible.lean:345</a>)</summary>
 
 ```lean
-def CokernelClass (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
+def CokernelClassInv (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
     (L : X.left.Modules) [Stacks.Ample.IsInvertibleModule X.left L] : Prop :=
   ∀ (t : Γ(L, ⊤)) [IsProper (curveOf X L t)] [Smooth (curveOf X L t)] [IsCurve ℂ (curveOf X L t)]
     [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
@@ -34,12 +33,12 @@ def CokernelClass (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
     (s : Fin (h0 (curveOf X L t) D) → (pushedLineBundle L t D).sections),
     IsCanonicalDivisor (curveOf X L t) K → IsBasePointFree (curveOf X L t) D →
     IsLMData L t D s →
-    ∀ (N : (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.Modules),
-      Nonempty ((Scheme.Modules.pushforward (curveι L t)).obj N ≅ cokernel (lmIota _ s)) →
-    ∃ (hN : Stacks.SheafOfModules.IsInvertible
+    ∀ (N : (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.Modules)
+      (hN : Stacks.SheafOfModules.IsInvertible
         (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.sheaf.obj
-        (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.ringCatSheaf.property N)
-      (hM : Stacks.SheafOfModules.IsInvertible
+        (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.ringCatSheaf.property N),
+      Nonempty ((Scheme.Modules.pushforward (curveι L t)).obj N ≅ cokernel (lmIota _ s)) →
+    ∃ (hM : Stacks.SheafOfModules.IsInvertible
         (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.sheaf.obj
         (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.ringCatSheaf.property
         ((Scheme.Modules.pullback (curveι L t)).obj L)),
@@ -71,7 +70,7 @@ $`C \in |L|`$ is smooth of genus $`n + 1`$.
 >
 > CA: `OpenBertiniInput`: `4pnXyLsLPUjANzijj9XukAqq9kwDdLdEisDjmg36Lhb1` (open)
 
-<details><summary>Lean: <code>AbelianPetri.BertiniInput</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/764aa62f8553b4667044e499eb1556ae9fdeba35/AbelianPetri/CharZeroBertini.lean#L877">CharZeroBertini.lean:877</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.BertiniInput</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/14f966199baeb63899b83882f9a93e68717adf6f/AbelianPetri/CharZeroBertini.lean#L877">CharZeroBertini.lean:877</a>)</summary>
 
 ```lean
 def BertiniInput (X : Over (Spec (.of ℂ))) (L : X.left.Modules)
@@ -95,7 +94,7 @@ $`V(t + \varepsilon u)`$.
 >
 > CA: `OpenExistsBNFamily`: `51UG54oPrdAHfCfGoGWoMgBMEimrAMCcC9CCgv3rXDY8` (open)
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/764aa62f8553b4667044e499eb1556ae9fdeba35/AbelianPetri/SardDecomposition.lean#L446">SardDecomposition.lean:446</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/14f966199baeb63899b83882f9a93e68717adf6f/AbelianPetri/SardDecomposition.lean#L446">SardDecomposition.lean:446</a>)</summary>
 
 ```lean
 def ExistsBNFamily : Prop := ∀ b : Fin n → Γ(L, ⊤), IsCoordBasis X L b → Nonempty (BNFamily X L n b)
@@ -112,7 +111,7 @@ Zariski-dense image, has a complex point of a piece smooth over $`\mathbb{A}^m`$
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsSmoothPiece</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/764aa62f8553b4667044e499eb1556ae9fdeba35/AbelianPetri/SardDecomposition.lean#L293">SardDecomposition.lean:293</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsSmoothPiece</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/14f966199baeb63899b83882f9a93e68717adf6f/AbelianPetri/SardDecomposition.lean#L293">SardDecomposition.lean:293</a>)</summary>
 
 ```lean
 def ExistsSmoothPiece : Prop :=
@@ -136,7 +135,7 @@ sections.
 >
 > CA: `OpenTrivialExtends`: `3aQ3aGJTAwZJRkQc4yARSuhNmrzY1VXX138aQQhqAAoz` (open)
 
-<details><summary>Lean: <code>AbelianPetri.TrivialExtends</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/764aa62f8553b4667044e499eb1556ae9fdeba35/AbelianPetri/SardDecomposition.lean#L97">SardDecomposition.lean:97</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.TrivialExtends</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/14f966199baeb63899b83882f9a93e68717adf6f/AbelianPetri/SardDecomposition.lean#L97">SardDecomposition.lean:97</a>)</summary>
 
 ```lean
 def TrivialExtends : Prop :=
@@ -165,7 +164,7 @@ and abstractly trivial ones (vector fields of $`X`$); together they span $`H^0(N
 >
 > CA: `OpenPareschi18NormalSpan`: `6yosVKxQUzutgFB4gNZx7cf6baho8FXKeSXRMtkAP4hn` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18NormalSpan</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/764aa62f8553b4667044e499eb1556ae9fdeba35/AbelianPetri/SardDecomposition.lean#L129">SardDecomposition.lean:129</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18NormalSpan</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/14f966199baeb63899b83882f9a93e68717adf6f/AbelianPetri/SardDecomposition.lean#L129">SardDecomposition.lean:129</a>)</summary>
 
 ```lean
 def Pareschi18NormalSpan (n : ℕ) : Prop :=
@@ -188,4 +187,4 @@ def Pareschi18NormalSpan (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@764aa62f](https://github.com/marcellop71/AbelianPetri/tree/764aa62f8553b4667044e499eb1556ae9fdeba35) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@14f96619](https://github.com/marcellop71/AbelianPetri/tree/14f966199baeb63899b83882f9a93e68717adf6f) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

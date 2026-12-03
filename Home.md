@@ -23,9 +23,9 @@ In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic
 
 > **Proved from** the named statements [The canonical sequence](Named-statements#cs), [The linear system](Named-statements#bert), [A Brill–Noether family over $`L`$](Named-statements#sard), [Generic smoothness at a point](Named-statements#smooth), [Trivial deformations](Named-statements#triv), [Prop. 1.8 [Pareschi]](Named-statements#par).
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `E2wWPc2Nxu88729mknGgjdfrPBgqzjPmopiBQ1X6qBQv` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `9fJ5BzGFQTiUPWd2MA5UnN8WW9hNx89HhrdNgoKM8aCV` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/764aa62f8553b4667044e499eb1556ae9fdeba35/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/14f966199baeb63899b83882f9a93e68717adf6f/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,10 +50,10 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/764aa62f8553b4667044e499eb1556ae9fdeba35/AbelianPetri/OpenPoints.lean#L333">OpenPoints.lean:333</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/14f966199baeb63899b83882f9a93e68717adf6f/AbelianPetri/OpenPoints.lean#L350">OpenPoints.lean:350</a>)</summary>
 
 ```lean
-theorem mainTheorem_of_openPoints (hc : OpenCokernelClass) (hb : OpenBertiniInput)
+theorem mainTheorem_of_openPoints (hc : OpenCokernelClassInv) (hb : OpenBertiniInput)
     (hF : OpenExistsBNFamily) (hS : Sard.ExistsSmoothPiece) (htriv : OpenTrivialExtends)
     (hp : OpenPareschi18NormalSpan) : MainTheorem
 ```
@@ -95,4 +95,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@764aa62f](https://github.com/marcellop71/AbelianPetri/tree/764aa62f8553b4667044e499eb1556ae9fdeba35) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@14f96619](https://github.com/marcellop71/AbelianPetri/tree/14f966199baeb63899b83882f9a93e68717adf6f) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

@@ -16,8 +16,10 @@ project stating it over the same definitions, the status follows from the ids al
 |---|---|---|
 | `Sard.corollary19_of_decomposed` | conditional on 1 open points | `2yzsNPFtpmnJjQ5Zx389ALgRWLQtchUbBMgVJAnm4c9G` |
 | `mainTheorem_of_56` | conditional on 1 open points | `9RyFHatVkhrBWke9TDs4rjUSQUaARTNJtzBZkjtZfaE1` |
-| [Paris 2000](Home#main) | conditional on 6 open points | `E2wWPc2Nxu88729mknGgjdfrPBgqzjPmopiBQ1X6qBQv` |
+| `mainTheorem_of_57` | conditional on 1 open points | `2hgUfH8t4w8wp8oKKRjmT2p9xjmSfKFGpR4YLFNNxr1o` |
+| [Paris 2000](Home#main) | conditional on 6 open points | `9fJ5BzGFQTiUPWd2MA5UnN8WW9hNx89HhrdNgoKM8aCV` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
+| `mainTheorem_of_openPoints_class` | conditional on 6 open points | `E2wWPc2Nxu88729mknGgjdfrPBgqzjPmopiBQ1X6qBQv` |
 | `mainTheorem_of_openPoints_cokernel` | conditional on 4 open points | `imPymc4ex7Sze7WAq3rrgvFK6abiCoDmfEncmRR2qU1` |
 | `mainTheorem_of_openPoints_deformations` | conditional on 4 open points | `HqMV2Tnasa3DEyvSHq2JLtSU99rukipbXe1KR1Kbg9WC` |
 | `mainTheorem_of_openPoints_five` | conditional on 5 open points | `BxWPuVY7Cf3awE7Z3FTjzw7QgwrFmyJmSEKCop7p8uuL` |
@@ -33,6 +35,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenCanonicalQuotientOnCurve` | open | `9H3VW8aREAJRhdXEPbpChxoUofSmZRvAZeZVxjGYs87q` |
 | `OpenCanonicalSequence` | open | `DJkUAx7bExbP8jx5TAUKgKuGA27bDaFganvQVznUW2Sn` |
 | `OpenCokernelClass` | open | `6kFX9rZA1UtJTL6tWMc1TieceDmJhMu1Bsuu4cuHaQYk` |
+| `OpenCokernelClassInv` | open | `2Grzq1UqceQYscPKJupDt5F9EipUtGPgVAw2B3RFpfeV` |
 | `OpenCokernelOnCurve` | open | `BErxECd1XUEGBJ4ZhDA9VbBDgFCwgjBWNMBvpR3AgszW` |
 | `OpenExistsBNFamily` | open | `51UG54oPrdAHfCfGoGWoMgBMEimrAMCcC9CCgv3rXDY8` |
 | `OpenInfinitesimalCriterion` | open | `9Y8R3hLr8onsh9ZyAPBV2yNDgfapZLKEGnpDygvPVZtC` |
@@ -54,6 +57,8 @@ project stating it over the same definitions, the status follows from the ids al
 | `CanSeq.cokernelOnCurve_of_class` | proved | `8ZpyXsqkSqran5Q4LdXF1ZKiDCWg3ReGzQ2XT3nCgyEX` |
 | `CanSeq.cokernel_lmIota_mem_essImage` | proved | `8CPLd1wvZXdEuXZPDymHNcRRQaRD18KQkn535G26HXYw` |
 | `CanSeq.essImage_of_germ` | proved | `7bQZxGFcvrVVZjSTkCpAraMkmgZQQ98HXe7ZjhWEy153` |
+| `CanSeq.exists_cokernel_transpose` | proved | `7sVLw7VuBDS3BKGY84Tt98JASRM7cfhNj53WVd2Mi5PF` |
+| `CanSeq.isInvertible_of_pushforward_iso_cokernel` | proved | `5mL7gX2xUePSwkmKxmPdYDj75yxus7xqUS25ZjpcDEYc` |
 | `CanSeq.mono_lmIota` | proved | `4FCSsmcZ9q4L97rmRkewub7irPgvXuMMmooYUGSHbKjB` |
 | `CharZeroBertini.forGeneral_smooth_of_charZero` | proved | `2NfN4yJ1egT2suMHPacafT41MJcJYV5HCbXKUpdco7nS` |
 | `ChiEndCore.detCore` | proved | `F96EzrB3T4oWRsDnJZVtLFVNebn27maLFy6U5FCgiURu` |
@@ -191,4 +196,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@764aa62f](https://github.com/marcellop71/AbelianPetri/tree/764aa62f8553b4667044e499eb1556ae9fdeba35) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@14f96619](https://github.com/marcellop71/AbelianPetri/tree/14f966199baeb63899b83882f9a93e68717adf6f) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
