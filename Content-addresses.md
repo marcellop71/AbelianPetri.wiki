@@ -36,6 +36,7 @@ project stating it over the same definitions, the status follows from the ids al
 | [Degree on the curve](Results#r-curvedeg) | proved | `8mR4oc7HmNmstXBqqNZJDXfGPi21NMD2etJFCP7d9Jx2` |
 | [Quotients on the curve](Results#r-quot) | proved | `GL6VxLjMMYdtrpKPz7xALjvaVieW1pah1qj1CgRuRzvq` |
 | [Elementary modification](The-argument#elem) | proved | `DXMqWJxNApFQM3DJpMf7snngS6YTY6bmT6pEuJhmgEA2` |
+| [The evaluation map is onto](Results#r-evalepi) | proved | `4Fgzt724goR3aTDnFtPGXVxExfPggPEDbTcHUSAYB6GW` |
 | [A base-point-free divisor generates its line bundle](Results#r-gen) | proved | `BiLR47D7Bgh8r7myL4UkEaQTsmzSH42icKEcH4HjpMvN` |
 | [The base case on the generic curve](The-argument#genericpetri) | proved | `CWjaJptAwEiB8rtkprj6UhdshyfPTq96Wyu8avH2bPwC` |
 | [Homomorphisms from homogeneous kernels](The-argument#homkernels) | proved | `C7M69xmmsWa74oQQTjEgHgjAWj45dazW2VUMfowomGJx` |
@@ -73,4 +74,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Trivial sheaves are semistable](Results#r-trivial) | definition | `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` |
 
 ---
-*Generated from [AbelianPetri@626143f1](https://github.com/marcellop71/AbelianPetri/tree/626143f13a05cd9b64b3c9f72f69ddf61cd10a6a) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@ffbf1ebe](https://github.com/marcellop71/AbelianPetri/tree/ffbf1ebed16a385c90a858fc7d5dfd774c47f142) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
