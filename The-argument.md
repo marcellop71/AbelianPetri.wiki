@@ -19,7 +19,7 @@ Bogomolov's inequality for the stable Lazarsfeld–Mukai sheaf of $`A`$ gives $`
 >
 > CA: `part1_of`: `CpVJQiphfzPFoMS15PAwrTVrvPABHk7X4ePfZzmCYbCx` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.part1_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/NoLineBundle.lean#L130">NoLineBundle.lean:130</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.part1_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/NoLineBundle.lean#L130">NoLineBundle.lean:130</a>)</summary>
 
 ```lean
 theorem part1_of (X : Over (Spec (.of ℂ))) [IsIntegral X.left] (L : X.left.Modules)
@@ -48,7 +48,7 @@ The argument is the dual of the thesis's and avoids homogeneous sheaves.
 >
 > CA: `LazarsfeldMukaiStable`: `HBLGdrnzJKETcbVPKiehzaJPHp1cshkamugx6LyJxn9k` (definition); `lazarsfeldMukaiStable_of`: `7uZUHS2sGD3mXLbPBCEaYuiSgC3a3kwXWJqzsEVdGp6o` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.LazarsfeldMukaiStable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/NoLineBundle.lean#L76">NoLineBundle.lean:76</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.LazarsfeldMukaiStable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/NoLineBundle.lean#L76">NoLineBundle.lean:76</a>)</summary>
 
 ```lean
 def LazarsfeldMukaiStable : Prop :=
@@ -66,7 +66,7 @@ def LazarsfeldMukaiStable : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.lazarsfeldMukaiStable_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/LMStability.lean#L98">LMStability.lean:98</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.lazarsfeldMukaiStable_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/LMStability.lean#L98">LMStability.lean:98</a>)</summary>
 
 ```lean
 theorem lazarsfeldMukaiStable_of {X : Over (Spec (.of ℂ))} [IsIntegral X.left]
@@ -97,7 +97,7 @@ torsion free as a subsheaf of $`\mathcal{O}_X^h`$.
 >
 > CA: `LMConstruction`: `HBLGdrnzJKETcbVPKiehzaJPHp1cshkamugx6LyJxn9k` (definition); `lmConstruction_of`: `AshGSd1Tv3uWEFbT61bbRtiwY4WFPTuLEYuPnebasR6m` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.LMConstruction</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/LMStability.lean#L44">LMStability.lean:44</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.LMConstruction</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/LMStability.lean#L44">LMStability.lean:44</a>)</summary>
 
 ```lean
 def LMConstruction : Prop :=
@@ -117,7 +117,7 @@ def LMConstruction : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.lmConstruction_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/LMKernel.lean#L84">LMKernel.lean:84</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.lmConstruction_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/LMKernel.lean#L84">LMKernel.lean:84</a>)</summary>
 
 ```lean
 theorem lmConstruction_of (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVariety ℂ X]
@@ -139,7 +139,7 @@ A nonzero subsheaf of $`E^\vee_{C,A}`$ has $`c_1 \cdot H < 0`$.
 >
 > CA: `LMNoFlatSubsheaf`: `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` (definition); `lmNoFlatSubsheaf_of`: `J2PPhuHz1XNPhLipiTfvvKQcP3JtQRGF7ANW7DVQegJp` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.LMNoFlatSubsheaf</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/LMStability.lean#L61">LMStability.lean:61</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.LMNoFlatSubsheaf</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/LMStability.lean#L61">LMStability.lean:61</a>)</summary>
 
 ```lean
 def LMNoFlatSubsheaf : Prop :=
@@ -154,7 +154,7 @@ def LMNoFlatSubsheaf : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.lmNoFlatSubsheaf_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/NoFlat.lean#L114">NoFlat.lean:114</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.lmNoFlatSubsheaf_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/NoFlat.lean#L114">NoFlat.lean:114</a>)</summary>
 
 ```lean
 theorem lmNoFlatSubsheaf_of {X : Over (Spec (.of ℂ))} [IsIntegral X.left]
@@ -175,7 +175,7 @@ $`\lambda(F) \ge 0`$ for $`\mu_H`$-stable $`F`$, from the semistable form.
 >
 > CA: `Bogomolov`: `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` (definition); `bogomolov_of_semistable`: `2wNyA595r4rwrHW69DQPWGEy3wYkhJzjUBJ5GAEdD5Yu` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.Bogomolov</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/NoLineBundle.lean#L92">NoLineBundle.lean:92</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Bogomolov</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/NoLineBundle.lean#L92">NoLineBundle.lean:92</a>)</summary>
 
 ```lean
 def Bogomolov : Prop :=
@@ -183,7 +183,7 @@ def Bogomolov : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.bogomolov_of_semistable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/NoLineBundle.lean#L106">NoLineBundle.lean:106</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.bogomolov_of_semistable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/NoLineBundle.lean#L106">NoLineBundle.lean:106</a>)</summary>
 
 ```lean
 theorem bogomolov_of_semistable {X : Over (Spec (.of ℂ))} [IsIntegral X.left]
@@ -210,7 +210,7 @@ does not state).
 >
 > CA: `part2_of`: `EM2Cjvs2hYxke9ouzjeLzDMx3rvFB5YsqrsQqeRGFaEN` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.part2_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/GenericPetri.lean#L129">GenericPetri.lean:129</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.part2_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/GenericPetri.lean#L129">GenericPetri.lean:129</a>)</summary>
 
 ```lean
 theorem part2_of (X : Over (Spec (.of ℂ))) (L : X.left.Modules) (n : ℕ)
@@ -234,7 +234,7 @@ $`\hom(E_{C,A}, i_*(A^\vee \otimes K_C)) = 1`$ on every smooth $`C`$.
 >
 > CA: `GenericPetriBasePointFree`: `4NoqPdGLXf1z3wHFFoe4oPWJvCZR6kpRDvZSPK1RNGzA` (definition); `genericPetri_of`: `CWjaJptAwEiB8rtkprj6UhdshyfPTq96Wyu8avH2bPwC` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.GenericPetriBasePointFree</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/GenericPetri.lean#L44">GenericPetri.lean:44</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.GenericPetriBasePointFree</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/GenericPetri.lean#L44">GenericPetri.lean:44</a>)</summary>
 
 ```lean
 def GenericPetriBasePointFree (X : Over (Spec (.of ℂ))) (L : X.left.Modules) (n : ℕ) : Prop :=
@@ -248,7 +248,7 @@ def GenericPetriBasePointFree (X : Over (Spec (.of ℂ))) (L : X.left.Modules) (
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.genericPetri_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/GenericPetri.lean#L117">GenericPetri.lean:117</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.genericPetri_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/GenericPetri.lean#L117">GenericPetri.lean:117</a>)</summary>
 
 ```lean
 theorem genericPetri_of {X : Over (Spec (.of ℂ))} {L : X.left.Modules} {n : ℕ}
@@ -269,7 +269,7 @@ $`\hom(E_{C,A}, i_*(A^\vee \otimes K_C)) = 1`$.
 >
 > CA: `HomIsOne`: `4NoqPdGLXf1z3wHFFoe4oPWJvCZR6kpRDvZSPK1RNGzA` (definition); `homIsOne_of`: `4VQ3xsCHeCz5SWZ5V8W7JQpPRPrGQsrM9QeZDhvgcJxk` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.HomIsOne</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/GenericPetri.lean#L105">GenericPetri.lean:105</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.HomIsOne</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/GenericPetri.lean#L105">GenericPetri.lean:105</a>)</summary>
 
 ```lean
 def HomIsOne (X : Over (Spec (.of ℂ))) (L : X.left.Modules) (n : ℕ) : Prop :=
@@ -277,7 +277,7 @@ def HomIsOne (X : Over (Spec (.of ℂ))) (L : X.left.Modules) (n : ℕ) : Prop :
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.homIsOne_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/Homogeneous.lean#L104">Homogeneous.lean:104</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.homIsOne_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/Homogeneous.lean#L104">Homogeneous.lean:104</a>)</summary>
 
 ```lean
 theorem homIsOne_of (hdim : topologicalKrullDim X.left = 2) (hAdj : Adjunction X L n) (hχn : chi X L = n) (hn : 2 ≤ n)
@@ -299,7 +299,7 @@ Every nonzero $`\varphi : E_{C,A} \to i_*(A^\vee \otimes K_C)`$ is surjective.
 >
 > CA: `prop_3_1`: `XbqmyLStZyL9E2cH3ZnjZQFxNmLAH2eWx3X7cehRk5k` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.prop_3_1</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/LMBundleMaps.lean#L102">LMBundleMaps.lean:102</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.prop_3_1</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/LMBundleMaps.lean#L102">LMBundleMaps.lean:102</a>)</summary>
 
 ```lean
 theorem prop_3_1 (hdiv : DegreeDivisible X L) (hχ : 0 < chi X L)
@@ -327,7 +327,7 @@ The kernel of every nonzero $`\varphi : E_{C,A} \to i_*(A^\vee \otimes K_C)`$ is
 >
 > CA: `prop_3_3`: `4K4ewRtvkZktSgMwz7juW2yEq5xdyRZmckHrokSpQxut` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.prop_3_3</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/Homogeneous.lean#L82">Homogeneous.lean:82</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.prop_3_3</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/Homogeneous.lean#L82">Homogeneous.lean:82</a>)</summary>
 
 ```lean
 theorem prop_3_3 (hdiv : DegreeDivisible X L) (hχ : 0 < chi X L)
@@ -357,7 +357,7 @@ $`\hom(E_{C,A}, i_*(A^\vee \otimes K_C)) = 1`$.
 >
 > CA: `HomFromHomogeneousKernels`: `6BEbuna1Vgby3nasWdrhi1B8sLyq1cMCQWSJjzAXsZyW` (definition); `homFromHomogeneousKernels_of`: `6t89ufM7tho5u6JizMqUvfvQjSkWkAPsi6MnjgnRZJ86` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.HomFromHomogeneousKernels</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/Homogeneous.lean#L68">Homogeneous.lean:68</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.HomFromHomogeneousKernels</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/Homogeneous.lean#L68">Homogeneous.lean:68</a>)</summary>
 
 ```lean
 def HomFromHomogeneousKernels : Prop :=
@@ -372,7 +372,7 @@ def HomFromHomogeneousKernels : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.homFromHomogeneousKernels_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/HomFromKernels.lean#L132">HomFromKernels.lean:132</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.homFromHomogeneousKernels_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/HomFromKernels.lean#L132">HomFromKernels.lean:132</a>)</summary>
 
 ```lean
 theorem homFromHomogeneousKernels_of {n : ℕ} (hE : LMStableE X L n)
@@ -394,7 +394,7 @@ $`c_1 \cdot H`$ lowered by $`2\chi(L)`$ and $`\chi`$ by $`\deg A' - n`$.
 >
 > CA: `ElementaryKernel`: `HBLGdrnzJKETcbVPKiehzaJPHp1cshkamugx6LyJxn9k` (definition); `elementaryKernel_of`: `DXMqWJxNApFQM3DJpMf7snngS6YTY6bmT6pEuJhmgEA2` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.ElementaryKernel</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/LMBundleMaps.lean#L58">LMBundleMaps.lean:58</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ElementaryKernel</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/LMBundleMaps.lean#L58">LMBundleMaps.lean:58</a>)</summary>
 
 ```lean
 def ElementaryKernel : Prop :=
@@ -412,7 +412,7 @@ def ElementaryKernel : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.elementaryKernel_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/ElementaryModification.lean#L64">ElementaryModification.lean:64</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.elementaryKernel_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/ElementaryModification.lean#L64">ElementaryModification.lean:64</a>)</summary>
 
 ```lean
 theorem elementaryKernel_of (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVariety ℂ X]
@@ -425,4 +425,4 @@ theorem elementaryKernel_of (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVar
 </details>
 
 ---
-*Generated from [AbelianPetri@df9696ce](https://github.com/marcellop71/AbelianPetri/tree/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@aa7bce33](https://github.com/marcellop71/AbelianPetri/tree/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

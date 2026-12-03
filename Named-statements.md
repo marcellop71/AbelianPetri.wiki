@@ -1,6 +1,6 @@
 # The named statements
 
-These nine propositions are what the theorem still rests on. Everything else is proved:
+These eight propositions are what the theorem still rests on. Everything else is proved:
 among other things [Prop. 2.1](Results#lmstab), [stable extensions](Results#ext),
 [Bogomolov's inequality](Results#bog), [Prop. 3.15](Results#p315), whose new proof makes
 Mukai's theorem and Prop. 3.14 unnecessary, and [Lemma 1.10](Results#l110). Each is stated in
@@ -24,7 +24,7 @@ p. 8, §3).
 >
 > CA: `OpenCokernelPairing`: `BzMTs2vLJJBYAXALhFEyqyWJ1e5xY8adRwnvPVsy9EML` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CokernelPairing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/CokernelPairing.lean#L30">CokernelPairing.lean:30</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CokernelPairing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/CokernelPairing.lean#L30">CokernelPairing.lean:30</a>)</summary>
 
 ```lean
 def CokernelPairing (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
@@ -69,7 +69,7 @@ class $`(1 - m)L`$.
 >
 > CA: `OpenBasePointsClosed`: `sqi6N5j4zEoAUDrvSuZzHdmX1b8m6MKriDVzChrQNPq` (open)
 
-<details><summary>Lean: <code>AbelianPetri.BasePointsClosed</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/BaseLocusCount.lean#L197">BaseLocusCount.lean:197</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.BasePointsClosed</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/BaseLocusCount.lean#L197">BaseLocusCount.lean:197</a>)</summary>
 
 ```lean
 def BasePointsClosed : Prop :=
@@ -91,7 +91,7 @@ $`C_1 \cdot C_2 = L^2 = 2n`$.
 >
 > CA: `OpenBaseLengthBound`: `7ouUauJ27JptNaHbyFCWCvybhtAAZmTHDMuVjQr9sTtE` (open)
 
-<details><summary>Lean: <code>AbelianPetri.BaseLengthBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/BaseLocusCount.lean#L203">BaseLocusCount.lean:203</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.BaseLengthBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/BaseLocusCount.lean#L203">BaseLocusCount.lean:203</a>)</summary>
 
 ```lean
 def BaseLengthBound (n : ℕ) : Prop :=
@@ -112,7 +112,7 @@ by translations.
 >
 > CA: `OpenKLTranslations`: `H7aqK3FE1EqgvPg7XMv8H4XZqHmx1Xob13dJ5dWLkrt1` (open)
 
-<details><summary>Lean: <code>AbelianPetri.KLTranslations</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/BaseLocusCount.lean#L208">BaseLocusCount.lean:208</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.KLTranslations</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/BaseLocusCount.lean#L208">BaseLocusCount.lean:208</a>)</summary>
 
 ```lean
 def KLTranslations (n : ℕ) : Prop :=
@@ -129,60 +129,44 @@ def KLTranslations (n : ℕ) : Prop :=
 In coordinates on $`H^0(L)`$, for each $`(r, d)`$ there is a scheme $`W`$ of finite type over
 $`\mathbb{A}^n`$ (the relative $`W^r_d`$ over the curves of the linear system) whose points cover the
 curves on which the Petri map fails with $`h^0(A) = r + 1`$, $`\deg A = d`$, such that at a point of
-$`W`$ where every tangent direction of $`\mathbb{A}^n`$ lifts, the curve fails with a line bundle $`A`$
-that extends with all its sections along every deformation $`V(t + \varepsilon u)`$.
+$`W`$, whenever a tangent direction $`u`$ of $`\mathbb{A}^n`$ lifts to $`W`$, the line bundle $`A`$ extends
+with all its sections along $`V(t + \varepsilon u)`$.
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenExistsBNPieces`: `FNvhMZhGPJz2w4mFHdEzJw2RCqVnk3b68GxKLm6sn67A` (open)
+> CA: `OpenExistsPiecesWithTangents`: `7fuDYV2oQJyZA885Aru7XBRx5qUnrVSzx4kbvDeMq2Zg` (open)
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNPieces</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/SardStrata.lean#L337">SardStrata.lean:337</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsPiecesWithTangents</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/SardBN.lean#L126">SardBN.lean:126</a>)</summary>
 
 ```lean
-def ExistsBNPieces : Prop :=
+def ExistsPiecesWithTangents : Prop :=
   ∀ b : Fin n → Γ(L, ⊤), IsCoordBasis X L b → ∀ r d : ℕ, 1 ≤ r → d < n →
-    Nonempty (BNPiece X L n b r d)
+    Nonempty (PieceWithTangents X L n b r d)
 ```
 
 </details>
 
-<a id="deg"></a>
+<a id="lin"></a>
 
-### Named statement (A degree bound)
+### Named statement (Deformations inside $`L`$)
 
-On a smooth projective curve, $`h^0(D) \ge 1`$ implies $`h^0(D) \le \deg D + 1`$.
-
-> **Named statement**, not yet proved.
-
-<details><summary>Lean: <code>AbelianPetri.DegreeBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/SardStrata.lean#L342">SardStrata.lean:342</a>)</summary>
-
-```lean
-def DegreeBound : Prop :=
-  ∀ {C : Scheme.{0}} (f : C ⟶ Spec (.of ℂ)) [IsProper f] [Smooth f] [IsCurve ℂ f]
-    [IsLocallyNoetherian C] (D : ClosedPoint C →₀ ℤ), 1 ≤ h0 f D → (h0 f D : ℤ) ≤ divDeg D + 1
-```
-
-</details>
-
-<a id="lb"></a>
-
-### Named statement (Sections of $`\mathcal{O}(D)`$)
-
-On $`C \in |L|`$ smooth, $`h^0`$ of the line bundle of a divisor $`D`$ is $`\dim L(D)`$.
+Every first-order deformation of $`C_t \subset X`$ cut out by a section of $`L`$ over
+$`X \times \operatorname{Spec} \mathbb{C}[\varepsilon]`$ is $`V(t + \varepsilon u)`$ for some
+$`u \in H^0(L)`$.
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenLineBundleH0`: `23G79ggzU6KsS2cLT6qyJwn1VFA17LNgrVUFbkxKVi3i` (open)
+> CA: `OpenLinearIsDirection`: `GUJKP8eBMpeF5uW7EdpjH23ZDonmQMGs1nan1XLwd5fa` (open)
 
-<details><summary>Lean: <code>AbelianPetri.LineBundleH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/SardStrata.lean#L267">SardStrata.lean:267</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.LinearIsDirection</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/SardBN.lean#L89">SardBN.lean:89</a>)</summary>
 
 ```lean
-def LineBundleH0 : Prop :=
-  ∀ (t : Γ(L, ⊤)) [IsProper (curveOf X L t)] [Smooth (curveOf X L t)] [IsCurve ℂ (curveOf X L t)]
-    [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
-    (D : ClosedPoint (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme →₀ ℤ),
-    Module.finrank ℂ (cohomologyOverField ℂ (curveOf X L t) (lineBundle L t D) 0) =
-      h0 (curveOf X L t) D
+def LinearIsDirection : Prop :=
+  IsIntegral X.left → IsProper X.hom →
+  ∀ (b : Fin n → Γ(L, ⊤)), IsCoordBasis X L b → ∀ (c : Fin n → ℂ),
+    IsSmoothCurveOfGenus X L (comb X L b c) (n + 1) →
+    ∀ v : EmbeddedFirstOrder X L (comb X L b c), IsLinearDeformation v →
+      ∃ u, LinearDirection b c u v
 ```
 
 </details>
@@ -197,7 +181,7 @@ its sections.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.TrivialH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/SardStrata.lean#L276">SardStrata.lean:276</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.TrivialH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/SardStrata.lean#L276">SardStrata.lean:276</a>)</summary>
 
 ```lean
 def TrivialH0 : Prop :=
@@ -227,7 +211,7 @@ and abstractly trivial ones (vector fields of $`X`$); together they span $`H^0(N
 >
 > CA: `OpenPareschi18NormalSpan`: `Aws1KPSorAXzPN8fTFwEvaQDxfj3dyzw8mUNd72w2cof` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18NormalSpan</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/SardDecomposition.lean#L132">SardDecomposition.lean:132</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18NormalSpan</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/SardDecomposition.lean#L132">SardDecomposition.lean:132</a>)</summary>
 
 ```lean
 def Pareschi18NormalSpan (n : ℕ) : Prop :=
@@ -251,4 +235,4 @@ def Pareschi18NormalSpan (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@df9696ce](https://github.com/marcellop71/AbelianPetri/tree/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@aa7bce33](https://github.com/marcellop71/AbelianPetri/tree/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
