@@ -1,7 +1,7 @@
 # The named statements
 
-These three propositions are what the theorem still rests on. Eleven more are now proved or no
-longer needed, among them [divisible degrees](Results#div), [flat subsheaves](Results#flat),
+These three propositions are what the theorem still rests on. Twelve more are now proved or no
+longer needed, among them [Bogomolov's inequality](Results#bog), [divisible degrees](Results#div), [flat subsheaves](Results#flat),
 [Prop. 2.1](Results#lmstab), [stable extensions](Results#ext) and
 [Prop. 3.15](Results#p315), whose new proof makes Mukai's theorem and Prop. 3.14 unnecessary.
 Each is stated in Lean for given $`(X, L, n)`$; closed over the setting of the theorem it is a
@@ -22,7 +22,7 @@ $`\mathcal{E}xt^1(i_*A, \mathcal{O}_X) \cong i_*(A^\vee \otimes K_C)`$ (p. 8, §
 >
 > CA: `OpenCanonicalSequence`: `DJkUAx7bExbP8jx5TAUKgKuGA27bDaFganvQVznUW2Sn` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CanonicalSequence</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6c283259863bea76150343951b66489f46bfeaa1/AbelianPetri/Prop315Proof.lean#L304">Prop315Proof.lean:304</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CanonicalSequence</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/62ffae282280e3a1a1ab3801645e138b21ef34f8/AbelianPetri/Prop315Proof.lean#L304">Prop315Proof.lean:304</a>)</summary>
 
 ```lean
 def CanonicalSequence : Prop :=
@@ -38,23 +38,29 @@ def CanonicalSequence : Prop :=
 
 </details>
 
-## A big theorem
+## A standard result missing from the libraries
 
-<a id="bog"></a>
+<a id="chiend"></a>
 
-### Named statement (Bogomolov's inequality)
+### Named statement (Riemann–Roch for $`\mathrm{End}\,F`$)
 
-$`\lambda(F) \ge 0`$ for every $`\mu_H`$-semistable $`F`$ (p. 14).
+For a $`\mu_H`$-stable vector bundle $`F`$ of rank $`r`$:
+$`\chi(F^\vee \otimes F) = 2r\chi(F) - (c_1(F) \cdot H)^2 / H^2`$. On the abelian surface
+$`\chi = \mathrm{ch}_2`$ and $`c_1(F)`$ is numerically a multiple of $`H`$; the libraries have no
+$`\mathrm{ch}_2`$ of vector bundles yet.
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenBogomolovSemistable`: `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` (open)
+> CA: `OpenChiEndFormula`: `6nFqTJzr633rSMNP1CYL1cpQv79PVT474F5vMmcYHf5R` (open)
 
-<details><summary>Lean: <code>AbelianPetri.BogomolovSemistable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6c283259863bea76150343951b66489f46bfeaa1/AbelianPetri/NoLineBundle.lean#L96">NoLineBundle.lean:96</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiEndFormula</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/62ffae282280e3a1a1ab3801645e138b21ef34f8/AbelianPetri/BogomolovProof.lean#L572">BogomolovProof.lean:572</a>)</summary>
 
 ```lean
-def BogomolovSemistable : Prop :=
-  ∀ F : X.left.Modules, IsMuSemistable X L F → 0 ≤ lam X L F
+def ChiEndFormula : Prop :=
+  ∀ F : X.left.Modules, AlgebraicGeometry.SheafOfModules.IsFiniteLocallyFree.{0, 0, 0} F →
+    IsMuStable X L F →
+    (chi X (endSheaf X F) : ℚ) =
+      2 * (rk X F : ℚ) * (chi X F : ℚ) - (degH X L F : ℚ) ^ 2 / (2 * (chi X L : ℚ))
 ```
 
 </details>
@@ -72,7 +78,7 @@ injective on the generic one (Prop. 1.8 [Pareschi], Cor. 1.9, Lemma 1.10).
 >
 > CA: `OpenInfinitesimalCriterion`: `9Y8R3hLr8onsh9ZyAPBV2yNDgfapZLKEGnpDygvPVZtC` (open)
 
-<details><summary>Lean: <code>AbelianPetri.InfinitesimalCriterion</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6c283259863bea76150343951b66489f46bfeaa1/AbelianPetri/GenericPetri.lean#L113">GenericPetri.lean:113</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.InfinitesimalCriterion</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/62ffae282280e3a1a1ab3801645e138b21ef34f8/AbelianPetri/GenericPetri.lean#L113">GenericPetri.lean:113</a>)</summary>
 
 ```lean
 def InfinitesimalCriterion (X : Over (Spec (.of ℂ))) (L : X.left.Modules) (n : ℕ) : Prop :=
@@ -82,4 +88,4 @@ def InfinitesimalCriterion (X : Over (Spec (.of ℂ))) (L : X.left.Modules) (n :
 </details>
 
 ---
-*Generated from [AbelianPetri@6c283259](https://github.com/marcellop71/AbelianPetri/tree/6c283259863bea76150343951b66489f46bfeaa1) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@62ffae28](https://github.com/marcellop71/AbelianPetri/tree/62ffae282280e3a1a1ab3801645e138b21ef34f8) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

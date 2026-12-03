@@ -14,19 +14,25 @@ project stating it over the same definitions, the status follows from the ids al
 
 | declaration | status | statement id |
 |---|---|---|
-| [Paris 2000](Home#main) | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
+| [Paris 2000](Home#main) | conditional on 3 open points | `AfswTh7A5WQ3stmVAJfxeG1UTciWbM69PHGBw7JXD1J5` |
+| `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
 | `mainTheorem_of_openPoints_six` | conditional on 6 open points | `GRXTXtaWuQeUkwEv8VipbKGtQCKLbyFRXkMnJbj4Atrb` |
+| `openBogomolovSemistable_of` | conditional on 1 open points | `58BUGiHic2jPP27ApJrtXU7i6mEdS9XA2h3hP74HJ9Lm` |
 | `openCanonicalMap_of` | conditional on 2 open points | `5wG4YdVM6psze7JWNcroWWUWhVovksUSugkPpTrsBqdd` |
 | `openProp315_of` | conditional on 2 open points | `FpGCB19N3TfZ7cg22w4JAQgnxQtyEc5N9RC8uDNJWD2K` |
 | `OpenBogomolovSemistable` | open | `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` |
 | `OpenCanonicalMap` | open | `GndjDM2jZPMAA6YVqE14VJbMR8EHuQ7oxJoNha3hTrYo` |
 | `OpenCanonicalQuotientOnCurve` | open | `9H3VW8aREAJRhdXEPbpChxoUofSmZRvAZeZVxjGYs87q` |
 | `OpenCanonicalSequence` | open | `DJkUAx7bExbP8jx5TAUKgKuGA27bDaFganvQVznUW2Sn` |
+| `OpenChiEndFormula` | open | `6nFqTJzr633rSMNP1CYL1cpQv79PVT474F5vMmcYHf5R` |
 | `OpenInfinitesimalCriterion` | open | `9Y8R3hLr8onsh9ZyAPBV2yNDgfapZLKEGnpDygvPVZtC` |
 | `OpenLMStableE` | open | `A4tBrwDqgxaFcRbSdVWpLJJjzhBtTZUmLfkEEzzk5CTR` |
 | `OpenMukaiKernelHomogeneous` | open | `5KYqAWCZj8iiLqMKpF8injgiK4SFsL78aKkAxhhh4Y1t` |
 | `OpenProp314` | open | `2GhUzqMC9hYrUvetagiKXgpKKj2v67dcJbjHDcepjgjo` |
 | `OpenProp315` | open | `82rLAicrKKYC1mQ9TKAZvS4myGAKfkh9BYPZww6q5bnj` |
+| `Bogo.bogomolovSemistable_of_bogomolov` | proved | `97w91EyKzcn6bCG9n862vWUVpjp1fRKDT28J78UgFpNG` |
+| `Bogo.stableReflexiveReduction` | proved | `BDqfTKo8WYw4HQ6zMr41itcNQTQ47mKe3tv2QUfCTCAB` |
+| `EndCoh.endCohomology` | proved | `4Rk1uMmyJcmkujNG7mNkkUzWtgh3h5XWjEnxTxRz2Xk7` |
 | `ExtMin.minimalExtensionStable` | proved | `27P34bDdHMqK1sRCgCx8UX15nzQGZoTpuYDJ9FbS77o8` |
 | `ExtSplit.extSplitOff` | proved | `DVrhYETQkjM1UzKQFrYrGsGz7sCQCZEcZQXsFdSYZq5Y` |
 | `LMDualAlgebra.nonempty_ker_linearEquiv_of_surjective` | proved | `4KHRvmvC5Ysw3SEeS3sXoW2xkxBt3dCC1qJs3Kw9AkNa` |
@@ -43,6 +49,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `P315.prop315_of_canonicalSequence` | proved | `pZB3dmM7vFcJ5BycXDHMKCQ6tVyvMFPi1Qy25vcfoN2` |
 | [Adjunction](Results#r-adj) | proved | `9t7yZFvAcmunX4RiuLTgUtwQtXCkxAZTyEZHaXTfbyTT` |
 | `basePointRemoval` | proved | `CjTHWFgHC7BfdG5ZPehQGKM5sWYDn2ZCZeEMrT1qQRd6` |
+| [Bogomolov's inequality](Results#bog) | proved | `9aBnqhakhPvqNLecmg5LkUHECzSKM3tjtqf3R95SEYC8` |
 | [Bogomolov for stable sheaves](The-argument#bogomolov) | proved | `2wNyA595r4rwrHW69DQPWGEy3wYkhJzjUBJ5GAEdD5Yu` |
 | `canonicalMap_of_quotient` | proved | `7iE4YpijRbcVEyaqdhkUg8VeYCEUn8hEPTUcwUoWge43` |
 | [The Euler characteristic of the structure sheaf](Results#chi) | proved | `FXmCttEyPU18Eux4KoVtAjMJgJduhEFp5KgKPpqFuJjp` |
@@ -94,6 +101,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_46` | proved | `GvDctJpbNjQqiDzNGYuwZwNjYxdm9SxjMrEDmz6ugcWB` |
 | `mainTheorem_of_47` | proved | `ENZpTEeMGCqdRr4dt4G6wW5LxgyC58rWxyCkEMHLkgS4` |
 | `mainTheorem_of_48` | proved | `HXhZm2UJ5tdEMx9aR58Fgro1AAzWMGv9gWnba3sM6enS` |
+| `mainTheorem_of_49` | proved | `FV4YZ7mdg3rStUcFY1ozSaxLuBtMaN6oPkC1zU5uhR9` |
 | [Injective endomorphisms](Results#r-monoend) | proved | `5F7mkdKhmPS868NCS6fkFyFXXRKBKe9VfUmoyLovqVJe` |
 | [The zero section is not a curve](Notes-on-the-thesis#zero) | proved | `5vj85smGtFxCdfoxvNGvQQEuHApZDXLa5r4HCEDEzxZR` |
 | `openChiStructureZero` | proved | `F8RDLWmM8Kior6eH2y7bajxsCWEFCGvUyweDBonCBnfW` |
@@ -138,4 +146,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@6c283259](https://github.com/marcellop71/AbelianPetri/tree/6c283259863bea76150343951b66489f46bfeaa1) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@62ffae28](https://github.com/marcellop71/AbelianPetri/tree/62ffae282280e3a1a1ab3801645e138b21ef34f8) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
