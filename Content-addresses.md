@@ -119,6 +119,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `KL.mumfordVanish_of_global` | proved | `8zmnT8MPBPQHKb6Euu6AdLMGib3aN7mBPWRunCKUx9YP` |
 | `KL.phi_mul` | proved | `5sfZPZCRepBinWZawiDysuf8gFamoJFi6o9L8AHn3H3r` |
 | `KL.shearChi` | proved | `9eKDM8G9TgM93VA5vsbkgQP5cSZRAQHqvDqLfRo17ntZ` |
+| `KLVanish.hi_eq_zero` | proved | `2aBstudcndRwJM6ULD1kUvZ474wmUrx55JfpKXvfX5cN` |
 | `Koszul.selfIntersection_eq_curve` | proved | `Du29uamBsjvjpXAdWUR7JkpRnbx1SrFt11nwSSrcxJb8` |
 | `LMDualAlgebra.nonempty_ker_linearEquiv_of_surjective` | proved | `4KHRvmvC5Ysw3SEeS3sXoW2xkxBt3dCC1qJs3Kw9AkNa` |
 | `LengthBoundProof.twoMembers_of` | proved | `4Nmuq6A7vRkm2X3UZ1Aig4pwkFmVDe5wE8YVAQ6fFAix` |
@@ -249,9 +250,11 @@ project stating it over the same definitions, the status follows from the ids al
 | `openH1StructureTwo` | proved | `HHiWHR3DmTSPjqDyVvVrgmVyzVuFUHwoo3XQt35QUeSu` |
 | `openHomCount` | proved | `6YTUeHDPxFUyeJxvCjc6FZ2ZDdVT14qDDBg6CeYoHZY9` |
 | `openImageOnCurve` | proved | `9zLZNp3fpRwmyNvGpp1yrfd38HngngyTw92oitCycDHw` |
+| `openKLChiKernelLe_of_bc` | proved | `4La58bGkDX9ByvAWBQ29wi4QGgCExoXjvriwi9jN6hXZ` |
 | `openKLChiKernelLe_of_global` | proved | `8NUPSGvBrc6ogPP1zGoXv7JoxDTXNcTdWoajgYjYu7ZY` |
 | `openKLChiKernelLe_of_mumford` | proved | `9YzVVUjgeHjLSTvjjesd8sATEFSbTLHCmidfXPpaDGDz` |
 | `openKLChiProduct` | proved | `7b6HzFV7vmMkq24DbvfEGD1LPPJBEeRXh1JntxUyv5aU` |
+| `openKLGlobalVanishM` | proved | `7Wp3BcuFHn2BVTxRdqc7dDQe6qNHGT7uydgjVQKMrj2j` |
 | `openKLOrderChiLower_of_edge'` | proved | `2iQdxz5f1rpxTniuk7pbffZQ1ruU5zCjhomCkDxNVR2z` |
 | `openLMGeneration` | proved | `m6UQ9BhQEsiGWpTRSxRAn9kxTubdLwbSxMUTYad5o5F` |
 | `openLMStability` | proved | `F94SGQeu18iUXqusnyfgjsYp6gojXDVMnpeLrtWVv5qL` |
@@ -293,4 +296,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@25d51c63](https://github.com/marcellop71/AbelianPetri/tree/25d51c633cc8653805a50e3bb39716a732da6e22) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@6fb5cfbb](https://github.com/marcellop71/AbelianPetri/tree/6fb5cfbb22651512bbf5d8cdcee7c1fbc7427e77) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
