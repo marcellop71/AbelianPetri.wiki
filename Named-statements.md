@@ -45,7 +45,7 @@ $`i = 2`$, with length one at each point.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6fb5cfbb22651512bbf5d8cdcee7c1fbc7427e77/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/04c5f851ca00308848c0d97407f1517c1d9fd805/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
 
 ```lean
 def ChiKernelLe : Prop := chi (X ⊗ X) (mumfordBundle X L) ≤ Nat.card (kernelSet X L)
@@ -62,44 +62,55 @@ Two statements give the Brill–Noether pieces:
 
 ### Named statement (Brill–Noether strata over $`L`$)
 
-For each $`(r, d)`$ there is a reduced scheme $`W`$ of finite type over $`\mathbb{A}^n`$ (the relative
-$`W^r_d`$) whose points cover the curves on which the Petri map fails with $`h^0(A) = r + 1`$,
-$`\deg A = d`$, carrying a line bundle on the universal curve over $`W`$ whose fibres are the $`A`$.
+For each $`(r, d)`$ the reduced stratum of $`W^r_d`$ where the Petri map fails, inside the relative
+Picard scheme of the smooth curves of $`|L|`$, on an étale cover carrying a Poincaré family whose
+restriction to each curve $`C_c`$ at a point $`(c, D)`$ is $`\mathcal{O}(D)`$.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6fb5cfbb22651512bbf5d8cdcee7c1fbc7427e77/AbelianPetri/SardFamily.lean#L615">SardFamily.lean:615</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/04c5f851ca00308848c0d97407f1517c1d9fd805/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
 
 ```lean
-def ExistsBNStratumFamily : Prop :=
+def ExistsBNStratumPoincare : Prop :=
   ∀ b : Fin n → Γ(L, ⊤), IsCoordBasis X L b → ∀ r d : ℕ, 1 ≤ r → d < n →
-    Nonempty (BNStratumFamily X L n b r d)
+    Nonempty (BNStratumPoincare X L n b r d)
 ```
 
 </details>
 
 <a id="heps"></a>
 
-### Named statement (Grauert over $`\mathbb{C}[\varepsilon]`$)
+### Named statement (A two-term complex for $`h^0`$)
 
-For a proper flat family over a reduced base of finite type with $`h^0 = m`$ on every fibre, the
-restriction to any $`\mathbb{C}[\varepsilon]`$-point has $`h^0 \ge 2m`$.
+Near a point of a proper flat family over a reduced affine base $`\operatorname{Spec} A`$ there is a
+matrix $`d`$ over $`A`$ such that $`h^0`$ of each fibre is $`\dim \ker d(\varphi)`$, and over a
+$`\mathbb{C}[\varepsilon]`$-point it is $`\dim \ker (D_0 + \varepsilon D_1)`$. That constant rank on
+a reduced base stays constant to first order is [proved](Results#l110).
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.GrauertDualNumbers</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6fb5cfbb22651512bbf5d8cdcee7c1fbc7427e77/AbelianPetri/SardFamily.lean#L559">SardFamily.lean:559</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.H0TwoTermComplex</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/04c5f851ca00308848c0d97407f1517c1d9fd805/AbelianPetri/SardGrauert.lean#L484">SardGrauert.lean:484</a>)</summary>
 
 ```lean
-def GrauertDualNumbers : Prop :=
+def H0TwoTermComplex : Prop :=
   ∀ (W : Scheme.{0}) [IsReduced W] (s : W ⟶ Spec (.of ℂ)) [LocallyOfFiniteType s]
     (P : Scheme.{0}) (q : P ⟶ W) [IsProper q] [Flat q] (𝒜 : P.Modules)
-    [Stacks.Ample.IsInvertibleModule P 𝒜] (m : ℕ),
-    (∀ w : Spec (.of ℂ) ⟶ W, w ≫ s = 𝟙 _ →
-      Module.finrank ℂ (cohomologyOverField ℂ (pullback.snd q w)
-        ((Scheme.Modules.pullback (pullback.fst q w)).obj 𝒜) 0) = m) →
-    ∀ ξ' : Spec (.of (DualNumber ℂ)) ⟶ W, ξ' ≫ s = dualStructure →
-      2 * m ≤ Module.finrank ℂ (cohomologyOverField ℂ (pullback.snd q ξ' ≫ dualStructure)
-        ((Scheme.Modules.pullback (pullback.fst q ξ')).obj 𝒜) 0)
+    [Stacks.Ample.IsInvertibleModule P 𝒜] (ξ' : Spec (.of (DualNumber ℂ)) ⟶ W),
+    ξ' ≫ s = dualStructure →
+    ∃ (A : Type) (_ : CommRing A) (_ : Algebra ℂ A) (_ : IsReduced A) (_ : Algebra.FiniteType ℂ A)
+      (U : Spec (.of A) ⟶ W) (_ : IsOpenImmersion U) (a b : ℕ) (d : Matrix (Fin b) (Fin a) A)
+      (ψ : A →ₐ[ℂ] DualNumber ℂ),
+      U ≫ s = Spec.map (CommRingCat.ofHom (algebraMap ℂ A)) ∧
+      Spec.map (CommRingCat.ofHom ψ.toRingHom) ≫ U = ξ' ∧
+      (∀ φ : A →ₐ[ℂ] ℂ,
+        Module.finrank ℂ (cohomologyOverField ℂ
+          (pullback.snd q (Spec.map (CommRingCat.ofHom φ.toRingHom) ≫ U))
+          ((Scheme.Modules.pullback
+            (pullback.fst q (Spec.map (CommRingCat.ofHom φ.toRingHom) ≫ U))).obj 𝒜) 0) =
+          Module.finrank ℂ (LinearMap.ker (d.map φ).mulVecLin)) ∧
+      Module.finrank ℂ (cohomologyOverField ℂ (pullback.snd q ξ' ≫ dualStructure)
+        ((Scheme.Modules.pullback (pullback.fst q ξ')).obj 𝒜) 0) =
+        Module.finrank ℂ (LinearMap.ker (epsMatrix d ψ).mulVecLin)
 ```
 
 </details>
@@ -126,7 +137,7 @@ where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Se
 >
 > CA: `OpenPareschi18Split`: `9ezQq85SPTgUxXWLAuZWrFtDSP4chu9kHKibJQWQunm9` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6fb5cfbb22651512bbf5d8cdcee7c1fbc7427e77/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/04c5f851ca00308848c0d97407f1517c1d9fd805/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
 
 ```lean
 def Pareschi18Split (n : ℕ) : Prop :=
@@ -148,4 +159,4 @@ def Pareschi18Split (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@6fb5cfbb](https://github.com/marcellop71/AbelianPetri/tree/6fb5cfbb22651512bbf5d8cdcee7c1fbc7427e77) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@04c5f851](https://github.com/marcellop71/AbelianPetri/tree/04c5f851ca00308848c0d97407f1517c1d9fd805) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

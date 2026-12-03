@@ -15,7 +15,7 @@ project stating it over the same definitions, the status follows from the ids al
 | declaration | status | statement id |
 |---|---|---|
 | `CanSeq.TwistFam.twistFamily_of_stalkTwistRelation` | conditional on 1 open points | `CFYoLAEQFLZxDJrXvdfdT7zi2jo9VQ4EpoigL4mqvey6` |
-| [Paris 2000](Home#main) | conditional on 4 open points | `5Q9iFfGWNZbWZW53VoJ4HsErZm317aVF6S3jAbbDfMxN` |
+| [Paris 2000](Home#main) | conditional on 4 open points | `ELQwzhMQV2wwW6gu9M2wgKGYiBwxtfvK7A6jbSUiUy4V` |
 | `mainTheorem_of_openPoints_baseLocus` | conditional on 7 open points | `4wg3yz6yyN9nw1Qzqnytzsv1Qim7EAgcCe6Jh7DE9tws` |
 | `mainTheorem_of_openPoints_bertini` | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
@@ -28,6 +28,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_deformations` | conditional on 4 open points | `HqMV2Tnasa3DEyvSHq2JLtSU99rukipbXe1KR1Kbg9WC` |
 | `mainTheorem_of_openPoints_family` | conditional on 6 open points | `6eichW3mE9G9dgBxXX3RLsUyEDHUFvy2WZ3Ni7pE5VK2` |
 | `mainTheorem_of_openPoints_five` | conditional on 5 open points | `BxWPuVY7Cf3awE7Z3FTjzw7QgwrFmyJmSEKCop7p8uuL` |
+| `mainTheorem_of_openPoints_grauert` | conditional on 4 open points | `5Q9iFfGWNZbWZW53VoJ4HsErZm317aVF6S3jAbbDfMxN` |
 | `mainTheorem_of_openPoints_kl` | conditional on 8 open points | `5HkrDyXdCe4Spfppwbsgiyri7J2pKpwJeMLA6YZiffke` |
 | `mainTheorem_of_openPoints_koszul` | conditional on 11 open points | `2mxyuPSDHuAuAbD7BPi82wBz6HDi7vWmeV9J462NBmxw` |
 | `mainTheorem_of_openPoints_length` | conditional on 8 open points | `DJHHTUERQed8Wt4pF3HQrXdQqczHcfUGjj11zkXTz8Sn` |
@@ -51,6 +52,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `openProp315_of` | conditional on 2 open points | `FpGCB19N3TfZ7cg22w4JAQgnxQtyEc5N9RC8uDNJWD2K` |
 | `CanSeq.TwistFam.StalkTwistRelation` | open | `DGEQZZQfuTMTqVk3sLBFkQEzpPRcuJcJDmNeFsxMid4C` |
 | `OpenBNStratumFamily` | open | `5wLzaAmHmpRmbXCJBKDLKmj9BYiT8qFcc7zbwTQoiVtu` |
+| `OpenBNStratumPoincare` | open | `EXJq8MjBFUZF3afhbkMdzT7xahkyocWTWkfwwVKuRGE2` |
 | `OpenBaseLengthBound` | open | `7ouUauJ27JptNaHbyFCWCvybhtAAZmTHDMuVjQr9sTtE` |
 | `OpenBaseLocus` | open | `EVjENqpQc39DAPqxEA2zRQ3EjrjAxfjPiWcABcUYEK4q` |
 | `OpenBertiniInput` | open | `4pnXyLsLPUjANzijj9XukAqq9kwDdLdEisDjmg36Lhb1` |
@@ -88,6 +90,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenTrivialExtends` | open | `3aQ3aGJTAwZJRkQc4yARSuhNmrzY1VXX138aQQhqAAoz` |
 | `Sard.GrauertDualNumbers` | open | `47SNmd4qcukyRp5PLrkYKhumfXBSCsDBj8yTFBArirkf` |
 | `Sard.H0EpsUpperBound` | open | `NRGma6nnADSw5TAYGbccfgP2pq6my17kViL7f235d5E` |
+| `Sard.H0TwoTermComplex` | open | `9cLxLNwYwxhmN1Q55WbAfps3JiBttBLxagg2D6ct2sfD` |
 | `Bogo.bogomolovSemistable_of_bogomolov` | proved | `97w91EyKzcn6bCG9n862vWUVpjp1fRKDT28J78UgFpNG` |
 | `Bogo.stableReflexiveReduction` | proved | `BDqfTKo8WYw4HQ6zMr41itcNQTQ47mKe3tv2QUfCTCAB` |
 | `CanSeq.canonicalSequence_of_cokernelOnCurve` | proved | `9hEDskBfbgD5SmRrokJBL7SRVa9rkWQT8xQsgk6KXgMG` |
@@ -153,6 +156,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `Sard.corollary19_of_decomposed` | conditional on 1 open points | `BihcXSPfhdYpkpSQPBeDiZNnSHoHxRkrcsqwC255aVNK` |
 | `Sard.epsSequence` | proved | `8zoAt1kGWhPAo99HQKYCDAic8npVXwKHobRV4zENQCuC` |
 | `Sard.existsBNPieces_of` | proved | `HiESWVqjYzeMi7s1T6pskpzcHQRSEaTRwe4CfdvnkedX` |
+| `Sard.kernelDimDualNumbers` | proved | `922tJrheFkb9xovJ7LGv44QynqWMKkCFrmZ887ccvhFs` |
 | `Sard.liftAtSmoothPoint` | proved | `Ci7FYZtavUsDPZt4fbe2x6VnsBj8M9Sy4UQb7tRWhdKY` |
 | `Sard.sameZeroSchemeUnit` | proved | `CQ5qEuugrymb9a2mgnRRfUkFQzPqxmDK9HWwvFGE2V4T` |
 | `Sard.sectionsDualBaseChange` | proved | `2d5Kcxnb9z6RK6PMrCA5iG1nS4MpzxaVHLY2tnomwxMB` |
@@ -296,4 +300,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@6fb5cfbb](https://github.com/marcellop71/AbelianPetri/tree/6fb5cfbb22651512bbf5d8cdcee7c1fbc7427e77) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@04c5f851](https://github.com/marcellop71/AbelianPetri/tree/04c5f851ca00308848c0d97407f1517c1d9fd805) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

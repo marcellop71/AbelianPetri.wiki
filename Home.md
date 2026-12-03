@@ -21,11 +21,11 @@ with $`n \ge 2`$, so that every smooth $`C \in |H|`$ has genus $`g = n+1`$. Then
 
 In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic}\,X = \mathbb{Z}[L] + \mathrm{Pic}^0 X`$; the curves of $`|L|`$ are the zero schemes $`C_t`$ of the sections $`t \ne 0`$; *generic* means off the zero set of a nonzero polynomial in the coordinates of a basis of $`H^0(X, L)`$.
 
-> **Proved from** the named statements [Grauert over $`\mathbb{C}[\varepsilon]`$](Named-statements#heps), [Prop. 1.8 [Pareschi]](Named-statements#par).
+> **Proved from** the named statements [A two-term complex for $`h^0`$](Named-statements#heps), [Prop. 1.8 [Pareschi]](Named-statements#par).
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `5Q9iFfGWNZbWZW53VoJ4HsErZm317aVF6S3jAbbDfMxN` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `ELQwzhMQV2wwW6gu9M2wgKGYiBwxtfvK7A6jbSUiUy4V` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6fb5cfbb22651512bbf5d8cdcee7c1fbc7427e77/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/04c5f851ca00308848c0d97407f1517c1d9fd805/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,11 +50,11 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6fb5cfbb22651512bbf5d8cdcee7c1fbc7427e77/AbelianPetri/OpenPoints.lean#L877">OpenPoints.lean:877</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/04c5f851ca00308848c0d97407f1517c1d9fd805/AbelianPetri/OpenPoints.lean#L901">OpenPoints.lean:901</a>)</summary>
 
 ```lean
-theorem mainTheorem_of_openPoints (hler : OpenKLChiKernelLe) (hG : Sard.GrauertDualNumbers)
-    (hS : OpenBNStratumFamily) (hp : OpenPareschi18Split) : MainTheorem
+theorem mainTheorem_of_openPoints (hler : OpenKLChiKernelLe) (hC : Sard.H0TwoTermComplex)
+    (hS : OpenBNStratumPoincare) (hp : OpenPareschi18Split) : MainTheorem
 ```
 
 </details>
@@ -68,7 +68,7 @@ exactly what the theorem still rests on.
 
 | kind | statements |
 |---|---|
-| named statements | 4: [Leray along the first factor](Named-statements#kl), [Brill–Noether strata over $`L`$](Named-statements#sard), [Grauert over $`\mathbb{C}[\varepsilon]`$](Named-statements#heps), [Prop. 1.8 [Pareschi]](Named-statements#par) |
+| named statements | 4: [Leray along the first factor](Named-statements#kl), [Brill–Noether strata over $`L`$](Named-statements#sard), [A two-term complex for $`h^0`$](Named-statements#heps), [Prop. 1.8 [Pareschi]](Named-statements#par) |
 | CA status of the theorem | conditional, on 4 open points |
 
 ## How to read these pages
@@ -94,4 +94,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@6fb5cfbb](https://github.com/marcellop71/AbelianPetri/tree/6fb5cfbb22651512bbf5d8cdcee7c1fbc7427e77) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@04c5f851](https://github.com/marcellop71/AbelianPetri/tree/04c5f851ca00308848c0d97407f1517c1d9fd805) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
