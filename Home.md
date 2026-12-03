@@ -25,7 +25,7 @@ In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic
 >
 > CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem`: `56xtt1MELewNkQNc4A1qUUDQX8chaVCk7YMjdW6Pokq5` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/73098abade8fb62c5cf4aef675cec90a56360270/AbelianPetri/Statement.lean#L158">Statement.lean:158</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/77310809101e7ecb852ed4c41f3941fea518a448/AbelianPetri/Statement.lean#L158">Statement.lean:158</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,7 +50,7 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/73098abade8fb62c5cf4aef675cec90a56360270/AbelianPetri/Petri/MainProof.lean#L30">Petri/MainProof.lean:30</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/77310809101e7ecb852ed4c41f3941fea518a448/AbelianPetri/Petri/MainProof.lean#L35">Petri/MainProof.lean:35</a>)</summary>
 
 ```lean
 theorem mainTheorem : MainTheorem
@@ -68,8 +68,8 @@ lists the statements the proof went through.
 
 | kind | statements |
 |---|---|
-| named statements | 1: [Brill–Noether strata over $`L`$ (reduced)](Named-statements#sard) |
-| CA status of the theorem | proved, on 2 open points |
+| named statements | 0:  |
+| CA status of the theorem | proved, no open point |
 
 ## How to read these pages
 
@@ -88,7 +88,7 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 ## Pages
 
 - [The argument, from the theorem down](The-argument)
-- [The named statements](Named-statements)
+- [Chapter 1 and the linear system](Named-statements)
 - [Results on the surface and on the curve](Results)
 - [Catalogue: classical algebraic geometry proved along the way](Catalogue): surfaces, abelian
   varieties, curves, families, each result with its Lean name, hypotheses and gaps
@@ -96,4 +96,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@73098aba](https://github.com/marcellop71/AbelianPetri/tree/73098abade8fb62c5cf4aef675cec90a56360270) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@77310809](https://github.com/marcellop71/AbelianPetri/tree/77310809101e7ecb852ed4c41f3941fea518a448) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

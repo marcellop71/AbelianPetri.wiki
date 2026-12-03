@@ -40,9 +40,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_sequence` | conditional on 3 open points | `AfswTh7A5WQ3stmVAJfxeG1UTciWbM69PHGBw7JXD1J5` |
 | `mainTheorem_of_openPoints_six` | conditional on 6 open points | `GRXTXtaWuQeUkwEv8VipbKGtQCKLbyFRXkMnJbj4Atrb` |
 | `mainTheorem_of_openPoints_smooth` | conditional on 4 open points | `H4FkEdCtaGvp4KgJdSRuUgrne6F5irjTVxZvoCgRAT4R` |
-| `mainTheorem_of_openPoints_split` | conditional on 3 open points | `36PAQTcafirzDtaufoNyyKy1GwBeSTvP68FDzkWGYJom` |
 | `mainTheorem_of_openPoints_stalk` | conditional on 7 open points | `GdbWb6frPJguwSZZz78AptdousiVisQ7hLuTY7Uiy8j` |
-| `mainTheorem_of_openPoints_strata` | conditional on 3 open points | `E5NmzfrEWZWWFaAEkYT9xzphhZfWh4rN4rXrx1Zb3qfo` |
 | `mainTheorem_of_openPoints_three` | conditional on 3 open points | `91mH8Zjh3dioPvuyGXQJneCaBtikDehmFcVmpczkp5j` |
 | `mainTheorem_of_openPoints_twist` | conditional on 9 open points | `5FL9ume7nDrhPHfDzJUBe3RssZeFsvVZUQHRXij4n2Sr` |
 | `mainTheorem_of_openPoints_twoTerm` | conditional on 4 open points | `ELQwzhMQV2wwW6gu9M2wgKGYiBwxtfvK7A6jbSUiUy4V` |
@@ -55,7 +53,6 @@ project stating it over the same definitions, the status follows from the ids al
 | `openProp315_of` | conditional on 2 open points | `FpGCB19N3TfZ7cg22w4JAQgnxQtyEc5N9RC8uDNJWD2K` |
 | `CanSeq.TwistFam.StalkTwistRelation` | open | `DGEQZZQfuTMTqVk3sLBFkQEzpPRcuJcJDmNeFsxMid4C` |
 | `OpenBNStratumFamily` | open | `5wLzaAmHmpRmbXCJBKDLKmj9BYiT8qFcc7zbwTQoiVtu` |
-| `OpenBNStratumPoincare` | open | `EXJq8MjBFUZF3afhbkMdzT7xahkyocWTWkfwwVKuRGE2` |
 | `OpenBaseLengthBound` | open | `7ouUauJ27JptNaHbyFCWCvybhtAAZmTHDMuVjQr9sTtE` |
 | `OpenBaseLocus` | open | `EVjENqpQc39DAPqxEA2zRQ3EjrjAxfjPiWcABcUYEK4q` |
 | `OpenBertiniInput` | open | `4pnXyLsLPUjANzijj9XukAqq9kwDdLdEisDjmg36Lhb1` |
@@ -133,6 +130,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `Koszul.selfIntersection_eq_curve` | proved | `Du29uamBsjvjpXAdWUR7JkpRnbx1SrFt11nwSSrcxJb8` |
 | `LMDualAlgebra.nonempty_ker_linearEquiv_of_surjective` | proved | `4KHRvmvC5Ysw3SEeS3sXoW2xkxBt3dCC1qJs3Kw9AkNa` |
 | `LengthBoundProof.twoMembers_of` | proved | `4Nmuq6A7vRkm2X3UZ1Aig4pwkFmVDe5wE8YVAQ6fFAix` |
+| `OpenBNStratumPoincare` | proved | `EXJq8MjBFUZF3afhbkMdzT7xahkyocWTWkfwwVKuRGE2` |
 | `OpenBPFOpenOnStratum` | proved | `51M6AazU83jVyyJNz5oc6T8ETFp4biqETdUoYPzsDL4r` |
 | `OpenBasePointsClosed` | proved | `sqi6N5j4zEoAUDrvSuZzHdmX1b8m6MKriDVzChrQNPq` |
 | `OpenBogomolovSemistable` | proved | `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` |
@@ -175,6 +173,8 @@ project stating it over the same definitions, the status follows from the ids al
 | `Sard.fibreH0EqH0` | proved | `7mJGCtm2zKVz6FyM1UkG4ic3QYNYiEx28neEy6b5juEs` |
 | [Lemma 1.10 and the infinitesimal criterion](Results#l110) | proved | `97vuBTuhpmgSeUoCJFZNL2gu1XFxLggHNJq11uZZp5ob` |
 | `Sard.h0TwoTermComplex_of` | proved | `6pDxc7As6ZcU2dtg96Fch1gEJjqJGFR8uRGhHu4iSW2v` |
+| `Sard.isBasePointFree_iff_generated` | proved | `4BNFVDBnvAqgs8eWJT7zLSebiSTif5hE1ZnVdAMbLcN6` |
+| `Sard.isBasePointFree_iff_nonvanishing` | proved | `B6KyJwwm9u8H9uaVPNuGx1U2b836uoQepwJxG1hr3Cy1` |
 | `Sard.kernelDimDualNumbers` | proved | `922tJrheFkb9xovJ7LGv44QynqWMKkCFrmZ887ccvhFs` |
 | `Sard.liftAtSmoothPoint` | proved | `Ci7FYZtavUsDPZt4fbe2x6VnsBj8M9Sy4UQb7tRWhdKY` |
 | `Sard.sameZeroSchemeUnit` | proved | `CQ5qEuugrymb9a2mgnRRfUkFQzPqxmDK9HWwvFGE2V4T` |
@@ -209,12 +209,14 @@ project stating it over the same definitions, the status follows from the ids al
 | `exists_isCanonicalDivisor` | proved | `E5uDHBQTfz8DUtWxYpipd41caEV4e2pM2AQaC4edzbYv` |
 | [A base-point-free divisor generates its line bundle](Results#r-gen) | proved | `BiLR47D7Bgh8r7myL4UkEaQTsmzSH42icKEcH4HjpMvN` |
 | [Prop. 3.15: stable extensions](Results#ext) | proved | `3ozscbrSLYQ1qkwyzmGLXCw1Lg6PbGUzZwnTWc59M2QU` |
+| `finrank_cohomology_eq_zero_of_pos` | proved | `Hr6mW5p4Wh3GqU53tH9vgL1dNb63L8n8ZvnWxJBKZ6d2` |
 | [The Euler characteristic of the structure sheaf](Results#chi) | proved | `4pEBoVug4C1WeSCiw2LWxQUfS9LAiDcc5bqWK3o7dS8a` |
 | [Serre duality for vector bundles](Results#r-bundle) | proved | `FJ7PgLCkYkXdT8crTigZyT463zwPqwa4earMDg6EuLQm` |
 | [Counting homomorphisms (§3)](Results#count) | proved | `Hxitejr8u3AubVdx6JaXuPsL3Aq5ggwN5FnfwiejN8bc` |
 | [Flat subsheaves of trivial sheaves](Results#flat) | proved | `HNzo1JWKpXXFfvUj6tqTZShZzrKbpJ3ba3iWq5U9w2gU` |
 | [The base case on the generic curve](The-argument#genericpetri) | proved | `CWjaJptAwEiB8rtkprj6UhdshyfPTq96Wyu8avH2bPwC` |
 | `h0TwoTermComplex` | proved | `2Bkbp63Cy27kay8unPaa8iCqPymnj2u23ordMszMtFB8` |
+| `h0_sub_h0_canonical` | proved | `9RK6NA2nMTcQKTNSN1otYP8zEAmSTAZeCvT431NYy7r8` |
 | `h1StructureTwo` | proved | `DJUKHdApFzodEcA3xCHFfCUNynSZpLUcwUgkBXq9vFTX` |
 | [Flat subsheaves of trivial sheaves](Results#flat) | proved | `F6nD3rUdEN69fqLG9ayX26dPFXCSBMqEWpD5yE6v1dcw` |
 | [The Euler characteristic of the structure sheaf](Results#r-chi) | proved | `HqohFgthu2NcSn8MXjsn5HYUFNCccKKn8ftkKBYas7U6` |
@@ -269,9 +271,12 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints` | conditional on 2 open points | `GxiEpQM5piuG4jHYP1DQwHT9X9FUsz6bBkjdZu1U5q2q` |
 | `mainTheorem_of_openPoints_dualPetriVan` | conditional on 3 open points | `2x6wva7P9HN7WV2bJo3yjV2ijXmEeWt529fAqk4fF2vD` |
 | `mainTheorem_of_openPoints_klStalk` | conditional on 3 open points | `AZp8mctTh7VV7jwH46V59wetRAD7vfdVWLJ5dWRz6Kvn` |
+| `mainTheorem_of_openPoints_split` | conditional on 3 open points | `36PAQTcafirzDtaufoNyyKy1GwBeSTvP68FDzkWGYJom` |
+| `mainTheorem_of_openPoints_strata` | conditional on 3 open points | `E5NmzfrEWZWWFaAEkYT9xzphhZfWh4rN4rXrx1Zb3qfo` |
 | `mainTheorem_of_petriClosed` | conditional on 1 open points | `3XxWTS7jo5djeUwvNjgG29df8o7TJMYmboCitnrR7fCF` |
 | [Injective endomorphisms](Results#r-monoend) | proved | `5F7mkdKhmPS868NCS6fkFyFXXRKBKe9VfUmoyLovqVJe` |
 | [The zero section is not a curve](Notes-on-the-thesis#zero) | proved | `5vj85smGtFxCdfoxvNGvQQEuHApZDXLa5r4HCEDEzxZR` |
+| [Brill–Noether strata over $`L`$ (reduced)](Named-statements#sard) | proved | `AEj5HUtYDgnGcx1kC3c9kqM79w3RziZnYDwTE6sqSoPj` |
 | `openBNStratumPoincare_of_petri` | conditional on 1 open points | `7qdpgh6QNuPmWgnpXnXs8QcU9LsNh9ydkUdjaszKH8Wf` |
 | `openBNStratumPoincare_of_split` | conditional on 2 open points | `3MkigfUU6HJfh6ARNqm4HrEajPyV2gpQw9R1NJdR38iZ` |
 | [Bertini in characteristic 0](Results#bert) | proved | `DgZ1quYaRKezpVsVuHJefJgN8rZYrA6ucx74TqMNfLBg` |
@@ -356,4 +361,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@73098aba](https://github.com/marcellop71/AbelianPetri/tree/73098abade8fb62c5cf4aef675cec90a56360270) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@77310809](https://github.com/marcellop71/AbelianPetri/tree/77310809101e7ecb852ed4c41f3941fea518a448) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
