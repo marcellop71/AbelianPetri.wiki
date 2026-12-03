@@ -21,7 +21,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_62` | conditional on 1 open points | `Ekm7zXQsro8Rd43yCSacWsbk9yfAU4gqNZgB7cdgSQWP` |
 | `mainTheorem_of_63` | conditional on 1 open points | `41mJUzZcxDgRCLgHiomZHbBrpWFEFUHxdTdGArRhotEj` |
 | `mainTheorem_of_64` | conditional on 1 open points | `5KY4FbYFdk8orSLcMEa4BtAdsVCsMzgfkGbyQsCAShm8` |
-| [Paris 2000](Home#main) | conditional on 7 open points | `8kJ3yyoVKrWkzRyEynUe8MVuMuqn4Xrf9f4STxWznnYc` |
+| [Paris 2000](Home#main) | conditional on 8 open points | `DJHHTUERQed8Wt4pF3HQrXdQqczHcfUGjj11zkXTz8Sn` |
 | `mainTheorem_of_openPoints_baseLocus` | conditional on 7 open points | `4wg3yz6yyN9nw1Qzqnytzsv1Qim7EAgcCe6Jh7DE9tws` |
 | `mainTheorem_of_openPoints_bertini` | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
@@ -34,6 +34,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_five` | conditional on 5 open points | `BxWPuVY7Cf3awE7Z3FTjzw7QgwrFmyJmSEKCop7p8uuL` |
 | `mainTheorem_of_openPoints_kl` | conditional on 8 open points | `5HkrDyXdCe4Spfppwbsgiyri7J2pKpwJeMLA6YZiffke` |
 | `mainTheorem_of_openPoints_normalSpan` | conditional on 8 open points | `GaZnifGJ9bgkRo8EqGzHUSWc23YThhXBi1j6MMYwWrbM` |
+| `mainTheorem_of_openPoints_orderChi` | conditional on 7 open points | `8kJ3yyoVKrWkzRyEynUe8MVuMuqn4Xrf9f4STxWznnYc` |
 | `mainTheorem_of_openPoints_pairing` | conditional on 8 open points | `4V5yeh7kLty7WyhK2UVMWVkE3upEJNqzauwPbmErsH3P` |
 | `mainTheorem_of_openPoints_pieces` | conditional on 9 open points | `4r4UdCzU8aq7D4r6rbVHNRCMwzVXqnFL9kHD2YLc5a8r` |
 | `mainTheorem_of_openPoints_sard` | conditional on 4 open points | `9emDoXWyUaLMfBX1tRbV7yTLm1nqhKVzSW1dwZyPjPWY` |
@@ -42,6 +43,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_smooth` | conditional on 4 open points | `H4FkEdCtaGvp4KgJdSRuUgrne6F5irjTVxZvoCgRAT4R` |
 | `mainTheorem_of_openPoints_three` | conditional on 3 open points | `91mH8Zjh3dioPvuyGXQJneCaBtikDehmFcVmpczkp5j` |
 | `openCanonicalMap_of` | conditional on 2 open points | `5wG4YdVM6psze7JWNcroWWUWhVovksUSugkPpTrsBqdd` |
+| `openKLOrderChiLower_of_kunneth_le` | conditional on 2 open points | `6rby4PBTTEuGYqZ9XHQsmptjMfftopaURHhU3mvi982i` |
 | `openKLTranslations_of` | conditional on 2 open points | `8ju78iYAZ6SbbfpFZ4k1UnqfhyFABcvSNvGtQHNPRMoN` |
 | `openProp315_of` | conditional on 2 open points | `FpGCB19N3TfZ7cg22w4JAQgnxQtyEc5N9RC8uDNJWD2K` |
 | `OpenBaseLengthBound` | open | `7ouUauJ27JptNaHbyFCWCvybhtAAZmTHDMuVjQr9sTtE` |
@@ -58,6 +60,9 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenExistsBNPieces` | open | `FNvhMZhGPJz2w4mFHdEzJw2RCqVnk3b68GxKLm6sn67A` |
 | `OpenExistsPiecesWithTangents` | open | `7fuDYV2oQJyZA885Aru7XBRx5qUnrVSzx4kbvDeMq2Zg` |
 | `OpenInfinitesimalCriterion` | open | `9Y8R3hLr8onsh9ZyAPBV2yNDgfapZLKEGnpDygvPVZtC` |
+| `OpenKLChiKernel` | open | `Dk1H6A8JC41J83WHeahQDJZajjv3MbbLtbWPCZnteSY9` |
+| `OpenKLChiKernelLe` | open | `A1poByuYb4HeGAgBKKjPCnib6EptweQaYtCKck591ioe` |
+| `OpenKLChiProduct` | open | `G4f6EEMCcao5JZxKPpWN2VpQ5gJvLkAP2o7EACyPrsfH` |
 | `OpenKLOrderChi` | open | `22CZRn3ikwsBSG7KQhQGfgKHwoxvFuyqY4PbzxBtpKGT` |
 | `OpenKLOrderChiLower` | open | `411goJj92xS5fQ7j4o3HDJUXSnmAJayexihm7BGjWe3d` |
 | `OpenKLTranslations` | open | `H7aqK3FE1EqgvPg7XMv8H4XZqHmx1Xob13dJ5dWLkrt1` |
@@ -101,6 +106,8 @@ project stating it over the same definitions, the status follows from the ids al
 | `InfBN.pareschi18For_of_explicit` | proved | `CsqS2U2eG6tGuxqivrpQa6o8DdL9WBqridnRpfBS17xD` |
 | `InfBN.pareschi18_of_normal` | proved | `CZoUQVXPUCurQvwmG7kfhA9ijJ7561vcGTwS9het3h9K` |
 | `KL.mapsTo_commonZeroSet` | proved | `9fvr6Cg7CZSPnYtJRdA2L6Mms3YSXXuyP8o2RNBY74iN` |
+| `KL.phi_mul` | proved | `5sfZPZCRepBinWZawiDysuf8gFamoJFi6o9L8AHn3H3r` |
+| `KL.shearChi` | proved | `9eKDM8G9TgM93VA5vsbkgQP5cSZRAQHqvDqLfRo17ntZ` |
 | `LMDualAlgebra.nonempty_ker_linearEquiv_of_surjective` | proved | `4KHRvmvC5Ysw3SEeS3sXoW2xkxBt3dCC1qJs3Kw9AkNa` |
 | `OpenBasePointsClosed` | proved | `sqi6N5j4zEoAUDrvSuZzHdmX1b8m6MKriDVzChrQNPq` |
 | `OpenBogomolovSemistable` | proved | `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` |
@@ -242,4 +249,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@9beb5045](https://github.com/marcellop71/AbelianPetri/tree/9beb5045a6c051d879926309f9f2a004200dddfb) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@756826ad](https://github.com/marcellop71/AbelianPetri/tree/756826adcf0195317f93853bf3ed785d59578a00) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

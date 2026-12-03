@@ -1,6 +1,6 @@
 # The named statements
 
-These seven propositions are what the theorem still rests on. Everything else is proved:
+These eight propositions are what the theorem still rests on. Everything else is proved:
 among other things [Prop. 2.1](Results#lmstab), [stable extensions](Results#ext),
 [Bogomolov's inequality](Results#bog), [Prop. 3.15](Results#p315), whose new proof makes
 Mukai's theorem and Prop. 3.14 unnecessary, and [Lemma 1.10](Results#l110). Each is stated in
@@ -24,7 +24,7 @@ by equal degrees, so $`N \cong A^\vee \otimes K_C`$ and $`0 \to \mathcal{O}_X^h 
 >
 > CA: `OpenTwistFamily`: `9gyBrf7XaJt1bmrZTjFtcSkRxLihEgWzTu9DMvkULWZi` (open)
 
-<details><summary>Lean: <code>AbelianPetri.TwistFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/9beb5045a6c051d879926309f9f2a004200dddfb/AbelianPetri/CokernelTwist.lean#L229">CokernelTwist.lean:229</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.TwistFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/756826adcf0195317f93853bf3ed785d59578a00/AbelianPetri/CokernelTwist.lean#L229">CokernelTwist.lean:229</a>)</summary>
 
 ```lean
 def TwistFamily (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
@@ -69,7 +69,7 @@ $`C_1 \cdot C_2 = L^2 = 2n`$.
 >
 > CA: `OpenBaseLengthBound`: `7ouUauJ27JptNaHbyFCWCvybhtAAZmTHDMuVjQr9sTtE` (open)
 
-<details><summary>Lean: <code>AbelianPetri.BaseLengthBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/9beb5045a6c051d879926309f9f2a004200dddfb/AbelianPetri/BaseLocusCount.lean#L203">BaseLocusCount.lean:203</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.BaseLengthBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/756826adcf0195317f93853bf3ed785d59578a00/AbelianPetri/BaseLocusCount.lean#L203">BaseLocusCount.lean:203</a>)</summary>
 
 ```lean
 def BaseLengthBound (n : ℕ) : Prop :=
@@ -79,22 +79,42 @@ def BaseLengthBound (n : ℕ) : Prop :=
 
 </details>
 
-<a id="kl"></a>
+$`K(L) = \{a : t_a^* L \cong L\}`$ is the kernel of the additive map $`\varphi_L(a) = [t_a^*L] - [L]`$,
+and translations by it preserve the base locus and act freely on its points ([proved](Results#bert)).
+Its order is at least $`\chi(L)^2 = n^2`$ by Mumford's argument on $`X \times X`$ with
+$`M = \mu^* L \otimes \mathrm{pr}_2^* L^\vee`$: the shear $`(x, y) \mapsto (x + y, y)`$ carries
+$`\mathrm{pr}_1^* L \otimes \mathrm{pr}_2^* L^\vee`$ to $`M`$ (proved), and two facts are used:
 
-### Named statement (The order of $`K(L)`$)
+<a id="kun"></a>
 
-$`K(L) = \{a : t_a^* L \cong L\}`$ has at least $`\chi(L)^2 = n^2`$ points (classically exactly:
-$`K(L) = \ker \varphi_L`$, $`\deg \varphi_L = \chi(L)^2`$). Translations by $`K(L)`$ preserve the base
-locus and act freely on its closed points ([proved](Results#bert)).
+### Named statement (Künneth for χ)
+
+$`\chi(\mathrm{pr}_1^* L \otimes \mathrm{pr}_2^* L^\vee) = \chi(L)\,\chi(L^\vee)`$ on $`X \times X`$.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.OrderChiLower</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/9beb5045a6c051d879926309f9f2a004200dddfb/AbelianPetri/KLGroup.lean#L79">KLGroup.lean:79</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiProduct</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/756826adcf0195317f93853bf3ed785d59578a00/AbelianPetri/KLRiemannRoch.lean#L44">KLRiemannRoch.lean:44</a>)</summary>
 
 ```lean
-def OrderChiLower (L : X.left.Modules) : Prop :=
-  ∃ s : Finset (𝟙_ (Over (Spec (.of ℂ))) ⟶ X), (↑s : Set _) ⊆ kernelSet X L ∧
-    (chi X L).natAbs ^ 2 ≤ s.card
+def ChiProduct : Prop :=
+  chi (X ⊗ X) (productBundle X L) = chi X L * chi X (Stacks.Duality.dualModule L)
+```
+
+</details>
+
+<a id="kl"></a>
+
+### Named statement (Leray along the first factor)
+
+$`\chi(M) \le |K(L)|`$: the higher direct images $`R^i \mathrm{pr}_{1*} M`$ live on $`K(L)`$, only for
+$`i = 2`$, with length one at each point.
+
+> **Named statement**, not yet proved.
+
+<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/756826adcf0195317f93853bf3ed785d59578a00/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
+
+```lean
+def ChiKernelLe : Prop := chi (X ⊗ X) (mumfordBundle X L) ≤ Nat.card (kernelSet X L)
 ```
 
 </details>
@@ -113,7 +133,7 @@ with all its sections along $`V(t + \varepsilon u)`$.
 >
 > CA: `OpenExistsPiecesWithTangents`: `7fuDYV2oQJyZA885Aru7XBRx5qUnrVSzx4kbvDeMq2Zg` (open)
 
-<details><summary>Lean: <code>AbelianPetri.ExistsPiecesWithTangents</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/9beb5045a6c051d879926309f9f2a004200dddfb/AbelianPetri/SardBN.lean#L126">SardBN.lean:126</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsPiecesWithTangents</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/756826adcf0195317f93853bf3ed785d59578a00/AbelianPetri/SardBN.lean#L126">SardBN.lean:126</a>)</summary>
 
 ```lean
 def ExistsPiecesWithTangents : Prop :=
@@ -135,7 +155,7 @@ $`u \in H^0(L)`$.
 >
 > CA: `OpenLinearIsDirection`: `GUJKP8eBMpeF5uW7EdpjH23ZDonmQMGs1nan1XLwd5fa` (open)
 
-<details><summary>Lean: <code>AbelianPetri.LinearIsDirection</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/9beb5045a6c051d879926309f9f2a004200dddfb/AbelianPetri/SardBN.lean#L89">SardBN.lean:89</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.LinearIsDirection</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/756826adcf0195317f93853bf3ed785d59578a00/AbelianPetri/SardBN.lean#L89">SardBN.lean:89</a>)</summary>
 
 ```lean
 def LinearIsDirection : Prop :=
@@ -158,7 +178,7 @@ its sections.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.TrivialH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/9beb5045a6c051d879926309f9f2a004200dddfb/AbelianPetri/SardStrata.lean#L276">SardStrata.lean:276</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.TrivialH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/756826adcf0195317f93853bf3ed785d59578a00/AbelianPetri/SardStrata.lean#L276">SardStrata.lean:276</a>)</summary>
 
 ```lean
 def TrivialH0 : Prop :=
@@ -190,7 +210,7 @@ extend.
 >
 > CA: `OpenPareschi18Explicit`: `HxVjwbkVrSGCHsY6Rx8L2U4wTo5UiYPJkxxWeqtAMnP` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Explicit</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/9beb5045a6c051d879926309f9f2a004200dddfb/AbelianPetri/PareschiExplicit.lean#L632">PareschiExplicit.lean:632</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Explicit</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/756826adcf0195317f93853bf3ed785d59578a00/AbelianPetri/PareschiExplicit.lean#L632">PareschiExplicit.lean:632</a>)</summary>
 
 ```lean
 def Pareschi18Explicit (n : ℕ) : Prop :=
@@ -214,4 +234,4 @@ def Pareschi18Explicit (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@9beb5045](https://github.com/marcellop71/AbelianPetri/tree/9beb5045a6c051d879926309f9f2a004200dddfb) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@756826ad](https://github.com/marcellop71/AbelianPetri/tree/756826adcf0195317f93853bf3ed785d59578a00) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
