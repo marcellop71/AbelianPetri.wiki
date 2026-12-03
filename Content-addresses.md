@@ -119,6 +119,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `InfBN.restrictionCodim` | proved | `FzztFnTQUBoSL6oD88x7Z9JpAyvEobNrq3DPKgd1AqAW` |
 | `KL.lerayEdgeLinear` | proved | `842jm15DEQdnAdtpTcj9dSAig4Te2R62MgFzyMgGnBQh` |
 | `KL.mapsTo_commonZeroSet` | proved | `9fvr6Cg7CZSPnYtJRdA2L6Mms3YSXXuyP8o2RNBY74iN` |
+| `KL.mumfordTopBaseChange` | proved | `3eTDphCNHptpDZSs5CrUWaAFb5BSQHiZX5oca8cXzy8p` |
 | `KL.mumfordVanish_of_global` | proved | `8zmnT8MPBPQHKb6Euu6AdLMGib3aN7mBPWRunCKUx9YP` |
 | `KL.phi_mul` | proved | `5sfZPZCRepBinWZawiDysuf8gFamoJFi6o9L8AHn3H3r` |
 | `KL.shearChi` | proved | `9eKDM8G9TgM93VA5vsbkgQP5cSZRAQHqvDqLfRo17ntZ` |
@@ -156,6 +157,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `Sard.corollary19_of_decomposed` | conditional on 1 open points | `BihcXSPfhdYpkpSQPBeDiZNnSHoHxRkrcsqwC255aVNK` |
 | `Sard.epsSequence` | proved | `8zoAt1kGWhPAo99HQKYCDAic8npVXwKHobRV4zENQCuC` |
 | `Sard.existsBNPieces_of` | proved | `HiESWVqjYzeMi7s1T6pskpzcHQRSEaTRwe4CfdvnkedX` |
+| `Sard.h0TwoTermComplex_of` | proved | `6pDxc7As6ZcU2dtg96Fch1gEJjqJGFR8uRGhHu4iSW2v` |
 | `Sard.kernelDimDualNumbers` | proved | `922tJrheFkb9xovJ7LGv44QynqWMKkCFrmZ887ccvhFs` |
 | `Sard.liftAtSmoothPoint` | proved | `Ci7FYZtavUsDPZt4fbe2x6VnsBj8M9Sy4UQb7tRWhdKY` |
 | `Sard.sameZeroSchemeUnit` | proved | `CQ5qEuugrymb9a2mgnRRfUkFQzPqxmDK9HWwvFGE2V4T` |
@@ -258,6 +260,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `openKLChiKernelLe_of_finite` | proved | `HWfxuvLFCWqGMVUpHFr6SomjvrkSYuDzKpa76o7rWzJ9` |
 | `openKLChiKernelLe_of_global` | proved | `8NUPSGvBrc6ogPP1zGoXv7JoxDTXNcTdWoajgYjYu7ZY` |
 | `openKLChiKernelLe_of_mumford` | proved | `9YzVVUjgeHjLSTvjjesd8sATEFSbTLHCmidfXPpaDGDz` |
+| `openKLChiKernelLe_of_reduced` | proved | `CVwinmGJ1ACPMdrmrwQkACgEEBZHiCrM9ZbxsQatNkze` |
 | `openKLChiProduct` | proved | `7b6HzFV7vmMkq24DbvfEGD1LPPJBEeRXh1JntxUyv5aU` |
 | `openKLGlobalVanishM` | proved | `7Wp3BcuFHn2BVTxRdqc7dDQe6qNHGT7uydgjVQKMrj2j` |
 | `openKLMumfordBaseChange` | proved | `9pKTodpzrDM6RQwXt4xWNSU3icjpi3audHDwJLuhwq8C` |
@@ -302,4 +305,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@4eccc213](https://github.com/marcellop71/AbelianPetri/tree/4eccc21386b2cad658c6c13d566a691e44a0bb52) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@337e4ca9](https://github.com/marcellop71/AbelianPetri/tree/337e4ca9c085b18fec1714dab2a93f125e6b8953) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
