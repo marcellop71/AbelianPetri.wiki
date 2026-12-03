@@ -1,6 +1,6 @@
 # The named statements
 
-These eight propositions are what the theorem still rests on. Everything else is proved:
+These seven propositions are what the theorem still rests on. Everything else is proved:
 among other things [Prop. 2.1](Results#lmstab), [stable extensions](Results#ext),
 [Bogomolov's inequality](Results#bog), [Prop. 3.15](Results#p315), whose new proof makes
 Mukai's theorem and Prop. 3.14 unnecessary, and [Lemma 1.10](Results#l110). Each is stated in
@@ -24,7 +24,7 @@ by equal degrees, so $`N \cong A^\vee \otimes K_C`$ and $`0 \to \mathcal{O}_X^h 
 >
 > CA: `OpenTwistFamily`: `9gyBrf7XaJt1bmrZTjFtcSkRxLihEgWzTu9DMvkULWZi` (open)
 
-<details><summary>Lean: <code>AbelianPetri.TwistFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c92985dbfe0d73d58ff5a7758680db34c174f83d/AbelianPetri/CokernelTwist.lean#L229">CokernelTwist.lean:229</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.TwistFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/9beb5045a6c051d879926309f9f2a004200dddfb/AbelianPetri/CokernelTwist.lean#L229">CokernelTwist.lean:229</a>)</summary>
 
 ```lean
 def TwistFamily (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
@@ -54,29 +54,8 @@ abstractly trivial, so $`A`$ extends along them for free.
 
 The base locus of $`|L|`$ is [counted](Results#bert): if nonempty it has at most $`L^2 = 2n`$ points
 with multiplicity and at least $`|K(L)| = n^2`$, so it is empty for $`n \ge 3`$ and consists of 4
-simple points for $`n = 2`$; Bertini then gives a smooth generic $`C \in |L|`$. Three facts are used:
-
-<a id="bert"></a>
-
-### Named statement (Closed base points)
-
-The base points of $`|L|`$ are closed points: $`|L|`$ has no fixed component, since a fixed curve
-would have class $`mL`$ with $`m \ge 1`$ (as $`\mathrm{NS}(X) = \mathbb{Z}L`$), leaving a moving part of
-class $`(1 - m)L`$.
-
-> **Named statement**, not yet proved.
->
-> CA: `OpenBasePointsClosed`: `sqi6N5j4zEoAUDrvSuZzHdmX1b8m6MKriDVzChrQNPq` (open)
-
-<details><summary>Lean: <code>AbelianPetri.BasePointsClosed</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c92985dbfe0d73d58ff5a7758680db34c174f83d/AbelianPetri/BaseLocusCount.lean#L197">BaseLocusCount.lean:197</a>)</summary>
-
-```lean
-def BasePointsClosed : Prop :=
-  ∀ [FiniteDimensional ℂ (Stacks.Bertini.globalSections ℂ X.hom L)],
-    BaseLocusCount.ClosedBasePoints (GenericAlg.sectionsFamily X L)
-```
-
-</details>
+simple points for $`n = 2`$; Bertini then gives a smooth generic $`C \in |L|`$. Its points are closed ([proved](Results#bert): every member has a single curve component,
+since $`L \cdot W > 0`$ is divisible by $`L^2 = 2n`$ for every curve $`W`$). Two facts are used:
 
 <a id="len"></a>
 
@@ -90,7 +69,7 @@ $`C_1 \cdot C_2 = L^2 = 2n`$.
 >
 > CA: `OpenBaseLengthBound`: `7ouUauJ27JptNaHbyFCWCvybhtAAZmTHDMuVjQr9sTtE` (open)
 
-<details><summary>Lean: <code>AbelianPetri.BaseLengthBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c92985dbfe0d73d58ff5a7758680db34c174f83d/AbelianPetri/BaseLocusCount.lean#L203">BaseLocusCount.lean:203</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.BaseLengthBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/9beb5045a6c051d879926309f9f2a004200dddfb/AbelianPetri/BaseLocusCount.lean#L203">BaseLocusCount.lean:203</a>)</summary>
 
 ```lean
 def BaseLengthBound (n : ℕ) : Prop :=
@@ -110,7 +89,7 @@ locus and act freely on its closed points ([proved](Results#bert)).
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.OrderChiLower</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c92985dbfe0d73d58ff5a7758680db34c174f83d/AbelianPetri/KLGroup.lean#L79">KLGroup.lean:79</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.OrderChiLower</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/9beb5045a6c051d879926309f9f2a004200dddfb/AbelianPetri/KLGroup.lean#L79">KLGroup.lean:79</a>)</summary>
 
 ```lean
 def OrderChiLower (L : X.left.Modules) : Prop :=
@@ -134,7 +113,7 @@ with all its sections along $`V(t + \varepsilon u)`$.
 >
 > CA: `OpenExistsPiecesWithTangents`: `7fuDYV2oQJyZA885Aru7XBRx5qUnrVSzx4kbvDeMq2Zg` (open)
 
-<details><summary>Lean: <code>AbelianPetri.ExistsPiecesWithTangents</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c92985dbfe0d73d58ff5a7758680db34c174f83d/AbelianPetri/SardBN.lean#L126">SardBN.lean:126</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsPiecesWithTangents</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/9beb5045a6c051d879926309f9f2a004200dddfb/AbelianPetri/SardBN.lean#L126">SardBN.lean:126</a>)</summary>
 
 ```lean
 def ExistsPiecesWithTangents : Prop :=
@@ -156,7 +135,7 @@ $`u \in H^0(L)`$.
 >
 > CA: `OpenLinearIsDirection`: `GUJKP8eBMpeF5uW7EdpjH23ZDonmQMGs1nan1XLwd5fa` (open)
 
-<details><summary>Lean: <code>AbelianPetri.LinearIsDirection</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c92985dbfe0d73d58ff5a7758680db34c174f83d/AbelianPetri/SardBN.lean#L89">SardBN.lean:89</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.LinearIsDirection</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/9beb5045a6c051d879926309f9f2a004200dddfb/AbelianPetri/SardBN.lean#L89">SardBN.lean:89</a>)</summary>
 
 ```lean
 def LinearIsDirection : Prop :=
@@ -179,7 +158,7 @@ its sections.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.TrivialH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c92985dbfe0d73d58ff5a7758680db34c174f83d/AbelianPetri/SardStrata.lean#L276">SardStrata.lean:276</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.TrivialH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/9beb5045a6c051d879926309f9f2a004200dddfb/AbelianPetri/SardStrata.lean#L276">SardStrata.lean:276</a>)</summary>
 
 ```lean
 def TrivialH0 : Prop :=
@@ -209,9 +188,9 @@ extend.
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenPareschi18Explicit`: `7L1JYYwJq3B4T6jzF55qXtATJPeKsS1RmcDnDamgBTLN` (open)
+> CA: `OpenPareschi18Explicit`: `HxVjwbkVrSGCHsY6Rx8L2U4wTo5UiYPJkxxWeqtAMnP` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Explicit</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c92985dbfe0d73d58ff5a7758680db34c174f83d/AbelianPetri/PareschiExplicit.lean#L632">PareschiExplicit.lean:632</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Explicit</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/9beb5045a6c051d879926309f9f2a004200dddfb/AbelianPetri/PareschiExplicit.lean#L632">PareschiExplicit.lean:632</a>)</summary>
 
 ```lean
 def Pareschi18Explicit (n : ℕ) : Prop :=
@@ -235,4 +214,4 @@ def Pareschi18Explicit (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@c92985db](https://github.com/marcellop71/AbelianPetri/tree/c92985dbfe0d73d58ff5a7758680db34c174f83d) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@9beb5045](https://github.com/marcellop71/AbelianPetri/tree/9beb5045a6c051d879926309f9f2a004200dddfb) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
