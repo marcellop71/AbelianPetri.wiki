@@ -15,6 +15,7 @@ project stating it over the same definitions, the status follows from the ids al
 | declaration | status | statement id |
 |---|---|---|
 | `CanSeq.TwistFam.twistFamily_of_stalkTwistRelation` | conditional on 1 open points | `CFYoLAEQFLZxDJrXvdfdT7zi2jo9VQ4EpoigL4mqvey6` |
+| `mainTheoremFull_of_openPoints` | conditional on 3 open points | `5tsp1mCqg2WMwoDGJVCM7cxnvZXvJeaBUMseuutMomsW` |
 | [Paris 2000](Home#main) | conditional on 3 open points | `36PAQTcafirzDtaufoNyyKy1GwBeSTvP68FDzkWGYJom` |
 | `mainTheorem_of_openPoints_baseLocus` | conditional on 7 open points | `4wg3yz6yyN9nw1Qzqnytzsv1Qim7EAgcCe6Jh7DE9tws` |
 | `mainTheorem_of_openPoints_bertini` | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
@@ -194,6 +195,7 @@ project stating it over the same definitions, the status follows from the ids al
 | [Elementary modification](The-argument#elem) | proved | `DXMqWJxNApFQM3DJpMf7snngS6YTY6bmT6pEuJhmgEA2` |
 | `existsSmoothPiece_proved` | proved | `EzVZXFD7b9u7Aok4R5XKrP9kNXQCKrEeoeJGYbFfjJKx` |
 | [The evaluation map is onto](Results#r-evalepi) | proved | `9ngBvz4L2Wd1ou3YAs2oGC26jBXSirVdacFhhBNnhCbR` |
+| `exists_isCanonicalDivisor` | proved | `E5uDHBQTfz8DUtWxYpipd41caEV4e2pM2AQaC4edzbYv` |
 | [A base-point-free divisor generates its line bundle](Results#r-gen) | proved | `BiLR47D7Bgh8r7myL4UkEaQTsmzSH42icKEcH4HjpMvN` |
 | [Prop. 3.15: stable extensions](Results#ext) | proved | `3ozscbrSLYQ1qkwyzmGLXCw1Lg6PbGUzZwnTWc59M2QU` |
 | [The Euler characteristic of the structure sheaf](Results#chi) | proved | `4pEBoVug4C1WeSCiw2LWxQUfS9LAiDcc5bqWK3o7dS8a` |
@@ -221,6 +223,7 @@ project stating it over the same definitions, the status follows from the ids al
 | [No flat subsheaf](The-argument#noflat) | proved | `J2PPhuHz1XNPhLipiTfvvKQcP3JtQRGF7ANW7DVQegJp` |
 | [Prop. 2.1: $`E`$ is stable](Results#lmstab) | proved | `969KmT6G2Nqr1YFYjJHeyEpd43DaSQMRvJjBo6DzvtYS` |
 | [The invariants of $`E`$ (Prop. 2.1)](Results#lminv) | proved | `5pmQezN2J61XDurSwGSy5PAZHzH23SvXdZHQ9D7DjNen` |
+| `mainTheoremFull_of_mainTheorem` | proved | `3wVt7sxBceyhxdUL8Rx7NurXkuu5Vpg74LbSYwAkDebF` |
 | `mainTheorem_of_38` | proved | `D85BWiYfoQvQVq22xh9A1NYzNwFEjtrA7XoLrUkXNKm6` |
 | `mainTheorem_of_39` | proved | `BnKwrarRK5Q2M97YLmnapHXQb6LBTsGwrhtt6tihVRiP` |
 | `mainTheorem_of_40` | proved | `6Y88aYuFUvTeCuVGPVawFFG5t9xUtfkqi2FVQiVRYJaV` |
@@ -288,6 +291,7 @@ project stating it over the same definitions, the status follows from the ids al
 | [Reduction to the base case](Results#r-basecase) | proved | `DUf8Y7cbEDFBTsxP7DeQQqQhmtFMtbzvSVGg5QhNHKZk` |
 | [Prop. 3.1](The-argument#prop31) | proved | `XbqmyLStZyL9E2cH3ZnjZQFxNmLAH2eWx3X7cehRk5k` |
 | [Prop. 3.3](The-argument#prop33) | proved | `4K4ewRtvkZktSgMwz7juW2yEq5xdyRZmckHrokSpQxut` |
+| `rho_nonneg_of_petri` | proved | `5MLMtJsRpVQ9zYECQ8Ec3QXUcLt7dyDQLjkCDkFWfAZQ` |
 | `rk_dual` | proved | `87AUUZxR53E5DWfBFDWFKfTXLkeTzdnHWKouVRXkD4KM` |
 | `rk_dualSheaf_of_isCoherent` | proved | `hZCrcTgTduxH4o6Tqg7DzdNM9t5cufo4eBVw41UdBKo` |
 | `rrSpaceFinite` | proved | `9cKM9U4ffL6e6XVFc72JLfwTcf5YXUwgmAkBDwF1QWX2` |
@@ -308,6 +312,7 @@ project stating it over the same definitions, the status follows from the ids al
 | [No flat subsheaf](The-argument#noflat) | definition | `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` |
 | [Prop. 2.1, the Lazarsfeld–Mukai sheaf is stable](The-argument#lmstab) | definition | `HBLGdrnzJKETcbVPKiehzaJPHp1cshkamugx6LyJxn9k` |
 | [Paris 2000](Home#main) | definition | `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` |
+| `MainTheoremFull` | definition | `EKitgjv7CKRpM7vcTkTLgWurBgQKpD83GVanV5jbD6F7` |
 | [Injective endomorphisms](Results#r-monoend) | definition | `HB69xmkP1QcNRUHrQr2gMTKbE76f7CV4frp6MYJvJjE6` |
 | [Stable sheaves are simple](Results#r-simple) | definition | `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` |
 | [Torsion sheaves have non-negative degree](Results#r-torsion) | definition | `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` |
@@ -315,4 +320,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@21c63d1b](https://github.com/marcellop71/AbelianPetri/tree/21c63d1b3430a20c43069b7e7321c61c0a26d697) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@b227a950](https://github.com/marcellop71/AbelianPetri/tree/b227a9500b88da36fd6446a0e17aa244dae28fe0) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
