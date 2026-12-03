@@ -19,7 +19,8 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_60` | conditional on 2 open points | `C9rctAq1gRpSPH6GR4i7Wst72QbYyXnZ7pzZuy76A3Ek` |
 | `mainTheorem_of_61` | conditional on 2 open points | `85niyiRJy4cS7AU2R1XrrMQyHH8GtyAYE4ARe72WRRoP` |
 | `mainTheorem_of_62` | conditional on 1 open points | `Ekm7zXQsro8Rd43yCSacWsbk9yfAU4gqNZgB7cdgSQWP` |
-| [Paris 2000](Home#main) | conditional on 8 open points | `4V5yeh7kLty7WyhK2UVMWVkE3upEJNqzauwPbmErsH3P` |
+| `mainTheorem_of_63` | conditional on 1 open points | `41mJUzZcxDgRCLgHiomZHbBrpWFEFUHxdTdGArRhotEj` |
+| [Paris 2000](Home#main) | conditional on 8 open points | `5HkrDyXdCe4Spfppwbsgiyri7J2pKpwJeMLA6YZiffke` |
 | `mainTheorem_of_openPoints_baseLocus` | conditional on 7 open points | `4wg3yz6yyN9nw1Qzqnytzsv1Qim7EAgcCe6Jh7DE9tws` |
 | `mainTheorem_of_openPoints_bertini` | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
@@ -29,6 +30,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_deformations` | conditional on 4 open points | `HqMV2Tnasa3DEyvSHq2JLtSU99rukipbXe1KR1Kbg9WC` |
 | `mainTheorem_of_openPoints_family` | conditional on 6 open points | `6eichW3mE9G9dgBxXX3RLsUyEDHUFvy2WZ3Ni7pE5VK2` |
 | `mainTheorem_of_openPoints_five` | conditional on 5 open points | `BxWPuVY7Cf3awE7Z3FTjzw7QgwrFmyJmSEKCop7p8uuL` |
+| `mainTheorem_of_openPoints_pairing` | conditional on 8 open points | `4V5yeh7kLty7WyhK2UVMWVkE3upEJNqzauwPbmErsH3P` |
 | `mainTheorem_of_openPoints_pieces` | conditional on 9 open points | `4r4UdCzU8aq7D4r6rbVHNRCMwzVXqnFL9kHD2YLc5a8r` |
 | `mainTheorem_of_openPoints_sard` | conditional on 4 open points | `9emDoXWyUaLMfBX1tRbV7yTLm1nqhKVzSW1dwZyPjPWY` |
 | `mainTheorem_of_openPoints_sequence` | conditional on 3 open points | `AfswTh7A5WQ3stmVAJfxeG1UTciWbM69PHGBw7JXD1J5` |
@@ -64,12 +66,14 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenSardStep` | open | `31LR4hMeMFxaKuJj1r5tspU787iv7BQGEsn9cdBoLwmA` |
 | `OpenSmoothGenerically` | open | `9NXxDvYSWqiafkzP5jPBjKLoGtbjX2ebhGaN8ESs6G2k` |
 | `OpenTrivialExtends` | open | `3aQ3aGJTAwZJRkQc4yARSuhNmrzY1VXX138aQQhqAAoz` |
+| `OpenTwistFamily` | open | `9gyBrf7XaJt1bmrZTjFtcSkRxLihEgWzTu9DMvkULWZi` |
 | `Sard.TrivialH0` | open | `AQ7B1Pvqu49Ajqa5ZE2jL57G5x5wUH9Du4fmdXVAMJVj` |
 | `Bogo.bogomolovSemistable_of_bogomolov` | proved | `97w91EyKzcn6bCG9n862vWUVpjp1fRKDT28J78UgFpNG` |
 | `Bogo.stableReflexiveReduction` | proved | `BDqfTKo8WYw4HQ6zMr41itcNQTQ47mKe3tv2QUfCTCAB` |
 | `CanSeq.canonicalSequence_of_cokernelOnCurve` | proved | `9hEDskBfbgD5SmRrokJBL7SRVa9rkWQT8xQsgk6KXgMG` |
 | `CanSeq.chi_cokernel_lmIota` | proved | `CWq8MdsABqYwqqoahxceDbDF1L662DM5uesLpe8udHf6` |
 | `CanSeq.cokernelClassInv_of_pairing` | proved | `GKRrpCXv4dy59kcWchwebwDFMG6scYRHLFDKg3KxXLU7` |
+| `CanSeq.cokernelClassInv_of_twistMap` | proved | `ATP2J6R12qkZkG6xdFfPE5nT9cqYxKrFQ7Knu5N8UMD1` |
 | `CanSeq.cokernelOnCurve_of_class` | proved | `8ZpyXsqkSqran5Q4LdXF1ZKiDCWg3ReGzQ2XT3nCgyEX` |
 | `CanSeq.cokernel_lmIota_mem_essImage` | proved | `8CPLd1wvZXdEuXZPDymHNcRRQaRD18KQkn535G26HXYw` |
 | `CanSeq.essImage_of_germ` | proved | `7bQZxGFcvrVVZjSTkCpAraMkmgZQQ98HXe7ZjhWEy153` |
@@ -226,4 +230,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@aa7bce33](https://github.com/marcellop71/AbelianPetri/tree/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@dbdc8083](https://github.com/marcellop71/AbelianPetri/tree/dbdc8083c0428d97dd5d1899af6be5fc17ed6a00) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

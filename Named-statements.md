@@ -16,18 +16,18 @@ published as a CA open point (`OpenPoints.lean`).
 For $`K`$ canonical, the map $`\iota \colon H^0(A)^\vee \otimes \mathcal{O}_X \to E_{C,A}`$ dual to
 $`E^\vee \subset H^0(A) \otimes \mathcal{O}_X`$ is injective, its cokernel is $`i_*N`$ for a line
 bundle $`N`$ on $`C`$ of degree $`\deg K_C - \deg A`$ (all [proved](Results#cs)). The statement: there
-is a nonzero map $`N \otimes A \to L|_C`$. Equal degrees then make it an isomorphism, so
-$`N \cong A^\vee \otimes K_C`$ and $`0 \to \mathcal{O}_X^h \to E_{C,A} \to i_*(A^\vee \otimes K_C) \to 0`$ is exact (classically, $`\mathcal{E}xt^1(i_*A, \mathcal{O}_X) \cong i_*(A^\vee \otimes K_C)`$,
-p. 8, §3).
+are maps $`\varphi_k \colon N \to L|_C`$, one for each section $`s_k`$ of $`A`$, not all zero, such that
+$`\sum_k v_k \varphi_k = 0`$ for every local section $`v`$ of $`E^\vee`$. Then $`A \cong L|_C \otimes N^{-1}`$
+by equal degrees, so $`N \cong A^\vee \otimes K_C`$ and $`0 \to \mathcal{O}_X^h \to E_{C,A} \to i_*(A^\vee \otimes K_C) \to 0`$ is exact (classically, $`\mathcal{E}xt^1(i_*A, \mathcal{O}_X) \cong i_*(A^\vee \otimes K_C)`$, p. 8, §3).
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenCokernelPairing`: `BzMTs2vLJJBYAXALhFEyqyWJ1e5xY8adRwnvPVsy9EML` (open)
+> CA: `OpenTwistFamily`: `9gyBrf7XaJt1bmrZTjFtcSkRxLihEgWzTu9DMvkULWZi` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CokernelPairing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/CokernelPairing.lean#L30">CokernelPairing.lean:30</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.TwistFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/dbdc8083c0428d97dd5d1899af6be5fc17ed6a00/AbelianPetri/CokernelTwist.lean#L229">CokernelTwist.lean:229</a>)</summary>
 
 ```lean
-def CokernelPairing (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
+def TwistFamily (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
     (L : X.left.Modules) [Stacks.Ample.IsInvertibleModule X.left L] : Prop :=
   ∀ (t : Γ(L, ⊤)) [IsProper (curveOf X L t)] [Smooth (curveOf X L t)] [IsCurve ℂ (curveOf X L t)]
     [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
@@ -35,14 +35,13 @@ def CokernelPairing (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
     (s : Fin (h0 (curveOf X L t) D) → (pushedLineBundle L t D).sections),
     IsCanonicalDivisor (curveOf X L t) K → IsBasePointFree (curveOf X L t) D →
     IsLMData L t D s →
-    ∀ (N : (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.Modules),
-      Stacks.SheafOfModules.IsInvertible
-        (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.sheaf.obj
-        (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.ringCatSheaf.property N →
+    ∀ (N : (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.Modules)
+      [SheafOfModules.IsInvertible
+        (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.presheaf
+        (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.ringCatSheaf.2 N],
       Nonempty ((Scheme.Modules.pushforward (curveι L t)).obj N ≅ cokernel (lmIota _ s)) →
-    ∃ γ : curveTensor N (Stacks.Picard.picardRepresentative _
-        (divisorClass (curveOf X L t) D)).obj ⟶ (Scheme.Modules.pullback (curveι L t)).obj L,
-      γ ≠ 0
+    ∃ (φ : Fin (h0 (curveOf X L t) D) → (N ⟶ (Scheme.Modules.pullback (curveι L t)).obj L)),
+      (∃ k, φ k ≠ 0) ∧ kernel.ι (evalMapX s) ≫ twistFamilyMap (curveι L t) φ = 0
 ```
 
 </details>
@@ -69,7 +68,7 @@ class $`(1 - m)L`$.
 >
 > CA: `OpenBasePointsClosed`: `sqi6N5j4zEoAUDrvSuZzHdmX1b8m6MKriDVzChrQNPq` (open)
 
-<details><summary>Lean: <code>AbelianPetri.BasePointsClosed</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/BaseLocusCount.lean#L197">BaseLocusCount.lean:197</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.BasePointsClosed</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/dbdc8083c0428d97dd5d1899af6be5fc17ed6a00/AbelianPetri/BaseLocusCount.lean#L197">BaseLocusCount.lean:197</a>)</summary>
 
 ```lean
 def BasePointsClosed : Prop :=
@@ -91,7 +90,7 @@ $`C_1 \cdot C_2 = L^2 = 2n`$.
 >
 > CA: `OpenBaseLengthBound`: `7ouUauJ27JptNaHbyFCWCvybhtAAZmTHDMuVjQr9sTtE` (open)
 
-<details><summary>Lean: <code>AbelianPetri.BaseLengthBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/BaseLocusCount.lean#L203">BaseLocusCount.lean:203</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.BaseLengthBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/dbdc8083c0428d97dd5d1899af6be5fc17ed6a00/AbelianPetri/BaseLocusCount.lean#L203">BaseLocusCount.lean:203</a>)</summary>
 
 ```lean
 def BaseLengthBound (n : ℕ) : Prop :=
@@ -112,7 +111,7 @@ by translations.
 >
 > CA: `OpenKLTranslations`: `H7aqK3FE1EqgvPg7XMv8H4XZqHmx1Xob13dJ5dWLkrt1` (open)
 
-<details><summary>Lean: <code>AbelianPetri.KLTranslations</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/BaseLocusCount.lean#L208">BaseLocusCount.lean:208</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.KLTranslations</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/dbdc8083c0428d97dd5d1899af6be5fc17ed6a00/AbelianPetri/BaseLocusCount.lean#L208">BaseLocusCount.lean:208</a>)</summary>
 
 ```lean
 def KLTranslations (n : ℕ) : Prop :=
@@ -136,7 +135,7 @@ with all its sections along $`V(t + \varepsilon u)`$.
 >
 > CA: `OpenExistsPiecesWithTangents`: `7fuDYV2oQJyZA885Aru7XBRx5qUnrVSzx4kbvDeMq2Zg` (open)
 
-<details><summary>Lean: <code>AbelianPetri.ExistsPiecesWithTangents</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/SardBN.lean#L126">SardBN.lean:126</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsPiecesWithTangents</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/dbdc8083c0428d97dd5d1899af6be5fc17ed6a00/AbelianPetri/SardBN.lean#L126">SardBN.lean:126</a>)</summary>
 
 ```lean
 def ExistsPiecesWithTangents : Prop :=
@@ -158,7 +157,7 @@ $`u \in H^0(L)`$.
 >
 > CA: `OpenLinearIsDirection`: `GUJKP8eBMpeF5uW7EdpjH23ZDonmQMGs1nan1XLwd5fa` (open)
 
-<details><summary>Lean: <code>AbelianPetri.LinearIsDirection</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/SardBN.lean#L89">SardBN.lean:89</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.LinearIsDirection</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/dbdc8083c0428d97dd5d1899af6be5fc17ed6a00/AbelianPetri/SardBN.lean#L89">SardBN.lean:89</a>)</summary>
 
 ```lean
 def LinearIsDirection : Prop :=
@@ -181,7 +180,7 @@ its sections.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.TrivialH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/SardStrata.lean#L276">SardStrata.lean:276</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.TrivialH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/dbdc8083c0428d97dd5d1899af6be5fc17ed6a00/AbelianPetri/SardStrata.lean#L276">SardStrata.lean:276</a>)</summary>
 
 ```lean
 def TrivialH0 : Prop :=
@@ -211,7 +210,7 @@ and abstractly trivial ones (vector fields of $`X`$); together they span $`H^0(N
 >
 > CA: `OpenPareschi18NormalSpan`: `Aws1KPSorAXzPN8fTFwEvaQDxfj3dyzw8mUNd72w2cof` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18NormalSpan</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e/AbelianPetri/SardDecomposition.lean#L132">SardDecomposition.lean:132</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18NormalSpan</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/dbdc8083c0428d97dd5d1899af6be5fc17ed6a00/AbelianPetri/SardDecomposition.lean#L132">SardDecomposition.lean:132</a>)</summary>
 
 ```lean
 def Pareschi18NormalSpan (n : ℕ) : Prop :=
@@ -235,4 +234,4 @@ def Pareschi18NormalSpan (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@aa7bce33](https://github.com/marcellop71/AbelianPetri/tree/aa7bce33c0505bdd9fa3c6b3b515c87ad1f2bb6e) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@dbdc8083](https://github.com/marcellop71/AbelianPetri/tree/dbdc8083c0428d97dd5d1899af6be5fc17ed6a00) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
