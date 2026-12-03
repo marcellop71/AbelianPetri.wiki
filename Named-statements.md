@@ -1,6 +1,6 @@
 # The named statements
 
-These seven propositions are what the theorem still rests on. Everything else is proved:
+These nine propositions are what the theorem still rests on. Everything else is proved:
 among other things [Prop. 2.1](Results#lmstab), [stable extensions](Results#ext),
 [Bogomolov's inequality](Results#bog), [Prop. 3.15](Results#p315), whose new proof makes
 Mukai's theorem and Prop. 3.14 unnecessary, and [Lemma 1.10](Results#l110). Each is stated in
@@ -24,7 +24,7 @@ p. 8, §3).
 >
 > CA: `OpenCokernelPairing`: `BzMTs2vLJJBYAXALhFEyqyWJ1e5xY8adRwnvPVsy9EML` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CokernelPairing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5/AbelianPetri/CokernelPairing.lean#L30">CokernelPairing.lean:30</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CokernelPairing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/CokernelPairing.lean#L30">CokernelPairing.lean:30</a>)</summary>
 
 ```lean
 def CokernelPairing (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
@@ -53,27 +53,71 @@ The infinitesimal criterion is proved from the statements below ([how](Results#l
 family argument of Cor. 1.9 runs over $`|L|`$ alone: deformations of $`C`$ that translate it are
 abstractly trivial, so $`A`$ extends along them for free.
 
+The base locus of $`|L|`$ is [counted](Results#bert): if nonempty it has at most $`L^2 = 2n`$ points
+with multiplicity and at least $`|K(L)| = n^2`$, so it is empty for $`n \ge 3`$ and consists of 4
+simple points for $`n = 2`$; Bertini then gives a smooth generic $`C \in |L|`$. Three facts are used:
+
 <a id="bert"></a>
 
-### Named statement (The base locus)
+### Named statement (Closed base points)
 
-For $`n \ge 3`$, $`|L|`$ has no base points; for $`n = 2`$, its base points are closed and simple
-(some member is smooth at each). Bertini in characteristic 0 is [proved](Results#bert) for such
-systems, so the generic $`C \in |L|`$ is smooth of genus $`n + 1`$. Classically: a $`(1, n)`$
-polarisation with $`n \ge 3`$ has base points only along an elliptic curve $`E`$ with $`E \cdot L = 1`$,
-excluded when $`\mathrm{NS}(X) = \mathbb{Z}L`$; for $`n = 2`$ the 4 base points are permuted freely by
-$`K(L) \cong (\mathbb{Z}/2)^2`$ and $`L^2 = 4`$, so the members meet transversally there.
+The base points of $`|L|`$ are closed points: $`|L|`$ has no fixed component, since a fixed curve
+would have class $`mL`$ with $`m \ge 1`$ (as $`\mathrm{NS}(X) = \mathbb{Z}L`$), leaving a moving part of
+class $`(1 - m)L`$.
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenBaseLocus`: `EVjENqpQc39DAPqxEA2zRQ3EjrjAxfjPiWcABcUYEK4q` (open)
+> CA: `OpenBasePointsClosed`: `sqi6N5j4zEoAUDrvSuZzHdmX1b8m6MKriDVzChrQNPq` (open)
 
-<details><summary>Lean: <code>AbelianPetri.BaseLocus</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5/AbelianPetri/SimpleBasePoints.lean#L646">SimpleBasePoints.lean:646</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.BasePointsClosed</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/BaseLocusCount.lean#L197">BaseLocusCount.lean:197</a>)</summary>
 
 ```lean
-def BaseLocus (X : Over (Spec (.of ℂ))) (L : X.left.Modules)
-    [Stacks.Ample.IsInvertibleModule X.left L] (n : ℕ) : Prop :=
-  (3 ≤ n → LinearSystemBasePointFree X L) ∧ (n = 2 → SimpleBasePoints X L)
+def BasePointsClosed : Prop :=
+  ∀ [FiniteDimensional ℂ (Stacks.Bertini.globalSections ℂ X.hom L)],
+    BaseLocusCount.ClosedBasePoints (GenericAlg.sectionsFamily X L)
+```
+
+</details>
+
+<a id="len"></a>
+
+### Named statement (Multiplicities)
+
+At each base point the local intersection multiplicity of two general members is at least 1,
+equal to 1 only where the members are smooth, and these multiplicities sum to at most
+$`C_1 \cdot C_2 = L^2 = 2n`$.
+
+> **Named statement**, not yet proved.
+>
+> CA: `OpenBaseLengthBound`: `7ouUauJ27JptNaHbyFCWCvybhtAAZmTHDMuVjQr9sTtE` (open)
+
+<details><summary>Lean: <code>AbelianPetri.BaseLengthBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/BaseLocusCount.lean#L203">BaseLocusCount.lean:203</a>)</summary>
+
+```lean
+def BaseLengthBound (n : ℕ) : Prop :=
+  ∀ [FiniteDimensional ℂ (Stacks.Bertini.globalSections ℂ X.hom L)],
+    BaseLocusCount.LengthBound (GenericAlg.sectionsFamily X L) (2 * n)
+```
+
+</details>
+
+<a id="kl"></a>
+
+### Named statement (Translations)
+
+$`K(L) = \{y : t_y^* L \cong L\}`$, a group of order $`\chi(L)^2 = n^2`$, acts freely on the base locus
+by translations.
+
+> **Named statement**, not yet proved.
+>
+> CA: `OpenKLTranslations`: `H7aqK3FE1EqgvPg7XMv8H4XZqHmx1Xob13dJ5dWLkrt1` (open)
+
+<details><summary>Lean: <code>AbelianPetri.KLTranslations</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/BaseLocusCount.lean#L208">BaseLocusCount.lean:208</a>)</summary>
+
+```lean
+def KLTranslations (n : ℕ) : Prop :=
+  ∀ [FiniteDimensional ℂ (Stacks.Bertini.globalSections ℂ X.hom L)],
+    BaseLocusCount.FreeSymmetry (GenericAlg.sectionsFamily X L) (n ^ 2)
 ```
 
 </details>
@@ -92,7 +136,7 @@ that extends with all its sections along every deformation $`V(t + \varepsilon u
 >
 > CA: `OpenExistsBNPieces`: `FNvhMZhGPJz2w4mFHdEzJw2RCqVnk3b68GxKLm6sn67A` (open)
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNPieces</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5/AbelianPetri/SardStrata.lean#L337">SardStrata.lean:337</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNPieces</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/SardStrata.lean#L337">SardStrata.lean:337</a>)</summary>
 
 ```lean
 def ExistsBNPieces : Prop :=
@@ -110,7 +154,7 @@ On a smooth projective curve, $`h^0(D) \ge 1`$ implies $`h^0(D) \le \deg D + 1`$
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.DegreeBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5/AbelianPetri/SardStrata.lean#L342">SardStrata.lean:342</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.DegreeBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/SardStrata.lean#L342">SardStrata.lean:342</a>)</summary>
 
 ```lean
 def DegreeBound : Prop :=
@@ -130,7 +174,7 @@ On $`C \in |L|`$ smooth, $`h^0`$ of the line bundle of a divisor $`D`$ is $`\dim
 >
 > CA: `OpenLineBundleH0`: `23G79ggzU6KsS2cLT6qyJwn1VFA17LNgrVUFbkxKVi3i` (open)
 
-<details><summary>Lean: <code>AbelianPetri.LineBundleH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5/AbelianPetri/SardStrata.lean#L267">SardStrata.lean:267</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.LineBundleH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/SardStrata.lean#L267">SardStrata.lean:267</a>)</summary>
 
 ```lean
 def LineBundleH0 : Prop :=
@@ -153,7 +197,7 @@ its sections.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.TrivialH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5/AbelianPetri/SardStrata.lean#L276">SardStrata.lean:276</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.TrivialH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/SardStrata.lean#L276">SardStrata.lean:276</a>)</summary>
 
 ```lean
 def TrivialH0 : Prop :=
@@ -183,7 +227,7 @@ and abstractly trivial ones (vector fields of $`X`$); together they span $`H^0(N
 >
 > CA: `OpenPareschi18NormalSpan`: `Aws1KPSorAXzPN8fTFwEvaQDxfj3dyzw8mUNd72w2cof` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18NormalSpan</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5/AbelianPetri/SardDecomposition.lean#L132">SardDecomposition.lean:132</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18NormalSpan</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa/AbelianPetri/SardDecomposition.lean#L132">SardDecomposition.lean:132</a>)</summary>
 
 ```lean
 def Pareschi18NormalSpan (n : ℕ) : Prop :=
@@ -207,4 +251,4 @@ def Pareschi18NormalSpan (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@a711c2ea](https://github.com/marcellop71/AbelianPetri/tree/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@df9696ce](https://github.com/marcellop71/AbelianPetri/tree/df9696ceb8dbdac3b91e682e2a3b0591aece0cfa) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
