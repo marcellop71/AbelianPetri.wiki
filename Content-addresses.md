@@ -15,7 +15,7 @@ project stating it over the same definitions, the status follows from the ids al
 | declaration | status | statement id |
 |---|---|---|
 | `CanSeq.TwistFam.twistFamily_of_stalkTwistRelation` | conditional on 1 open points | `CFYoLAEQFLZxDJrXvdfdT7zi2jo9VQ4EpoigL4mqvey6` |
-| [Paris 2000](Home#main) | conditional on 9 open points | `GyhmZA9RX3Ef3XFu9zbAz9GsM3oM8Lfu1PBgw5xfrd5z` |
+| [Paris 2000](Home#main) | conditional on 8 open points | `hX7MpWN8aXvSKiFiZjiLM4i7xgixtTUeP8xuqqGWfot` |
 | `mainTheorem_of_openPoints_baseLocus` | conditional on 7 open points | `4wg3yz6yyN9nw1Qzqnytzsv1Qim7EAgcCe6Jh7DE9tws` |
 | `mainTheorem_of_openPoints_bertini` | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
@@ -39,6 +39,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_smooth` | conditional on 4 open points | `H4FkEdCtaGvp4KgJdSRuUgrne6F5irjTVxZvoCgRAT4R` |
 | `mainTheorem_of_openPoints_three` | conditional on 3 open points | `91mH8Zjh3dioPvuyGXQJneCaBtikDehmFcVmpczkp5j` |
 | `mainTheorem_of_openPoints_twist` | conditional on 9 open points | `5FL9ume7nDrhPHfDzJUBe3RssZeFsvVZUQHRXij4n2Sr` |
+| `mainTheorem_of_openPoints_zeroScheme` | conditional on 9 open points | `GyhmZA9RX3Ef3XFu9zbAz9GsM3oM8Lfu1PBgw5xfrd5z` |
 | `openBaseLengthBound_of` | conditional on 3 open points | `4BD6p7jCc2Uh22sPdFNQGHxzceZZEXfcysVqQ3iSb5A1` |
 | `openCanonicalMap_of` | conditional on 2 open points | `5wG4YdVM6psze7JWNcroWWUWhVovksUSugkPpTrsBqdd` |
 | `openKLOrderChiLower_of_kunneth_le` | conditional on 2 open points | `6rby4PBTTEuGYqZ9XHQsmptjMfftopaURHhU3mvi982i` |
@@ -75,6 +76,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenPareschi18Normal` | open | `547Nj43iEBVMtr32wtyPGL7Jw9h3PG35sDMrcQPfQ3gC` |
 | `OpenPareschi18NormalSpan` | open | `Aws1KPSorAXzPN8fTFwEvaQDxfj3dyzw8mUNd72w2cof` |
 | `OpenPareschi18Split` | open | `9ezQq85SPTgUxXWLAuZWrFtDSP4chu9kHKibJQWQunm9` |
+| `OpenPiecesUniversal` | open | `2uPyymwmFUsz5z1z8BGkVYExjBn4VJWpQcPS48uRBAC4` |
 | `OpenPiecesWithTangentBounds` | open | `3c972KGpTE1VySg1g28ndac5TEEgih1hFStNPtKzGcQa` |
 | `OpenProp314` | open | `2GhUzqMC9hYrUvetagiKXgpKKj2v67dcJbjHDcepjgjo` |
 | `OpenProp315` | open | `82rLAicrKKYC1mQ9TKAZvS4myGAKfkh9BYPZww6q5bnj` |
@@ -82,9 +84,9 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenSmoothGenerically` | open | `9NXxDvYSWqiafkzP5jPBjKLoGtbjX2ebhGaN8ESs6G2k` |
 | `OpenTrivialExtends` | open | `3aQ3aGJTAwZJRkQc4yARSuhNmrzY1VXX138aQQhqAAoz` |
 | `OpenTwistFamily` | open | `9gyBrf7XaJt1bmrZTjFtcSkRxLihEgWzTu9DMvkULWZi` |
+| `OpenUniversalCurveBaseChange` | open | `egD4eTKBvYHvrLut3yUW2kgYYJfCtxkAxtZMQC3BF8d` |
+| `Sard.EpsSequence` | open | `GfVvmCdFLYuwWEzCjAryBM3ZjKQjRYkyuTL8x3wvexcR` |
 | `Sard.H0EpsUpperBound` | open | `NRGma6nnADSw5TAYGbccfgP2pq6my17kViL7f235d5E` |
-| `Sard.SameZeroSchemeUnit` | open | `J3AeRqCswk9nJ45BFafbctV5rVjGBRJHVwyuSyzGzA4g` |
-| `Sard.ZeroSchemeClosedFibre` | open | `XmqUDNLsR4L3FB4UpDTSKeoeBehTE9Y8mkkMJ4sFEfm` |
 | `Bogo.bogomolovSemistable_of_bogomolov` | proved | `97w91EyKzcn6bCG9n862vWUVpjp1fRKDT28J78UgFpNG` |
 | `Bogo.stableReflexiveReduction` | proved | `BDqfTKo8WYw4HQ6zMr41itcNQTQ47mKe3tv2QUfCTCAB` |
 | `CanSeq.canonicalSequence_of_cokernelOnCurve` | proved | `9hEDskBfbgD5SmRrokJBL7SRVa9rkWQT8xQsgk6KXgMG` |
@@ -136,12 +138,16 @@ project stating it over the same definitions, the status follows from the ids al
 | `P315.prop315_of_canonicalSequence` | proved | `pZB3dmM7vFcJ5BycXDHMKCQ6tVyvMFPi1Qy25vcfoN2` |
 | `Sard.DegreeBound` | proved | `5WczScWj8gXfgP1NPTCWW9r796yUWx4cAUJUxgitTvDB` |
 | `Sard.ExistsSmoothPiece` | proved | `BNo4ZvxTEUSxCCcjTw21BbXDirSHnVNLz4EzyWd1Mt1g` |
+| `Sard.SameZeroSchemeUnit` | proved | `J3AeRqCswk9nJ45BFafbctV5rVjGBRJHVwyuSyzGzA4g` |
 | `Sard.TrivialH0` | proved | `AQ7B1Pvqu49Ajqa5ZE2jL57G5x5wUH9Du4fmdXVAMJVj` |
+| `Sard.ZeroSchemeClosedFibre` | proved | `XmqUDNLsR4L3FB4UpDTSKeoeBehTE9Y8mkkMJ4sFEfm` |
 | `Sard.corollary19_of_decomposed` | conditional on 1 open points | `BihcXSPfhdYpkpSQPBeDiZNnSHoHxRkrcsqwC255aVNK` |
 | `Sard.existsBNPieces_of` | proved | `HiESWVqjYzeMi7s1T6pskpzcHQRSEaTRwe4CfdvnkedX` |
 | `Sard.liftAtSmoothPoint` | proved | `Ci7FYZtavUsDPZt4fbe2x6VnsBj8M9Sy4UQb7tRWhdKY` |
+| `Sard.sameZeroSchemeUnit` | proved | `CQ5qEuugrymb9a2mgnRRfUkFQzPqxmDK9HWwvFGE2V4T` |
 | `Sard.sectionsDualBaseChange` | proved | `2d5Kcxnb9z6RK6PMrCA5iG1nS4MpzxaVHLY2tnomwxMB` |
 | `Sard.trivialExtends_of` | conditional on 1 open points | `7VNQ928VL1ab8ZkGB2cRSUHEFE73T5R2XiWVdQvVZMjN` |
+| `Sard.zeroSchemeClosedFibre` | proved | `A2RXvsWiYTiNXZGS9rDLXDdYeG9B9uNkpXMh5SzAjtB1` |
 | `SimpleBertini.forGeneral_smooth_of_simpleBasePoints` | proved | `FPNPUK2Dc5bS8D2PqoTLq18ApJmL4wp7tCwovY2B2BRc` |
 | [Adjunction](Results#r-adj) | proved | `9t7yZFvAcmunX4RiuLTgUtwQtXCkxAZTyEZHaXTfbyTT` |
 | [Bertini in characteristic 0](Results#bert) | proved | `swcR8F2QTQy5gzgVnE85uB4ZZCehBdSHHcoU5cMsyJ7` |
@@ -271,4 +277,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@42fae25f](https://github.com/marcellop71/AbelianPetri/tree/42fae25f96663c3095fca9e4c934fda0e93878ed) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@c89d6c02](https://github.com/marcellop71/AbelianPetri/tree/c89d6c023ee13b880f92e588f5c794305f5dd19c) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

@@ -1,6 +1,6 @@
 # The named statements
 
-These nine propositions are what the theorem still rests on. Everything else is proved:
+These eight propositions are what the theorem still rests on. Everything else is proved:
 among other things [Prop. 2.1](Results#lmstab), [stable extensions](Results#ext),
 [Bogomolov's inequality](Results#bog), [Prop. 3.15](Results#p315), whose new proof makes
 Mukai's theorem and Prop. 3.14 unnecessary, and [Lemma 1.10](Results#l110). Each is stated in
@@ -23,7 +23,7 @@ $`\mathcal{O}^h \to i_*(M \otimes N^{-1})`$. Then $`A \cong L|_C \otimes N^{-1}`
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.StalkTwistRelation</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/TwistFamilyProof.lean#L315">TwistFamilyProof.lean:315</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.StalkTwistRelation</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c89d6c023ee13b880f92e588f5c794305f5dd19c/AbelianPetri/TwistFamilyProof.lean#L315">TwistFamilyProof.lean:315</a>)</summary>
 
 ```lean
 def StalkTwistRelation : Prop :=
@@ -66,7 +66,7 @@ effective Cartier divisor on $`C_1`$.
 >
 > CA: `OpenCurveCut`: `AahA5nruk6DUd5sU1sBEVT4AJwjV65rap8cEuVjtCj4k` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CurveCut</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/Koszul.lean#L67">Koszul.lean:67</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CurveCut</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c89d6c023ee13b880f92e588f5c794305f5dd19c/AbelianPetri/Koszul.lean#L67">Koszul.lean:67</a>)</summary>
 
 ```lean
 def CurveCut (hd : topologicalKrullDim X.left ≤ ((2 : ℕ) : WithBot ℕ∞)) : Prop :=
@@ -95,7 +95,7 @@ $`\chi(\mathrm{pr}_1^* L \otimes \mathrm{pr}_2^* L^\vee) = \chi(L)\,\chi(L^\vee)
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ChiProduct</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/KLRiemannRoch.lean#L44">KLRiemannRoch.lean:44</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiProduct</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c89d6c023ee13b880f92e588f5c794305f5dd19c/AbelianPetri/KLRiemannRoch.lean#L44">KLRiemannRoch.lean:44</a>)</summary>
 
 ```lean
 def ChiProduct : Prop :=
@@ -113,7 +113,7 @@ $`i = 2`$, with length one at each point.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c89d6c023ee13b880f92e588f5c794305f5dd19c/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
 
 ```lean
 def ChiKernelLe : Prop := chi (X ⊗ X) (mumfordBundle X L) ≤ Nat.card (kernelSet X L)
@@ -121,24 +121,48 @@ def ChiKernelLe : Prop := chi (X ⊗ X) (mumfordBundle X L) ≤ Nat.card (kernel
 
 </details>
 
+Over $`\mathbb{A}^n = H^0(L)`$ the universal curve $`V(\sum x_i b_i) \subset X \times \mathbb{A}^n`$ is
+defined; two statements give the Brill–Noether pieces:
+
 <a id="sard"></a>
 
-### Named statement (Brill–Noether pieces over $`L`$)
+### Named statement (Brill–Noether strata over the universal curve)
 
-In coordinates on $`H^0(L)`$, for each $`(r, d)`$ there is a scheme $`W`$ of finite type over
-$`\mathbb{A}^n`$ (the relative $`W^r_d`$ over the curves of the linear system) whose points cover the
-curves on which the Petri map fails with $`h^0(A) = r + 1`$, $`\deg A = d`$, such that at a point of
-$`W`$, whenever a tangent direction $`u`$ of $`\mathbb{A}^n`$ lifts to $`W`$, $`A`$ has an invertible
-extension $`A_\varepsilon`$ along $`V(t + \varepsilon u)`$ with $`h^0(A_\varepsilon) \ge 2h^0(A)`$.
+For each $`(r, d)`$ there is a scheme $`W`$ of finite type over $`\mathbb{A}^n`$ (the relative $`W^r_d`$)
+whose points cover the curves on which the Petri map fails with $`h^0(A) = r + 1`$, $`\deg A = d`$,
+such that whenever a tangent direction $`u`$ lifts to $`W`$, $`A`$ has an invertible extension over the
+universal curve restricted to $`u`$ with $`h^0 \ge 2h^0(A)`$ (Grauert on the reduced stratum).
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsPiecesWithTangentBounds</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/SardBaseChange.lean#L364">SardBaseChange.lean:364</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsPiecesUniversal</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c89d6c023ee13b880f92e588f5c794305f5dd19c/AbelianPetri/SardUniversal.lean#L544">SardUniversal.lean:544</a>)</summary>
 
 ```lean
-def ExistsPiecesWithTangentBounds : Prop :=
+def ExistsPiecesUniversal : Prop :=
   ∀ b : Fin n → Γ(L, ⊤), IsCoordBasis X L b → ∀ r d : ℕ, 1 ≤ r → d < n →
-    Nonempty (PieceWithTangentBounds X L n b r d)
+    Nonempty (PieceUniversal X L n b r d)
+```
+
+</details>
+
+<a id="ucb"></a>
+
+### Named statement (The universal curve along a tangent vector)
+
+The universal curve restricted along the $`\mathbb{C}[\varepsilon]`$-point $`c + \varepsilon u`$ of
+$`\mathbb{A}^n`$ is $`V(t + \varepsilon u) \subset X \times \operatorname{Spec}\mathbb{C}[\varepsilon]`$.
+
+> **Named statement**, not yet proved.
+>
+> CA: `OpenUniversalCurveBaseChange`: `egD4eTKBvYHvrLut3yUW2kgYYJfCtxkAxtZMQC3BF8d` (open)
+
+<details><summary>Lean: <code>AbelianPetri.UniversalCurveBaseChange</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c89d6c023ee13b880f92e588f5c794305f5dd19c/AbelianPetri/SardUniversal.lean#L506">SardUniversal.lean:506</a>)</summary>
+
+```lean
+def UniversalCurveBaseChange [Stacks.Ample.IsInvertibleModule X.left L] : Prop :=
+  ∀ (b : Fin n → Γ(L, ⊤)) (c u : Fin n → ℂ),
+    ∃ e : pullback (univQ b) (dualPt c u) ≅ (linZ b c u).subscheme,
+      e.hom ≫ (linZ b c u).subschemeι = univToXeps b (dualPt c u) (dualPt_affStr c u)
 ```
 
 </details>
@@ -147,78 +171,30 @@ def ExistsPiecesWithTangentBounds : Prop :=
 
 ### Named statement (Sections over $`\mathbb{C}[\varepsilon]`$)
 
-For a line bundle $`A_\varepsilon`$ on $`C \times \operatorname{Spec}\mathbb{C}[\varepsilon]`$ (or
-any first-order deformation) extending $`A`$, $`h^0(A_\varepsilon) \le 2h^0(A)`$. With the previous
-statement, $`A`$ extends with all its sections.
+On a first-order deformation $`Z`$ of $`C`$, a line bundle $`A_\varepsilon`$ extending $`A`$ fits in
+$`0 \to A \to A_\varepsilon \to A \to 0`$ (multiplication by $`\varepsilon`$; $`Z`$ is flat over
+$`\mathbb{C}[\varepsilon]`$). Hence $`h^0(A_\varepsilon) \le 2h^0(A)`$, and with the strata, $`A`$ extends
+with all its sections.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.H0EpsUpperBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/SardBaseChange.lean#L297">SardBaseChange.lean:297</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.EpsSequence</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c89d6c023ee13b880f92e588f5c794305f5dd19c/AbelianPetri/SardUniversal.lean#L202">SardUniversal.lean:202</a>)</summary>
 
 ```lean
-def H0EpsUpperBound : Prop :=
-  ∀ (X : Over (Spec (.of ℂ))) (L : X.left.Modules) (t : Γ(L, ⊤))
-    [IsProper (curveOf X L t)] [Smooth (curveOf X L t)] [IsCurve ℂ (curveOf X L t)]
-    [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
-    (v : EmbeddedFirstOrder X L t)
-    (D : ClosedPoint (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme →₀ ℤ)
+def EpsSequence : Prop :=
+  ∀ (X : Over (Spec (.of ℂ))) (L : X.left.Modules) (t : Γ(L, ⊤)) (v : EmbeddedFirstOrder X L t)
     (Aε : v.Z.Modules), Stacks.Ample.IsInvertibleModule v.Z Aε →
-    Nonempty ((Scheme.Modules.pullback v.j).obj Aε ≅ lineBundle L t D) →
-    Module.finrank ℂ (cohomologyOverField ℂ (v.ι ≫ pullback.fst X.hom dualStructure ≫ X.hom)
-      Aε 0) ≤ 2 * h0 (curveOf X L t) D
+    ∃ S : ShortComplex v.Z.Modules, S.ShortExact ∧ Nonempty (S.X₂ ≅ Aε) ∧
+      Nonempty (S.X₁ ≅ (Scheme.Modules.pushforward v.j).obj ((Scheme.Modules.pullback v.j).obj Aε)) ∧
+      Nonempty (S.X₃ ≅ (Scheme.Modules.pushforward v.j).obj ((Scheme.Modules.pullback v.j).obj Aε))
 ```
 
 </details>
 
 Every section of $`L`$ over $`X \times \operatorname{Spec}\mathbb{C}[\varepsilon]`$ is
-$`a + \varepsilon w`$ (flat base change, [proved](Results#l110)). Two facts make every deformation of
-$`C_t`$ inside $`|L|`$ of the form $`V(t + \varepsilon u)`$:
-
-<a id="lin"></a>
-
-### Named statement (Closed fibre)
-
-If $`V(a + \varepsilon w)`$ is a first-order deformation of $`C_t`$, then $`V(a) = C_t`$.
-
-> **Named statement**, not yet proved.
-
-<details><summary>Lean: <code>AbelianPetri.ZeroSchemeClosedFibre</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/SardBaseChange.lean#L237">SardBaseChange.lean:237</a>)</summary>
-
-```lean
-def ZeroSchemeClosedFibre : Prop :=
-  ∀ (X : Over (Spec (.of ℂ))) (L : X.left.Modules) [Stacks.Ample.IsInvertibleModule X.left L]
-    (t : Γ(L, ⊤)) (v : EmbeddedFirstOrder X L t) (a w : Γ(L, ⊤)),
-    (∃ e : v.Z ≅ (Stacks.RegularSectionSequence.zeroScheme (pullback X.hom dualStructure) (epsBundle X L)
-        (pullbackGlobal (pullback.fst X.hom dualStructure) L a +
-          epsFn X • pullbackGlobal (pullback.fst X.hom dualStructure) L w)).subscheme,
-      e.hom ≫ (Stacks.RegularSectionSequence.zeroScheme (pullback X.hom dualStructure) (epsBundle X L)
-        (pullbackGlobal (pullback.fst X.hom dualStructure) L a +
-          epsFn X • pullbackGlobal (pullback.fst X.hom dualStructure) L w)).subschemeι = v.ι) →
-    Stacks.RegularSectionSequence.zeroScheme X.left L a =
-      Stacks.RegularSectionSequence.zeroScheme X.left L t
-```
-
-</details>
-
-<a id="unit"></a>
-
-### Named statement (Same zero scheme)
-
-On an integral scheme, two sections of an invertible sheaf with the same zero scheme differ by a
-unit.
-
-> **Named statement**, not yet proved.
-
-<details><summary>Lean: <code>AbelianPetri.SameZeroSchemeUnit</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/SardBaseChange.lean#L252">SardBaseChange.lean:252</a>)</summary>
-
-```lean
-def SameZeroSchemeUnit : Prop :=
-  ∀ (Y : Scheme.{0}) [IsIntegral Y] (M : Y.Modules) [Stacks.Ample.IsInvertibleModule Y M]
-    (a t : Γ(M, ⊤)), Stacks.RegularSectionSequence.zeroScheme Y M a =
-      Stacks.RegularSectionSequence.zeroScheme Y M t → ∃ r : Γ(Y, ⊤), IsUnit r ∧ a = r • t
-```
-
-</details>
+$`a + \varepsilon w`$ (flat base change, [proved](Results#l110)). Every deformation of $`C_t`$ inside $`|L|`$ is
+of the form $`V(t + \varepsilon u)`$ ([proved](Results#l110): zero schemes commute with restriction to the closed
+fibre, and two sections with the same zero scheme differ by a unit).
 
 <a id="par"></a>
 
@@ -237,7 +213,7 @@ where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Se
 >
 > CA: `OpenPareschi18Split`: `9ezQq85SPTgUxXWLAuZWrFtDSP4chu9kHKibJQWQunm9` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/42fae25f96663c3095fca9e4c934fda0e93878ed/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c89d6c023ee13b880f92e588f5c794305f5dd19c/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
 
 ```lean
 def Pareschi18Split (n : ℕ) : Prop :=
@@ -259,4 +235,4 @@ def Pareschi18Split (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@42fae25f](https://github.com/marcellop71/AbelianPetri/tree/42fae25f96663c3095fca9e4c934fda0e93878ed) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@c89d6c02](https://github.com/marcellop71/AbelianPetri/tree/c89d6c023ee13b880f92e588f5c794305f5dd19c) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
