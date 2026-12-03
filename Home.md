@@ -21,11 +21,11 @@ with $`n \ge 2`$, so that every smooth $`C \in |H|`$ has genus $`g = n+1`$. Then
 
 In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic}\,X = \mathbb{Z}[L] + \mathrm{Pic}^0 X`$; the curves of $`|L|`$ are the zero schemes $`C_t`$ of the sections $`t \ne 0`$; *generic* means off the zero set of a nonzero polynomial in the coordinates of a basis of $`H^0(X, L)`$.
 
-> **Proved from** the named statements [Degrees are divisible](Named-statements#degdiv), [Flat subsheaves of trivial sheaves](Named-statements#flat), [The canonical map](Named-statements#can), [Counting homomorphisms](Named-statements#count), [Bogomolov's inequality](Named-statements#bog), [Mukai, homogeneous kernels](Named-statements#mukai), [Prop. 2.1: stability of $`E`$](Named-statements#lmstable), [Prop. 3.14](Named-statements#p314), [Prop. 3.15, stable extensions](Named-statements#ext), [Prop. 3.15](Named-statements#p315), [The infinitesimal criterion](Named-statements#inf).
+> **Proved from** the named statements [Degrees are divisible](Named-statements#degdiv), [Flat subsheaves of trivial sheaves](Named-statements#flat), [The canonical map](Named-statements#can), [Bogomolov's inequality](Named-statements#bog), [Mukai, homogeneous kernels](Named-statements#mukai), [Prop. 2.1: stability of $`E`$](Named-statements#lmstable), [Prop. 3.14](Named-statements#p314), [Prop. 3.15, stable extensions](Named-statements#ext), [Prop. 3.15](Named-statements#p315), [The infinitesimal criterion](Named-statements#inf).
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `6Lns7KZuXwu7ojRbhSepzER7DTvUrvwo5McU5N8wq4JJ` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `HoZeLJQXNZH9uvEs53ytySdS5ECnqzcUcT6Am1rRiU3k` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/54b227c07917e8270cd96e0113c8325c25dfcff4/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6ff69db335ed97281e51e8b7960c33670c71766b/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,11 +50,11 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/54b227c07917e8270cd96e0113c8325c25dfcff4/AbelianPetri/OpenPoints.lean#L109">OpenPoints.lean:109</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6ff69db335ed97281e51e8b7960c33670c71766b/AbelianPetri/OpenPoints.lean#L113">OpenPoints.lean:113</a>)</summary>
 
 ```lean
 theorem mainTheorem_of_openPoints (hdiv : OpenDegreeDivisible) (hF : OpenFlatInTrivial)
-    (hcan : OpenCanonicalMap) (hcount : OpenHomCount) (hBog : OpenBogomolovSemistable)
+    (hcan : OpenCanonicalMap) (hBog : OpenBogomolovSemistable)
     (hM : OpenMukaiKernelHomogeneous) (hS : OpenLMStability) (h314 : OpenProp314)
     (hext : OpenExtensionStable) (h315 : OpenProp315) (h1 : OpenInfinitesimalCriterion) :
     MainTheorem
@@ -64,15 +64,15 @@ theorem mainTheorem_of_openPoints (hdiv : OpenDegreeDivisible) (hF : OpenFlatInT
 
 ## Where the proof stands
 
-The theorem is proved from **11 named statements**: propositions the formalization does not
+The theorem is proved from **10 named statements**: propositions the formalization does not
 prove yet. Each is a hypothesis of the theorems that use it, never an axiom, so `#print axioms`
 shows only `propext`, `Classical.choice` and `Quot.sound`, and the list of named statements is
 exactly what the theorem still rests on.
 
 | kind | statements |
 |---|---|
-| named statements | 11: [Degrees are divisible](Named-statements#degdiv), [Flat subsheaves of trivial sheaves](Named-statements#flat), [Counting homomorphisms](Named-statements#count), [The canonical map](Named-statements#can), [Bogomolov's inequality](Named-statements#bog), [Mukai, homogeneous kernels](Named-statements#mukai), [Prop. 2.1: stability of $`E`$](Named-statements#lmstable), [Prop. 3.14](Named-statements#p314), [Prop. 3.15, stable extensions](Named-statements#ext), [Prop. 3.15](Named-statements#p315), [The infinitesimal criterion](Named-statements#inf) |
-| CA status of the theorem | conditional, on 11 open points |
+| named statements | 10: [Degrees are divisible](Named-statements#degdiv), [Flat subsheaves of trivial sheaves](Named-statements#flat), [The canonical map](Named-statements#can), [Bogomolov's inequality](Named-statements#bog), [Mukai, homogeneous kernels](Named-statements#mukai), [Prop. 2.1: stability of $`E`$](Named-statements#lmstable), [Prop. 3.14](Named-statements#p314), [Prop. 3.15, stable extensions](Named-statements#ext), [Prop. 3.15](Named-statements#p315), [The infinitesimal criterion](Named-statements#inf) |
+| CA status of the theorem | conditional, on 10 open points |
 
 ## How to read these pages
 
@@ -97,4 +97,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@54b227c0](https://github.com/marcellop71/AbelianPetri/tree/54b227c07917e8270cd96e0113c8325c25dfcff4) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@6ff69db3](https://github.com/marcellop71/AbelianPetri/tree/6ff69db335ed97281e51e8b7960c33670c71766b) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
