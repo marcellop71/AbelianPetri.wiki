@@ -14,7 +14,7 @@ project stating it over the same definitions, the status follows from the ids al
 
 | declaration | status | statement id |
 |---|---|---|
-| [The theorem](Home#main) | conditional on 14 open points | `ENE2dWbSeL7yCBf2rmLpxHNzQ8Uphj7Jvt1mRNV6VWbb` |
+| [Paris 2000](Home#main) | conditional on 14 open points | `ENE2dWbSeL7yCBf2rmLpxHNzQ8Uphj7Jvt1mRNV6VWbb` |
 | `OpenBogomolovSemistable` | open | `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` |
 | `OpenCanonicalMap` | open | `GndjDM2jZPMAA6YVqE14VJbMR8EHuQ7oxJoNha3hTrYo` |
 | `OpenChiStructureZero` | open | `5DFxa48LkbpYD33aDHJ9xDLwWp5rFqBo3vHZh9HpMXwC` |
@@ -40,14 +40,14 @@ project stating it over the same definitions, the status follows from the ids al
 | [The base case on the generic curve](The-argument#genericpetri) | proved | `CWjaJptAwEiB8rtkprj6UhdshyfPTq96Wyu8avH2bPwC` |
 | [Homomorphisms from homogeneous kernels](The-argument#homkernels) | proved | `C7M69xmmsWa74oQQTjEgHgjAWj45dazW2VUMfowomGJx` |
 | [One homomorphism to the curve](The-argument#homone) | proved | `4VQ3xsCHeCz5SWZ5V8W7JQpPRPrGQsrM9QeZDhvgcJxk` |
-| [Prop. 2.1: the Lazarsfeld–Mukai sheaf is stable](The-argument#lmstab) | proved | `7uZUHS2sGD3mXLbPBCEaYuiSgC3a3kwXWJqzsEVdGp6o` |
+| [Prop. 2.1, the Lazarsfeld–Mukai sheaf is stable](The-argument#lmstab) | proved | `7uZUHS2sGD3mXLbPBCEaYuiSgC3a3kwXWJqzsEVdGp6o` |
 | [The Lazarsfeld–Mukai kernel](The-argument#lmkernel) | proved | `AshGSd1Tv3uWEFbT61bbRtiwY4WFPTuLEYuPnebasR6m` |
 | [No flat subsheaf](The-argument#noflat) | proved | `J2PPhuHz1XNPhLipiTfvvKQcP3JtQRGF7ANW7DVQegJp` |
 | `mainTheorem_of_38` | proved | `CA5Z3LG8wmspapPAYwjKHxtFhRERW5vtiEKju7kxL7vg` |
 | [Injective endomorphisms](Results#r-monoend) | proved | `5F7mkdKhmPS868NCS6fkFyFXXRKBKe9VfUmoyLovqVJe` |
 | [The zero section is not a curve](Notes-on-the-thesis#zero) | proved | `5vj85smGtFxCdfoxvNGvQQEuHApZDXLa5r4HCEDEzxZR` |
-| [Part 1 (Cor. 2.2)](The-argument#part1) | proved | `CpVJQiphfzPFoMS15PAwrTVrvPABHk7X4ePfZzmCYbCx` |
-| [Part 2 (Prop. 3.2)](The-argument#part2) | proved | `EM2Cjvs2hYxke9ouzjeLzDMx3rvFB5YsqrsQqeRGFaEN` |
+| [Part 1, Cor. 2.2](The-argument#part1) | proved | `CpVJQiphfzPFoMS15PAwrTVrvPABHk7X4ePfZzmCYbCx` |
+| [Part 2, Prop. 3.2](The-argument#part2) | proved | `EM2Cjvs2hYxke9ouzjeLzDMx3rvFB5YsqrsQqeRGFaEN` |
 | [Reduction to the base case](Results#r-basecase) | proved | `DUf8Y7cbEDFBTsxP7DeQQqQhmtFMtbzvSVGg5QhNHKZk` |
 | [Prop. 3.1](The-argument#prop31) | proved | `XbqmyLStZyL9E2cH3ZnjZQFxNmLAH2eWx3X7cehRk5k` |
 | [Prop. 3.3](The-argument#prop33) | proved | `4K4ewRtvkZktSgMwz7juW2yEq5xdyRZmckHrokSpQxut` |
@@ -65,12 +65,12 @@ project stating it over the same definitions, the status follows from the ids al
 | [One homomorphism to the curve](The-argument#homone) | definition | `4NoqPdGLXf1z3wHFFoe4oPWJvCZR6kpRDvZSPK1RNGzA` |
 | [The Lazarsfeld–Mukai kernel](The-argument#lmkernel) | definition | `HBLGdrnzJKETcbVPKiehzaJPHp1cshkamugx6LyJxn9k` |
 | [No flat subsheaf](The-argument#noflat) | definition | `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` |
-| [Prop. 2.1: the Lazarsfeld–Mukai sheaf is stable](The-argument#lmstab) | definition | `HBLGdrnzJKETcbVPKiehzaJPHp1cshkamugx6LyJxn9k` |
-| [The theorem](Home#main) | definition | `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` |
+| [Prop. 2.1, the Lazarsfeld–Mukai sheaf is stable](The-argument#lmstab) | definition | `HBLGdrnzJKETcbVPKiehzaJPHp1cshkamugx6LyJxn9k` |
+| [Paris 2000](Home#main) | definition | `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` |
 | [Injective endomorphisms](Results#r-monoend) | definition | `HB69xmkP1QcNRUHrQr2gMTKbE76f7CV4frp6MYJvJjE6` |
 | [Stable sheaves are simple](Results#r-simple) | definition | `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` |
 | [Torsion sheaves have non-negative degree](Results#r-torsion) | definition | `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` |
 | [Trivial sheaves are semistable](Results#r-trivial) | definition | `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` |
 
 ---
-*Generated from [AbelianPetri@416863b7](https://github.com/marcellop71/AbelianPetri/tree/416863b7733f8ba7bc042550c0550f7e539daee3) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@626143f1](https://github.com/marcellop71/AbelianPetri/tree/626143f13a05cd9b64b3c9f72f69ddf61cd10a6a) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

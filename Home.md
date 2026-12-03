@@ -6,23 +6,26 @@ mathematical notation.
 
 <a id="main"></a>
 
-### Theorem: The theorem
+### Theorem (Paris 2000)
 
-Let $X$ be a complex abelian surface with $\mathrm{NS}(X) = \mathbb{Z}\,c_1(H)$, of type $(1,n)$
-with $n \ge 2$, so that every smooth $C \in |H|$ has genus $g = n+1$. Then
+Let $`X`$ be a complex abelian surface with $`\mathrm{NS}(X) = \mathbb{Z}\,c_1(H)`$, of type $`(1,n)`$
+with $`n \ge 2`$, so that every smooth $`C \in |H|`$ has genus $`g = n+1`$. Then
 
-1. on every smooth $C \in |H|$ there is no $g^r_d$ with $\rho(g,r,d) < -r(r+2)$ (Cor. 2.2);
-2. on the generic $C \in |H|$, for $d \ne g-1$, the Petri map
-   $H^0(A) \otimes H^0(K_C \otimes A^\vee) \to H^0(K_C)$ is injective for every $A$ with
-   $h^0(A) = r+1$ and $\deg A = d$ (Prop. 3.2).
+1. on every smooth $`C \in |H|`$ there is no $`g^r_d`$ with $`\rho(g,r,d) < -r(r+2)`$ (Cor. 2.2);
+2. on the generic $`C \in |H|`$, for $`d \ne g-1`$, the Petri map $`\mu_0`$ is injective for every
+   $`A`$ with $`h^0(A) = r+1`$ and $`\deg A = d`$ (Prop. 3.2):
 
-In Lean the polarization is an ample $L$ with $h^0(L) = n$ and $\mathrm{Pic}\,X = \mathbb{Z}[L] + \mathrm{Pic}^0 X$; the curves of $|L|$ are the zero schemes $C_t$ of the sections $t \ne 0$; *generic* means off the zero set of a nonzero polynomial in the coordinates of a basis of $H^0(X, L)$.
+```math
+\mu_0 \colon H^0(C, A) \otimes H^0(C, K_C \otimes A^\vee) \longrightarrow H^0(C, K_C).
+```
 
-> **Proved from** the named statements [Euler characteristic of the structure sheaf](Named-statements#chi), [Degrees are divisible](Named-statements#degdiv), [Flat subsheaves of trivial sheaves](Named-statements#flat), [Global generation by a basis](Named-statements#gen), [The image on the curve](Named-statements#image), [The canonical map](Named-statements#can), [Counting homomorphisms](Named-statements#count), [Bogomolov's inequality](Named-statements#bog), [Mukai: homogeneous kernels](Named-statements#mukai), [Prop. 2.1 for $E$](Named-statements#lmstable), [Prop. 3.14](Named-statements#p314), [Prop. 3.15: stable extensions](Named-statements#ext), [Prop. 3.15](Named-statements#p315), [The infinitesimal criterion](Named-statements#inf).
+In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic}\,X = \mathbb{Z}[L] + \mathrm{Pic}^0 X`$; the curves of $`|L|`$ are the zero schemes $`C_t`$ of the sections $`t \ne 0`$; *generic* means off the zero set of a nonzero polynomial in the coordinates of a basis of $`H^0(X, L)`$.
+
+> **Proved from** the named statements [Euler characteristic of the structure sheaf](Named-statements#chi), [Degrees are divisible](Named-statements#degdiv), [Flat subsheaves of trivial sheaves](Named-statements#flat), [Global generation by a basis](Named-statements#gen), [The image on the curve](Named-statements#image), [The canonical map](Named-statements#can), [Counting homomorphisms](Named-statements#count), [Bogomolov's inequality](Named-statements#bog), [Mukai, homogeneous kernels](Named-statements#mukai), [Prop. 2.1 for $`E`$](Named-statements#lmstable), [Prop. 3.14](Named-statements#p314), [Prop. 3.15, stable extensions](Named-statements#ext), [Prop. 3.15](Named-statements#p315), [The infinitesimal criterion](Named-statements#inf).
 >
 > CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `ENE2dWbSeL7yCBf2rmLpxHNzQ8Uphj7Jvt1mRNV6VWbb` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/416863b7733f8ba7bc042550c0550f7e539daee3/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/626143f13a05cd9b64b3c9f72f69ddf61cd10a6a/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -47,7 +50,7 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/416863b7733f8ba7bc042550c0550f7e539daee3/AbelianPetri/OpenPoints.lean#L70">OpenPoints.lean:70</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/626143f13a05cd9b64b3c9f72f69ddf61cd10a6a/AbelianPetri/OpenPoints.lean#L70">OpenPoints.lean:70</a>)</summary>
 
 ```lean
 theorem mainTheorem_of_openPoints (hO : OpenChiStructureZero) (hdiv : OpenDegreeDivisible)
@@ -69,7 +72,7 @@ exactly what the theorem still rests on.
 
 | kind | statements |
 |---|---|
-| named statements | 14: [Euler characteristic of the structure sheaf](Named-statements#chi), [Degrees are divisible](Named-statements#degdiv), [Flat subsheaves of trivial sheaves](Named-statements#flat), [Global generation by a basis](Named-statements#gen), [Counting homomorphisms](Named-statements#count), [The image on the curve](Named-statements#image), [The canonical map](Named-statements#can), [Bogomolov's inequality](Named-statements#bog), [Mukai: homogeneous kernels](Named-statements#mukai), [Prop. 2.1 for $E$](Named-statements#lmstable), [Prop. 3.14](Named-statements#p314), [Prop. 3.15: stable extensions](Named-statements#ext), [Prop. 3.15](Named-statements#p315), [The infinitesimal criterion](Named-statements#inf) |
+| named statements | 14: [Euler characteristic of the structure sheaf](Named-statements#chi), [Degrees are divisible](Named-statements#degdiv), [Flat subsheaves of trivial sheaves](Named-statements#flat), [Global generation by a basis](Named-statements#gen), [Counting homomorphisms](Named-statements#count), [The image on the curve](Named-statements#image), [The canonical map](Named-statements#can), [Bogomolov's inequality](Named-statements#bog), [Mukai, homogeneous kernels](Named-statements#mukai), [Prop. 2.1 for $`E`$](Named-statements#lmstable), [Prop. 3.14](Named-statements#p314), [Prop. 3.15, stable extensions](Named-statements#ext), [Prop. 3.15](Named-statements#p315), [The infinitesimal criterion](Named-statements#inf) |
 | CA status of the theorem | conditional, on 14 open points |
 
 ## How to read these pages
@@ -95,4 +98,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@416863b7](https://github.com/marcellop71/AbelianPetri/tree/416863b7733f8ba7bc042550c0550f7e539daee3) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@626143f1](https://github.com/marcellop71/AbelianPetri/tree/626143f13a05cd9b64b3c9f72f69ddf61cd10a6a) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
