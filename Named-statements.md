@@ -14,19 +14,19 @@ published as a CA open point (`OpenPoints.lean`).
 ### Named statement (The canonical sequence)
 
 For $`K`$ canonical, the map $`\iota \colon H^0(A)^\vee \otimes \mathcal{O}_X \to E_{C,A}`$ dual to
-$`E^\vee \subset H^0(A) \otimes \mathcal{O}_X`$, which is injective ([proved](Results#cs)), has cokernel
-$`i_*N`$ for a line bundle $`N`$ on $`C`$ with $`N \otimes A \cong L|_C`$; classically
-$`\mathcal{E}xt^1(i_*A, \mathcal{O}_X) \cong i_*(A^\vee \otimes K_C)`$ (p. 8, §3). Then
+$`E^\vee \subset H^0(A) \otimes \mathcal{O}_X`$ is injective and its cokernel is $`i_*N`$ for a sheaf
+$`N`$ on $`C`$ (both [proved](Results#cs)). The statement: $`N`$ is a line bundle with
+$`N \otimes A \cong L|_C`$; classically $`\mathcal{E}xt^1(i_*A, \mathcal{O}_X) \cong i_*(A^\vee \otimes K_C)`$ (p. 8, §3). Then
 $`0 \to \mathcal{O}_X^h \to E_{C,A} \to i_*(A^\vee \otimes K_C) \to 0`$ is exact.
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenCokernelOnCurve`: `BErxECd1XUEGBJ4ZhDA9VbBDgFCwgjBWNMBvpR3AgszW` (open)
+> CA: `OpenCokernelClass`: `6kFX9rZA1UtJTL6tWMc1TieceDmJhMu1Bsuu4cuHaQYk` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CokernelOnCurve</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/e246d13bb7d4bbc7588e71ceea90e296e664ebca/AbelianPetri/CanonicalSequenceProof.lean#L305">CanonicalSequenceProof.lean:305</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CokernelClass</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2bc254894d6bf0dc29c039faa13c8a44822d5c68/AbelianPetri/CokernelImage.lean#L293">CokernelImage.lean:293</a>)</summary>
 
 ```lean
-def CokernelOnCurve (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
+def CokernelClass (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
     (L : X.left.Modules) [Stacks.Ample.IsInvertibleModule X.left L] : Prop :=
   ∀ (t : Γ(L, ⊤)) [IsProper (curveOf X L t)] [Smooth (curveOf X L t)] [IsCurve ℂ (curveOf X L t)]
     [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
@@ -34,8 +34,9 @@ def CokernelOnCurve (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
     (s : Fin (h0 (curveOf X L t) D) → (pushedLineBundle L t D).sections),
     IsCanonicalDivisor (curveOf X L t) K → IsBasePointFree (curveOf X L t) D →
     IsLMData L t D s →
-    ∃ (N : (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.Modules)
-      (hN : Stacks.SheafOfModules.IsInvertible
+    ∀ (N : (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.Modules),
+      Nonempty ((Scheme.Modules.pushforward (curveι L t)).obj N ≅ cokernel (lmIota _ s)) →
+    ∃ (hN : Stacks.SheafOfModules.IsInvertible
         (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.sheaf.obj
         (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.ringCatSheaf.property N)
       (hM : Stacks.SheafOfModules.IsInvertible
@@ -46,8 +47,7 @@ def CokernelOnCurve (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
           Stacks.Picard.ofScheme (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme) +
           divisorClass (curveOf X L t) D =
         (Stacks.SheafOfModules.picardClass _ _ _ hM :
-          Stacks.Picard.ofScheme (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme) ∧
-      Nonempty (cokernel (lmIota _ s) ≅ (Scheme.Modules.pushforward (curveι L t)).obj N)
+          Stacks.Picard.ofScheme (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme)
 ```
 
 </details>
@@ -66,7 +66,7 @@ The generic $`C \in |L|`$ is smooth, of genus $`n + 1`$.
 >
 > CA: `OpenSmoothGenerically`: `9NXxDvYSWqiafkzP5jPBjKLoGtbjX2ebhGaN8ESs6G2k` (open)
 
-<details><summary>Lean: <code>AbelianPetri.SmoothGenerically</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/e246d13bb7d4bbc7588e71ceea90e296e664ebca/AbelianPetri/InfinitesimalProof.lean#L111">InfinitesimalProof.lean:111</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.SmoothGenerically</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2bc254894d6bf0dc29c039faa13c8a44822d5c68/AbelianPetri/InfinitesimalProof.lean#L111">InfinitesimalProof.lean:111</a>)</summary>
 
 ```lean
 def SmoothGenerically (n : ℕ) : Prop :=
@@ -88,7 +88,7 @@ include the translates of $`C`$, which $`|L|`$ alone does not reach.)
 >
 > CA: `OpenSardStep`: `31LR4hMeMFxaKuJj1r5tspU787iv7BQGEsn9cdBoLwmA` (open)
 
-<details><summary>Lean: <code>AbelianPetri.SardStep</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/e246d13bb7d4bbc7588e71ceea90e296e664ebca/AbelianPetri/InfinitesimalProof.lean#L119">InfinitesimalProof.lean:119</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.SardStep</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2bc254894d6bf0dc29c039faa13c8a44822d5c68/AbelianPetri/InfinitesimalProof.lean#L119">InfinitesimalProof.lean:119</a>)</summary>
 
 ```lean
 def SardStep (n : ℕ) : Prop :=
@@ -116,7 +116,7 @@ does not carry $`A`$ with its sections.
 >
 > CA: `OpenPareschi18`: `3fAjExDgwoxZsrxqwTQwzne2P4t9Bri5Qk73ZM35svJM` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/e246d13bb7d4bbc7588e71ceea90e296e664ebca/AbelianPetri/InfinitesimalProof.lean#L136">InfinitesimalProof.lean:136</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2bc254894d6bf0dc29c039faa13c8a44822d5c68/AbelianPetri/InfinitesimalProof.lean#L136">InfinitesimalProof.lean:136</a>)</summary>
 
 ```lean
 def Pareschi18 (n : ℕ) : Prop :=
@@ -135,4 +135,4 @@ def Pareschi18 (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@e246d13b](https://github.com/marcellop71/AbelianPetri/tree/e246d13bb7d4bbc7588e71ceea90e296e664ebca) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@2bc25489](https://github.com/marcellop71/AbelianPetri/tree/2bc254894d6bf0dc29c039faa13c8a44822d5c68) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
