@@ -21,11 +21,11 @@ with $`n \ge 2`$, so that every smooth $`C \in |H|`$ has genus $`g = n+1`$. Then
 
 In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic}\,X = \mathbb{Z}[L] + \mathrm{Pic}^0 X`$; the curves of $`|L|`$ are the zero schemes $`C_t`$ of the sections $`t \ne 0`$; *generic* means off the zero set of a nonzero polynomial in the coordinates of a basis of $`H^0(X, L)`$.
 
-> **Proved from** the named statements [Petri failure on the strata](Named-statements#petri), [Prop. 1.8 [Pareschi]](Named-statements#par).
+> **Proved from** the named statements [First-order points of $`K(L)`$](Named-statements#kl), [Petri failure on the strata](Named-statements#petri), [Prop. 1.8 [Pareschi]](Named-statements#par).
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `AZp8mctTh7VV7jwH46V59wetRAD7vfdVWLJ5dWRz6Kvn` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `2x6wva7P9HN7WV2bJo3yjV2ijXmEeWt529fAqk4fF2vD` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/53d89c128e33fe6d6731a76f7464fac06a83cc04/AbelianPetri/Statement.lean#L158">Statement.lean:158</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/737aa1c626982900832d9a1dadcd451572f05722/AbelianPetri/Statement.lean#L158">Statement.lean:158</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,10 +50,10 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/53d89c128e33fe6d6731a76f7464fac06a83cc04/AbelianPetri/MainReduction.lean#L43">MainReduction.lean:43</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/737aa1c626982900832d9a1dadcd451572f05722/AbelianPetri/KLReduced.lean#L486">KLReduced.lean:486</a>)</summary>
 
 ```lean
-theorem mainTheorem_of_openPoints (hred : OpenKLStalkReduced) (hP : OpenPetriClosedOnStratum)
+theorem mainTheorem_of_openPoints (h1 : OpenDualPointOfNonReduced) (hP : OpenPetriClosedOnStratum)
     (hV : OpenPareschi18Vanishing) : MainTheorem
 ```
 
@@ -68,7 +68,7 @@ exactly what the theorem still rests on.
 
 | kind | statements |
 |---|---|
-| named statements | 4: [$`K(L)`$ is reduced](Named-statements#kl), [Brill–Noether strata over $`L`$ (reduced)](Named-statements#sard), [Petri failure on the strata](Named-statements#petri), [Prop. 1.8 [Pareschi]](Named-statements#par) |
+| named statements | 4: [First-order points of $`K(L)`$](Named-statements#kl), [Brill–Noether strata over $`L`$ (reduced)](Named-statements#sard), [Petri failure on the strata](Named-statements#petri), [Prop. 1.8 [Pareschi]](Named-statements#par) |
 | CA status of the theorem | conditional, on 3 open points |
 
 ## How to read these pages
@@ -94,4 +94,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@53d89c12](https://github.com/marcellop71/AbelianPetri/tree/53d89c128e33fe6d6731a76f7464fac06a83cc04) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@737aa1c6](https://github.com/marcellop71/AbelianPetri/tree/737aa1c626982900832d9a1dadcd451572f05722) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

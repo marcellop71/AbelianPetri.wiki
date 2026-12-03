@@ -15,8 +15,8 @@ project stating it over the same definitions, the status follows from the ids al
 | declaration | status | statement id |
 |---|---|---|
 | `CanSeq.TwistFam.twistFamily_of_stalkTwistRelation` | conditional on 1 open points | `CFYoLAEQFLZxDJrXvdfdT7zi2jo9VQ4EpoigL4mqvey6` |
-| `mainTheoremFull_of_openPoints` | conditional on 3 open points | `CcwQ97vTQVQd7tnoB5ZEHsKPFYcrSyU1QE4EVb5umYYy` |
-| [Paris 2000](Home#main) | conditional on 3 open points | `AZp8mctTh7VV7jwH46V59wetRAD7vfdVWLJ5dWRz6Kvn` |
+| `mainTheoremFull_of_openPoints` | conditional on 3 open points | `FE3KvpMa5Px2hQWcmZgzNBiwXVTGMha6kdaZVMMUuME` |
+| [Paris 2000](Home#main) | conditional on 3 open points | `2x6wva7P9HN7WV2bJo3yjV2ijXmEeWt529fAqk4fF2vD` |
 | `mainTheorem_of_openPoints_baseLocus` | conditional on 7 open points | `4wg3yz6yyN9nw1Qzqnytzsv1Qim7EAgcCe6Jh7DE9tws` |
 | `mainTheorem_of_openPoints_bertini` | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
@@ -32,6 +32,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_five` | conditional on 5 open points | `BxWPuVY7Cf3awE7Z3FTjzw7QgwrFmyJmSEKCop7p8uuL` |
 | `mainTheorem_of_openPoints_grauert` | conditional on 4 open points | `5Q9iFfGWNZbWZW53VoJ4HsErZm317aVF6S3jAbbDfMxN` |
 | `mainTheorem_of_openPoints_kl` | conditional on 8 open points | `5HkrDyXdCe4Spfppwbsgiyri7J2pKpwJeMLA6YZiffke` |
+| `mainTheorem_of_openPoints_klStalk` | conditional on 3 open points | `AZp8mctTh7VV7jwH46V59wetRAD7vfdVWLJ5dWRz6Kvn` |
 | `mainTheorem_of_openPoints_koszul` | conditional on 11 open points | `2mxyuPSDHuAuAbD7BPi82wBz6HDi7vWmeV9J462NBmxw` |
 | `mainTheorem_of_openPoints_length` | conditional on 8 open points | `DJHHTUERQed8Wt4pF3HQrXdQqczHcfUGjj11zkXTz8Sn` |
 | `mainTheorem_of_openPoints_normalSpan` | conditional on 8 open points | `GaZnifGJ9bgkRo8EqGzHUSWc23YThhXBi1j6MMYwWrbM` |
@@ -57,6 +58,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `openKLChiKernelLe_of_reduced` | conditional on 1 open points | `CVwinmGJ1ACPMdrmrwQkACgEEBZHiCrM9ZbxsQatNkze` |
 | `openKLChiKernelLe_of_seesaw` | conditional on 1 open points | `FEFeyxYi4PxyPdUYEd7bXEWGQ44W1sdpcfLhvNWjVW1Q` |
 | `openKLOrderChiLower_of_kunneth_le` | conditional on 2 open points | `6rby4PBTTEuGYqZ9XHQsmptjMfftopaURHhU3mvi982i` |
+| [Bertini in characteristic 0](Results#bert) | conditional on 1 open points | `FxJz5RgGAgibKZbCF7EBb1bjvYW1iHvPzZMozM58DKRN` |
 | `openKLTranslations_of` | conditional on 2 open points | `8ju78iYAZ6SbbfpFZ4k1UnqfhyFABcvSNvGtQHNPRMoN` |
 | `openPareschi18Split_of_vanishing` | conditional on 1 open points | `By5Nv2RFXXyKiR5f9XS8ajsvafnFm541Ji2zmDD2DJM6` |
 | `openProp315_of` | conditional on 2 open points | `FpGCB19N3TfZ7cg22w4JAQgnxQtyEc5N9RC8uDNJWD2K` |
@@ -73,6 +75,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenCokernelClassInv` | open | `2Grzq1UqceQYscPKJupDt5F9EipUtGPgVAw2B3RFpfeV` |
 | `OpenCokernelOnCurve` | open | `BErxECd1XUEGBJ4ZhDA9VbBDgFCwgjBWNMBvpR3AgszW` |
 | `OpenCokernelPairing` | open | `BzMTs2vLJJBYAXALhFEyqyWJ1e5xY8adRwnvPVsy9EML` |
+| `OpenDualPointOfNonReduced` | open | `E6nFL53675xSSyWb5aq7Nmm2UgTQUae9i2SmFfMqDb8j` |
 | `OpenExistsBNFamily` | open | `51UG54oPrdAHfCfGoGWoMgBMEimrAMCcC9CCgv3rXDY8` |
 | `OpenExistsBNPieces` | open | `FNvhMZhGPJz2w4mFHdEzJw2RCqVnk3b68GxKLm6sn67A` |
 | `OpenExistsPiecesWithTangents` | open | `7fuDYV2oQJyZA885Aru7XBRx5qUnrVSzx4kbvDeMq2Zg` |
@@ -133,6 +136,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `InfBN.pareschi18For_of_explicit` | proved | `CsqS2U2eG6tGuxqivrpQa6o8DdL9WBqridnRpfBS17xD` |
 | `InfBN.pareschi18_of_normal` | proved | `CZoUQVXPUCurQvwmG7kfhA9ijJ7561vcGTwS9het3h9K` |
 | `InfBN.restrictionCodim` | proved | `FzztFnTQUBoSL6oD88x7Z9JpAyvEobNrq3DPKgd1AqAW` |
+| `KL.dualTopTrivial` | proved | `FcRUi1UobMmk4NTgNCe7cgk4KZaiyiXwyZfg5tmBXMgx` |
 | `KL.lerayEdgeLinear` | proved | `842jm15DEQdnAdtpTcj9dSAig4Te2R62MgFzyMgGnBQh` |
 | `KL.mapsTo_commonZeroSet` | proved | `9fvr6Cg7CZSPnYtJRdA2L6Mms3YSXXuyP8o2RNBY74iN` |
 | `KL.mumfordTopBaseChange` | proved | `3eTDphCNHptpDZSs5CrUWaAFb5BSQHiZX5oca8cXzy8p` |
@@ -340,4 +344,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@53d89c12](https://github.com/marcellop71/AbelianPetri/tree/53d89c128e33fe6d6731a76f7464fac06a83cc04) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@737aa1c6](https://github.com/marcellop71/AbelianPetri/tree/737aa1c626982900832d9a1dadcd451572f05722) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

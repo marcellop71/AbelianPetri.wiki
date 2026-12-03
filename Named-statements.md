@@ -38,22 +38,36 @@ $`\mathrm{pr}_1^* L \otimes \mathrm{pr}_2^* L^\vee`$ to $`M`$ (proved), and Kün
 $`K(L)`$, which is closed and finite (all [proved](Results#bert)); $`\chi(M) \le |K(L)|`$ follows once
 each stalk has length one. What is left:
 
+The reducedness of $`K(L)`$ (the maximal ideal of $`\mathcal{O}_{X,x}`$ kills the stalk of
+$`R^2 \mathrm{pr}_{1*} M`$ at each $`x \in K(L)`$) is [proved](Results#kl) from its first-order points:
+along a non-constant $`b : \operatorname{Spec} \mathbb{C}[\varepsilon] \to X`$ through $`x`$ with
+$`R^2`$ of length 2, the Mumford bundle is trivial (top-degree Serre duality on $`X[\varepsilon]`$ with
+$`\omega_X \cong \mathcal{O}_X`$), so $`d\varphi_L`$ kills the tangent vector of $`b`$, and
+$`T_0 K(L) = 0`$ (Cartier) makes $`b`$ constant. What is left:
+
 <a id="kl"></a>
 
-### Named statement ($`K(L)`$ is reduced)
+### Named statement (First-order points of $`K(L)`$)
 
-The maximal ideal of $`\mathcal{O}_{X,x}`$ kills the stalk of $`R^2 \mathrm{pr}_{1*} M`$ at each point
-$`x \in K(L)`$; this is the reducedness of $`K(L)`$ (Cartier, characteristic $`0`$).
+If the stalk of $`R^2 \mathrm{pr}_{1*} M`$ at $`x \in K(L)`$ is not killed by the maximal ideal, there is
+a non-constant $`\mathbb{C}[\varepsilon]`$-point of $`X`$ through $`x`$ along which $`R^2`$ has length 2.
+(The algebra, a surjection of the Artinian stalk onto $`\mathbb{C}[\varepsilon]`$ killing the
+annihilator, is proved; the point of $`X`$ is what is left.)
 
 > **Named statement**, not yet proved.
+>
+> CA: `OpenDualPointOfNonReduced`: `E6nFL53675xSSyWb5aq7Nmm2UgTQUae9i2SmFfMqDb8j` (open)
 
-<details><summary>Lean: <code>AbelianPetri.MumfordRTwoStalkReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/53d89c128e33fe6d6731a76f7464fac06a83cc04/AbelianPetri/MumfordStalks.lean#L259">MumfordStalks.lean:259</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.DualPointOfNonReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/737aa1c626982900832d9a1dadcd451572f05722/AbelianPetri/KLReduced.lean#L393">KLReduced.lean:393</a>)</summary>
 
 ```lean
-def MumfordRTwoStalkReduced : Prop :=
-  ∀ x ∈ _root_.SheafOfModules.supp (R2 X L),
-    ∀ r ∈ IsLocalRing.maximalIdeal (X.left.presheaf.stalk x),
-      ∀ f : (Scheme.Modules.presheaf (R2 X L)).stalk x, r • f = 0
+def DualPointOfNonReduced : Prop :=
+  ¬ MumfordRTwoStalkReduced X L →
+    ∃ a ∈ kernelSet X L, ∃ (b : Spec (.of (DualNumber ℂ)) ⟶ X.left)
+      (hb : b ≫ X.hom = dualStructure), dualClosedPoint ≫ b = a.left ∧
+      b ≠ dualStructure ≫ a.left ∧
+      Module.length Γ(Spec (.of (DualNumber ℂ)), ⊤)
+        Γ((Scheme.Modules.pullback b).obj (R2 X L), ⊤) = 2
 ```
 
 </details>
@@ -73,7 +87,7 @@ restriction to each curve $`C_c`$ at a point $`(c, D)`$ is $`\mathcal{O}(D)`$.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/53d89c128e33fe6d6731a76f7464fac06a83cc04/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/737aa1c626982900832d9a1dadcd451572f05722/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
 
 ```lean
 def ExistsBNStratumPoincare : Prop :=
@@ -102,7 +116,7 @@ on every affine chart.
 >
 > CA: `OpenPetriClosedOnStratum`: `C24oJV8JcSBGFXV3rgoQTn9u7puUhHffcp43w5Q9ar37` (open)
 
-<details><summary>Lean: <code>AbelianPetri.PetriClosedOnStratum</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/53d89c128e33fe6d6731a76f7464fac06a83cc04/AbelianPetri/BNStrata.lean#L928">BNStrata.lean:928</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.PetriClosedOnStratum</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/737aa1c626982900832d9a1dadcd451572f05722/AbelianPetri/BNStrata.lean#L928">BNStrata.lean:928</a>)</summary>
 
 ```lean
 def PetriClosedOnStratum : Prop :=
@@ -142,7 +156,7 @@ where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Se
 >
 > CA: `OpenPareschi18Vanishing`: `BTBV5vofPHCeuHsqE82rmWU84YTr7cLvN6FACh2RgBan` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Vanishing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/53d89c128e33fe6d6731a76f7464fac06a83cc04/AbelianPetri/PareschiSplit.lean#L167">PareschiSplit.lean:167</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Vanishing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/737aa1c626982900832d9a1dadcd451572f05722/AbelianPetri/PareschiSplit.lean#L167">PareschiSplit.lean:167</a>)</summary>
 
 ```lean
 def Pareschi18Vanishing (n : ℕ) (nT : ∀ t : Γ(L, ⊤), TangentVector X → H0N L t) : Prop :=
@@ -161,4 +175,4 @@ def Pareschi18Vanishing (n : ℕ) (nT : ∀ t : Γ(L, ⊤), TangentVector X → 
 </details>
 
 ---
-*Generated from [AbelianPetri@53d89c12](https://github.com/marcellop71/AbelianPetri/tree/53d89c128e33fe6d6731a76f7464fac06a83cc04) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@737aa1c6](https://github.com/marcellop71/AbelianPetri/tree/737aa1c626982900832d9a1dadcd451572f05722) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
