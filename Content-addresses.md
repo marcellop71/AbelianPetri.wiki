@@ -184,7 +184,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `SimpleBertini.forGeneral_smooth_of_simpleBasePoints` | proved | `FPNPUK2Dc5bS8D2PqoTLq18ApJmL4wp7tCwovY2B2BRc` |
 | `TwistProof.translationTwist` | proved | `BLYVnd4rkfMmTAL6ghQ7JrJ1fHbKJAMUNxgau98KibiN` |
 | [Adjunction](Results#r-adj) | proved | `9t7yZFvAcmunX4RiuLTgUtwQtXCkxAZTyEZHaXTfbyTT` |
-| [Bertini in characteristic 0](Results#bert) | proved | `swcR8F2QTQy5gzgVnE85uB4ZZCehBdSHHcoU5cMsyJ7` |
+| [Bertini in characteristic 0 and the base locus](Results#bert) | proved | `swcR8F2QTQy5gzgVnE85uB4ZZCehBdSHHcoU5cMsyJ7` |
 | `basePointRemoval` | proved | `CjTHWFgHC7BfdG5ZPehQGKM5sWYDn2ZCZeEMrT1qQRd6` |
 | `bertiniInput_of` | proved | `HfXe1oMgvckmbyz3kJ2cQVYCAaZUWijduGkFGF2Gyu52` |
 | [Bogomolov's inequality](Results#bog) | proved | `9aBnqhakhPvqNLecmg5LkUHECzSKM3tjtqf3R95SEYC8` |
@@ -276,10 +276,10 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_petriClosed` | conditional on 1 open points | `3XxWTS7jo5djeUwvNjgG29df8o7TJMYmboCitnrR7fCF` |
 | [Injective endomorphisms](Results#r-monoend) | proved | `5F7mkdKhmPS868NCS6fkFyFXXRKBKe9VfUmoyLovqVJe` |
 | [The zero section is not a curve](Notes-on-the-thesis#zero) | proved | `5vj85smGtFxCdfoxvNGvQQEuHApZDXLa5r4HCEDEzxZR` |
-| [Brill–Noether strata over $`L`$ (reduced)](Named-statements#sard) | proved | `AEj5HUtYDgnGcx1kC3c9kqM79w3RziZnYDwTE6sqSoPj` |
+| [Brill–Noether strata over $`L`$ (reduced)](Named-statements#strata) | proved | `AEj5HUtYDgnGcx1kC3c9kqM79w3RziZnYDwTE6sqSoPj` |
 | `openBNStratumPoincare_of_petri` | conditional on 1 open points | `7qdpgh6QNuPmWgnpXnXs8QcU9LsNh9ydkUdjaszKH8Wf` |
 | `openBNStratumPoincare_of_split` | conditional on 2 open points | `3MkigfUU6HJfh6ARNqm4HrEajPyV2gpQw9R1NJdR38iZ` |
-| [Bertini in characteristic 0](Results#bert) | proved | `DgZ1quYaRKezpVsVuHJefJgN8rZYrA6ucx74TqMNfLBg` |
+| [The Brill–Noether strata over $`L`$](Results#sard) | proved | `DgZ1quYaRKezpVsVuHJefJgN8rZYrA6ucx74TqMNfLBg` |
 | `openBasePointsClosed` | proved | `6b8eUxMBZXQ1nNK93EaHk61WRqMxTQtqy6pp2t7hjsbM` |
 | `openBogomolovSemistable` | proved | `G3NppNFGVytXPUuJ19PUGjJJEHbv5joAL5p121AWjoMV` |
 | `openBogomolovSemistable_of` | conditional on 1 open points | `58BUGiHic2jPP27ApJrtXU7i6mEdS9XA2h3hP74HJ9Lm` |
@@ -288,7 +288,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `openChiStructureZero_of_h1` | conditional on 1 open points | `C2SEGbunhzN7XmeKrgthrQRb2t6wAJg3P1QWPehQybxn` |
 | `openCurveCut` | proved | `H15twD4wCHhB7V518pz2uYpiztq1BNWwVVTFpofnodvG` |
 | `openDegreeDivisible` | proved | `3uZo2YrrEVy4oksmw8fmBzbf7LiyrWAJXGWGj35nsTr3` |
-| `openDualPointOfNonReduced` | proved | `FFGxj5SM91x1fyHyqsYnjvj9Q2HzzWPDFEoBK6tMQb7y` |
+| [The group $`K(L)`$](Results#kl) | proved | `FFGxj5SM91x1fyHyqsYnjvj9Q2HzzWPDFEoBK6tMQb7y` |
 | `openExtensionStable` | proved | `D2Xk7TjUyrGphoCiFifJzDwsbtqezkD3SnQ3qfiZc3xz` |
 | `openFlatInTrivial` | proved | `BecntmxCqYSfJhqkM6f5UXVrfUGEcmvHopERuCCkSvFa` |
 | `openH1StructureTwo` | proved | `HHiWHR3DmTSPjqDyVvVrgmVyzVuFUHwoo3XQt35QUeSu` |
@@ -301,14 +301,14 @@ project stating it over the same definitions, the status follows from the ids al
 | `openKLChiKernelLe_of_reduced` | conditional on 1 open points | `CVwinmGJ1ACPMdrmrwQkACgEEBZHiCrM9ZbxsQatNkze` |
 | `openKLChiKernelLe_of_seesaw` | conditional on 1 open points | `FEFeyxYi4PxyPdUYEd7bXEWGQ44W1sdpcfLhvNWjVW1Q` |
 | `openKLChiProduct` | proved | `7b6HzFV7vmMkq24DbvfEGD1LPPJBEeRXh1JntxUyv5aU` |
-| [Bertini in characteristic 0](Results#bert) | proved | `Kego2HaYS33b76j6Z5MNbfWQV1T17BnLKKbXoiZ3db2` |
-| [Bertini in characteristic 0](Results#bert) | proved | `AhrpFWt3qneF7BBN9n8MQA5ndNYTACYBCPoZfFZwLG8i` |
-| [Bertini in characteristic 0](Results#bert) | proved | `9UriLNHJTWwX8Na4pjY4qBRZvhVi234uYogSsv6G9qwA` |
+| [The group $`K(L)`$](Results#kl) | proved | `Kego2HaYS33b76j6Z5MNbfWQV1T17BnLKKbXoiZ3db2` |
+| [The group $`K(L)`$](Results#kl) | proved | `AhrpFWt3qneF7BBN9n8MQA5ndNYTACYBCPoZfFZwLG8i` |
+| [The group $`K(L)`$](Results#kl) | proved | `9UriLNHJTWwX8Na4pjY4qBRZvhVi234uYogSsv6G9qwA` |
 | `openKLGlobalVanishM` | proved | `7Wp3BcuFHn2BVTxRdqc7dDQe6qNHGT7uydgjVQKMrj2j` |
 | `openKLMumfordBaseChange` | proved | `9pKTodpzrDM6RQwXt4xWNSU3icjpi3audHDwJLuhwq8C` |
 | `openKLOrderChiLower_of_edge'` | proved | `2iQdxz5f1rpxTniuk7pbffZQ1ruU5zCjhomCkDxNVR2z` |
-| [Bertini in characteristic 0](Results#bert) | proved | `B4bd6neTnxatCtNpgAo8WcbtW37NN9KXT2xsnhXDYQ1J` |
-| [Bertini in characteristic 0](Results#bert) | conditional on 1 open points | `FxJz5RgGAgibKZbCF7EBb1bjvYW1iHvPzZMozM58DKRN` |
+| [The group $`K(L)`$](Results#kl) | proved | `B4bd6neTnxatCtNpgAo8WcbtW37NN9KXT2xsnhXDYQ1J` |
+| [The group $`K(L)`$](Results#kl) | conditional on 1 open points | `FxJz5RgGAgibKZbCF7EBb1bjvYW1iHvPzZMozM58DKRN` |
 | `openLMGeneration` | proved | `m6UQ9BhQEsiGWpTRSxRAn9kxTubdLwbSxMUTYad5o5F` |
 | `openLMStability` | proved | `F94SGQeu18iUXqusnyfgjsYp6gojXDVMnpeLrtWVv5qL` |
 | `openLMStability_of` | conditional on 2 open points | `FVZT1p5hEhFQJnUB1cp22jrfaDbP9rKoJr2rkXZPnrbj` |
@@ -316,14 +316,14 @@ project stating it over the same definitions, the status follows from the ids al
 | `openLineBundleDivisorInvariant` | proved | `cQCDyYb3h8D7DaRz1cQJ79176XkRDou2bcbAJ4528vV` |
 | `openLineBundleH0` | proved | `9QAeby6Ed3ZPj6Ahny9W6DwkpaPTBc7bVRWwZusH7qom` |
 | `openLocalLengthOne` | proved | `oqHvZhvTDH3ZCxV1uqYfRZtkH7A1rAYCd36ztMYGND3` |
-| [Bertini in characteristic 0](Results#bert) | proved | `3oEFY1E17aQkem5HzMw7TvjtuAvdVqPMfos6tRi2Ruug` |
+| [Prop. 1.8 [Pareschi]](Results#par18) | proved | `3oEFY1E17aQkem5HzMw7TvjtuAvdVqPMfos6tRi2Ruug` |
 | `openPareschi18Split_of_decomp` | proved | `Dv6xqwaEHskc2Mwtz2buJq1fdFaMCgtZWN7nrStjFtt5` |
 | `openPareschi18Split_of_vanishing` | conditional on 1 open points | `By5Nv2RFXXyKiR5f9XS8ajsvafnFm541Ji2zmDD2DJM6` |
-| `openPareschi18Vanishing` | proved | `7dvwNotjczT1gDeLnzxeZwgo5Nc86gJK768NBEd4c3v9` |
-| [Bertini in characteristic 0](Results#bert) | proved | `5NvLJNPZEu783q5mmb4yKVcxqBpmg43AWx5jbXzHxBnA` |
-| `openPicardAtlas` | proved | `6osKdUf3yZWQ16zyawFX5iUQfKE2ihZ6WwUC5ZMxwtJE` |
-| `openSmoothLocus` | proved | `5xkTtUbLPYXL8mnZBcoBBDvAYhiS6ZUC38TMfrjWFDNq` |
-| [Bertini in characteristic 0](Results#bert) | proved | `49at9FkL4hrStWKP5J9kKfmc8UssNa8BnF6LF6nY2Aj5` |
+| [Prop. 1.8 [Pareschi]](Results#par18) | proved | `7dvwNotjczT1gDeLnzxeZwgo5Nc86gJK768NBEd4c3v9` |
+| [The Brill–Noether strata over $`L`$](Results#sard) | proved | `5NvLJNPZEu783q5mmb4yKVcxqBpmg43AWx5jbXzHxBnA` |
+| [The Brill–Noether strata over $`L`$](Results#sard) | proved | `6osKdUf3yZWQ16zyawFX5iUQfKE2ihZ6WwUC5ZMxwtJE` |
+| [The Brill–Noether strata over $`L`$](Results#sard) | proved | `5xkTtUbLPYXL8mnZBcoBBDvAYhiS6ZUC38TMfrjWFDNq` |
+| [The group $`K(L)`$](Results#kl) | proved | `49at9FkL4hrStWKP5J9kKfmc8UssNa8BnF6LF6nY2Aj5` |
 | `openTwistFamily` | proved | `CNiRg6rYWoDFuxL7yprxi6TZUSKba2hieUtyuBVxX6Bw` |
 | `openUniversalCurveBaseChange` | proved | `GVtXD7xyu7T7igKKqyRxwTHZVL79NXPpZaP4YnrLJGzE` |
 | `openZeroDimLength` | proved | `GQNNg8g6s3gfsADpfAvEjXjg9Hu48HZwuzByEzUhUUoi` |
@@ -336,7 +336,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `rk_dual` | proved | `87AUUZxR53E5DWfBFDWFKfTXLkeTzdnHWKouVRXkD4KM` |
 | `rk_dualSheaf_of_isCoherent` | proved | `hZCrcTgTduxH4o6Tqg7DzdNM9t5cufo4eBVw41UdBKo` |
 | `rrSpaceFinite` | proved | `9cKM9U4ffL6e6XVFc72JLfwTcf5YXUwgmAkBDwF1QWX2` |
-| [Bertini in characteristic 0](Results#bert) | proved | `53J28sDoRjJGQc4FhUtoB4FK1ycKLt6Ns1ySmomLD6E` |
+| [The group $`K(L)`$](Results#kl) | proved | `53J28sDoRjJGQc4FhUtoB4FK1ycKLt6Ns1ySmomLD6E` |
 | [Stable sheaves are simple](Results#r-simple) | proved | `Fq4q2unhdk5g95CQAZbD8s3a7y45uffJDfCEE9bGvVmx` |
 | [Torsion sheaves have non-negative degree](Results#r-torsion) | proved | `CAnEseQBxiS9FpN2VG9ALEQgTFseagNrd4ao5by2pYHW` |
 | `trivialH0_proved` | proved | `EjQoH4tv926RmnhqSdjcb7YzPHFKiV5dXJmEDPEryeC7` |
@@ -361,4 +361,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@77310809](https://github.com/marcellop71/AbelianPetri/tree/77310809101e7ecb852ed4c41f3941fea518a448) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@2067e23f](https://github.com/marcellop71/AbelianPetri/tree/2067e23f2e6f6549cab8bb2b580fd65ea5a20f2e) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

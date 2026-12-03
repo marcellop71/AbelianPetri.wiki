@@ -199,4 +199,4 @@ meet with length one, their local equations generate the maximal ideal.
   statement does not use $`L`$.
 
 ---
-*Generated from [AbelianPetri@77310809](https://github.com/marcellop71/AbelianPetri/tree/77310809101e7ecb852ed4c41f3941fea518a448) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@2067e23f](https://github.com/marcellop71/AbelianPetri/tree/2067e23f2e6f6549cab8bb2b580fd65ea5a20f2e) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

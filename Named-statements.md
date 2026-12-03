@@ -32,12 +32,12 @@ to at most $`\chi(\mathcal{O}_Z)`$, and length one makes $`x`$ a simple base poi
 [proved](Results#bert), the multiplicities sum to at most $`2n`$.
 
 $`K(L) = \{a : t_a^* L \cong L\}`$ is the kernel of the additive map $`\varphi_L(a) = [t_a^*L] - [L]`$,
-and translations by it preserve the base locus and act freely on its points ([proved](Results#bert)).
+and translations by it preserve the base locus and act freely on its points ([proved](Results#kl)).
 Its order is at least $`\chi(L)^2 = n^2`$ by Mumford's argument on $`X \times X`$ with
 $`M = \mu^* L \otimes \mathrm{pr}_2^* L^\vee`$: the shear $`(x, y) \mapsto (x + y, y)`$ carries
 $`\mathrm{pr}_1^* L \otimes \mathrm{pr}_2^* L^\vee`$ to $`M`$ (proved), and Künneth $`\chi(\mathrm{pr}_1^* L \otimes \mathrm{pr}_2^* L^\vee) = \chi(L)\chi(L^\vee)`$ is
-[proved](Results#bert) (Leray along the second factor). $`R^i \mathrm{pr}_{1*} M`$ vanishes for $`i \ne 2`$ and $`R^2`$ lives on
-$`K(L)`$, which is closed and finite (all [proved](Results#bert)); $`\chi(M) \le |K(L)|`$ follows once
+[proved](Results#kl) (Leray along the second factor). $`R^i \mathrm{pr}_{1*} M`$ vanishes for $`i \ne 2`$ and $`R^2`$ lives on
+$`K(L)`$, which is closed and finite (all [proved](Results#kl)); $`\chi(M) \le |K(L)|`$ follows once
 each stalk has length one:
 
 The reducedness of $`K(L)`$ (the maximal ideal of $`\mathcal{O}_{X,x}`$ kills the stalk of
@@ -53,7 +53,7 @@ defined; restricted along $`c + \varepsilon u`$ it is $`V(t + \varepsilon u)`$, 
 first-order deformation fits in $`0 \to A \to A_\varepsilon \to A \to 0`$ (both [proved](Results#l110)).
 The Brill–Noether strata:
 
-<a id="sard"></a>
+<a id="strata"></a>
 
 ### Theorem (Brill–Noether strata over $`L`$ (reduced))
 
@@ -65,7 +65,7 @@ restriction to each curve $`C_c`$ at a point $`(c, D)`$ is $`\mathcal{O}(D)`$.
 >
 > CA: `openBNStratumPoincare`: `AEj5HUtYDgnGcx1kC3c9kqM79w3RziZnYDwTE6sqSoPj` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/77310809101e7ecb852ed4c41f3941fea518a448/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2067e23f2e6f6549cab8bb2b580fd65ea5a20f2e/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
 
 ```lean
 def ExistsBNStratumPoincare : Prop :=
@@ -74,7 +74,7 @@ def ExistsBNStratumPoincare : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.openBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/77310809101e7ecb852ed4c41f3941fea518a448/AbelianPetri/Petri/MainProof.lean#L28">Petri/MainProof.lean:28</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.openBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2067e23f2e6f6549cab8bb2b580fd65ea5a20f2e/AbelianPetri/Petri/MainProof.lean#L28">Petri/MainProof.lean:28</a>)</summary>
 
 ```lean
 theorem openBNStratumPoincare : OpenBNStratumPoincare
@@ -106,7 +106,7 @@ $`a + \varepsilon w`$ (flat base change, [proved](Results#l110)). Every deformat
 of the form $`V(t + \varepsilon u)`$ ([proved](Results#l110): zero schemes commute with restriction to the closed
 fibre, and two sections with the same zero scheme differ by a unit).
 
-Pareschi's Prop 1.8 is [proved](Results#l110). Along $`V(t + \varepsilon s)`$ and along the
+Pareschi's Prop 1.8 is [proved](Results#par18). Along $`V(t + \varepsilon s)`$ and along the
 translation $`c \mapsto c + \varepsilon\xi`$, if $`A`$ extends with all its sections then
 $`\nu(u)`$ vanishes on the image of $`\delta(C, A)`$, where $`u`$ is the normal section and
 $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Serre duality: the restriction
@@ -115,4 +115,4 @@ a translation by $`\varepsilon`$ times its normal section). The normal sections 
 independent modulo $`H^0(L)|_C`$ ($`T_0K(L) = 0`$).
 
 ---
-*Generated from [AbelianPetri@77310809](https://github.com/marcellop71/AbelianPetri/tree/77310809101e7ecb852ed4c41f3941fea518a448) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@2067e23f](https://github.com/marcellop71/AbelianPetri/tree/2067e23f2e6f6549cab8bb2b580fd65ea5a20f2e) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
