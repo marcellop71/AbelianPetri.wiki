@@ -11,9 +11,7 @@ p. 8) could land in degree $`g-1`$; passing to $`K - A`$ first avoids it.
 
 Prop. 3.15 cites the stability induction of Prop. 2.3 for extensions by $`V \otimes \mathcal{O}_X`$.
 That induction uses distinct $`\alpha_i \in \mathrm{Pic}^0 X`$; with all $`\alpha_i = \mathcal{O}_X`$
-the stability needs its own argument. A direct sketch, in the docstring of `ExtensionStable`, uses
-the stability of $`E`$, $`\mathrm{NS}(X) = \mathbb{Z}H`$, $`c_1(E) = c_1(H)`$ and
-$`\mathrm{Ext}^1(\mathcal{O}_Z, \mathcal{O}_X) = 0`$ for zero-dimensional $`Z`$.
+the stability needs its own argument. It is now [proved](Results#ext) without 2.3.
 
 ## The zero section
 
@@ -31,7 +29,7 @@ For $`t = 0`$, $`C_t = X`$ is smooth but not a curve of any genus.
 >
 > CA: `not_isSmoothCurveOfGenus_zero`: `5vj85smGtFxCdfoxvNGvQQEuHApZDXLa5r4HCEDEzxZR` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.not_isSmoothCurveOfGenus_zero</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2c1247c71a26a1021c91faaf88567acbccf5319b/AbelianPetri/ZeroSection.lean#L38">ZeroSection.lean:38</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.not_isSmoothCurveOfGenus_zero</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/607a899713300c78791308c4422cafb755e07930/AbelianPetri/ZeroSection.lean#L38">ZeroSection.lean:38</a>)</summary>
 
 ```lean
 theorem not_isSmoothCurveOfGenus_zero (hdim : topologicalKrullDim X.left = 2)
@@ -47,4 +45,4 @@ The proof of 3.11 cites "3.11"; Cor. 2.2 lacks a minus sign; in 3.11 "se si aves
 $`c_1(\ker\psi)`$" is missing "$`= 0`$".
 
 ---
-*Generated from [AbelianPetri@2c1247c7](https://github.com/marcellop71/AbelianPetri/tree/2c1247c71a26a1021c91faaf88567acbccf5319b) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@607a8997](https://github.com/marcellop71/AbelianPetri/tree/607a899713300c78791308c4422cafb755e07930) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
