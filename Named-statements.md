@@ -1,8 +1,8 @@
 # The named statements
 
-These ten propositions are what the theorem still rests on (four more are now proved:
+These nine propositions are what the theorem still rests on (four more are now proved:
 [global generation by a basis](Results#gen), [$`\chi(\mathcal{O}_X) = 0`$](Results#chi),
-[the image on the curve](Results#image) and [the hom count](Results#count); the invariants in Prop. 2.1 are [proved](Results#lminv)). Each is stated in Lean for given
+[the image on the curve](Results#image) and [the hom count](Results#count); and Prop. 2.1 follows from two of the nine, [below](Results#lmstab)). Each is stated in Lean for given
 $`(X, L, n)`$; closed over the setting of the theorem it is a single proposition, published as a CA
 open point (`OpenPoints.lean`).
 
@@ -20,7 +20,7 @@ sheaves.
 >
 > CA: `OpenDegreeDivisible`: `ETWnFtJzczG3Lw16pQmfz2XQL16Nk9hSpBifxB6WdKM1` (open)
 
-<details><summary>Lean: <code>AbelianPetri.DegreeDivisible</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6ff69db335ed97281e51e8b7960c33670c71766b/AbelianPetri/Stability.lean#L28">Stability.lean:28</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.DegreeDivisible</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/Stability.lean#L28">Stability.lean:28</a>)</summary>
 
 ```lean
 def DegreeDivisible : Prop :=
@@ -40,7 +40,7 @@ $`\mathcal{O}_X^k \subseteq \mathcal{O}_X^m`$ with $`k = \operatorname{rk} G`$.
 >
 > CA: `OpenFlatInTrivial`: `DjC6ytQuwvEs6CAji8ZThQH79cyvtD53SGKGNhif2Qsq` (open)
 
-<details><summary>Lean: <code>AbelianPetri.FlatInTrivial</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6ff69db335ed97281e51e8b7960c33670c71766b/AbelianPetri/NoFlat.lean#L62">NoFlat.lean:62</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.FlatInTrivial</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/NoFlat.lean#L62">NoFlat.lean:62</a>)</summary>
 
 ```lean
 def FlatInTrivial : Prop :=
@@ -64,7 +64,7 @@ There is a nonzero surjection $`E_{C,A} \to i_*(A^\vee \otimes K_C)`$ (§3).
 >
 > CA: `OpenCanonicalMap`: `GndjDM2jZPMAA6YVqE14VJbMR8EHuQ7oxJoNha3hTrYo` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CanonicalMap</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6ff69db335ed97281e51e8b7960c33670c71766b/AbelianPetri/HomFromKernels.lean#L60">HomFromKernels.lean:60</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CanonicalMap</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/HomFromKernels.lean#L60">HomFromKernels.lean:60</a>)</summary>
 
 ```lean
 def CanonicalMap : Prop :=
@@ -91,7 +91,7 @@ $`\lambda(F) \ge 0`$ for every $`\mu_H`$-semistable $`F`$ (p. 14).
 >
 > CA: `OpenBogomolovSemistable`: `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` (open)
 
-<details><summary>Lean: <code>AbelianPetri.BogomolovSemistable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6ff69db335ed97281e51e8b7960c33670c71766b/AbelianPetri/NoLineBundle.lean#L96">NoLineBundle.lean:96</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.BogomolovSemistable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/NoLineBundle.lean#L96">NoLineBundle.lean:96</a>)</summary>
 
 ```lean
 def BogomolovSemistable : Prop :=
@@ -111,7 +111,7 @@ $`c_1 \cdot H = 0`$ and $`\chi = 0`$, is homogeneous (Mukai 4.6, 4.14).
 >
 > CA: `OpenMukaiKernelHomogeneous`: `5KYqAWCZj8iiLqMKpF8injgiK4SFsL78aKkAxhhh4Y1t` (open)
 
-<details><summary>Lean: <code>AbelianPetri.MukaiKernelHomogeneous</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6ff69db335ed97281e51e8b7960c33670c71766b/AbelianPetri/Homogeneous.lean#L55">Homogeneous.lean:55</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MukaiKernelHomogeneous</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/Homogeneous.lean#L55">Homogeneous.lean:55</a>)</summary>
 
 ```lean
 def MukaiKernelHomogeneous : Prop :=
@@ -129,32 +129,6 @@ def MukaiKernelHomogeneous : Prop :=
 
 ## The thesis's own arguments
 
-<a id="lmstable"></a>
-
-### Named statement (Prop. 2.1: stability of $`E`$)
-
-$`E_{C,A}`$ is $`\mu_H`$-stable (Prop. 2.1). Its invariants, $`c_1 \cdot H = 2\chi(L)`$, rank $`h^0(A)`$ and
-$`\chi = n - \deg A`$, are [proved](Results#lminv).
-
-> **Named statement**, not yet proved.
->
-> CA: `OpenLMStability`: `2PiLquc8oTsRixXtfkjjEKzjKsM4HNLiGyjrWTa3YhVE` (open)
-
-<details><summary>Lean: <code>AbelianPetri.LMStability</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6ff69db335ed97281e51e8b7960c33670c71766b/AbelianPetri/LMStable.lean#L28">LMStable.lean:28</a>)</summary>
-
-```lean
-def LMStability (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left] (L : X.left.Modules)
-    [Stacks.Ample.IsInvertibleModule X.left L] : Prop :=
-  ∀ (t : Γ(L, ⊤)) [IsProper (curveOf X L t)] [Smooth (curveOf X L t)] [IsCurve ℂ (curveOf X L t)]
-    [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
-    (D : Stacks.Zeta.ClosedPoint (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme
-      →₀ ℤ)
-    (s : Fin (h0 (curveOf X L t) D) → (pushedLineBundle L t D).sections),
-    IsBasePointFree (curveOf X L t) D → IsLMData L t D s → IsMuStable X L (lmE _ s)
-```
-
-</details>
-
 <a id="p314"></a>
 
 ### Named statement (Prop. 3.14)
@@ -166,7 +140,7 @@ unipotent.
 >
 > CA: `OpenProp314`: `7eACJAR8zxwEFt6FppCosBpGM4UXrf8rMmmb1QGaso4A` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Prop314</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6ff69db335ed97281e51e8b7960c33670c71766b/AbelianPetri/HomFromKernels.lean#L71">HomFromKernels.lean:71</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Prop314</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/HomFromKernels.lean#L71">HomFromKernels.lean:71</a>)</summary>
 
 ```lean
 def Prop314 : Prop :=
@@ -192,7 +166,7 @@ a $`\mu_H`$-stable part. See [Notes](Notes-on-the-thesis#stable-extensions).
 >
 > CA: `OpenExtensionStable`: `2h8neUPkzUiumtdANS5iRdDMmViKM7QA6UXfMM92WXVJ` (open)
 
-<details><summary>Lean: <code>AbelianPetri.ExtensionStable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6ff69db335ed97281e51e8b7960c33670c71766b/AbelianPetri/HomFromKernels.lean#L82">HomFromKernels.lean:82</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExtensionStable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/HomFromKernels.lean#L82">HomFromKernels.lean:82</a>)</summary>
 
 ```lean
 def ExtensionStable : Prop :=
@@ -221,7 +195,7 @@ $`e \circ \mathrm{can}`$ for a nonzero endomorphism $`e`$ of $`E`$.
 >
 > CA: `OpenProp315`: `BgdbtKsqAHy6D7qCgJmj5QEHTF4Y7Ag1yECnhNN3ae7c` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Prop315</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6ff69db335ed97281e51e8b7960c33670c71766b/AbelianPetri/HomFromKernels.lean#L96">HomFromKernels.lean:96</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Prop315</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/HomFromKernels.lean#L96">HomFromKernels.lean:96</a>)</summary>
 
 ```lean
 def Prop315 : Prop :=
@@ -250,7 +224,7 @@ injective on the generic one (Prop. 1.8 [Pareschi], Cor. 1.9, Lemma 1.10).
 >
 > CA: `OpenInfinitesimalCriterion`: `9Y8R3hLr8onsh9ZyAPBV2yNDgfapZLKEGnpDygvPVZtC` (open)
 
-<details><summary>Lean: <code>AbelianPetri.InfinitesimalCriterion</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6ff69db335ed97281e51e8b7960c33670c71766b/AbelianPetri/GenericPetri.lean#L113">GenericPetri.lean:113</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.InfinitesimalCriterion</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/GenericPetri.lean#L113">GenericPetri.lean:113</a>)</summary>
 
 ```lean
 def InfinitesimalCriterion (X : Over (Spec (.of ℂ))) (L : X.left.Modules) (n : ℕ) : Prop :=
@@ -260,4 +234,4 @@ def InfinitesimalCriterion (X : Over (Spec (.of ℂ))) (L : X.left.Modules) (n :
 </details>
 
 ---
-*Generated from [AbelianPetri@6ff69db3](https://github.com/marcellop71/AbelianPetri/tree/6ff69db335ed97281e51e8b7960c33670c71766b) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@3c1d9b5e](https://github.com/marcellop71/AbelianPetri/tree/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

@@ -14,7 +14,8 @@ project stating it over the same definitions, the status follows from the ids al
 
 | declaration | status | statement id |
 |---|---|---|
-| [Paris 2000](Home#main) | conditional on 10 open points | `HoZeLJQXNZH9uvEs53ytySdS5ECnqzcUcT6Am1rRiU3k` |
+| [Paris 2000](Home#main) | conditional on 9 open points | `E8qVQHisZwucembZFw6vieuNVY6egbHabHvUDubG7F8J` |
+| `openLMStability_of` | conditional on 2 open points | `FVZT1p5hEhFQJnUB1cp22jrfaDbP9rKoJr2rkXZPnrbj` |
 | `openLMStableE_of` | conditional on 1 open points | `5URGNACLy34Z4jy1kRaKb1zPU2V8cgrwWL12TYTDDo7i` |
 | `OpenBogomolovSemistable` | open | `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` |
 | `OpenCanonicalMap` | open | `GndjDM2jZPMAA6YVqE14VJbMR8EHuQ7oxJoNha3hTrYo` |
@@ -60,18 +61,21 @@ project stating it over the same definitions, the status follows from the ids al
 | [The image on the curve (Prop. 3.1)](Results#image) | proved | `Djaj7EsQU7G9pXZXFA1ApWoFySthDnHYbLQtDKEHhEpD` |
 | [The invariants of $`E`$ (Prop. 2.1)](Results#lminv) | proved | `AqweKooy8f3uKS6kE6G5KvhkdgptT5SQ6ar6Z2gF8hE9` |
 | [Serre duality for vector bundles](Results#r-bundle) | proved | `FaDmqbeao7ZMwwGWovsTAxaGADhoiggziduah5AUX3yK` |
+| [Prop. 2.1: $`E`$ is stable](Results#lmstab) | proved | `6Jv8XccisEd5rxoFywxkMTasnqrGaDSre2t7h9XhVAfH` |
 | [Prop. 2.1, the Lazarsfeld–Mukai sheaf is stable](The-argument#lmstab) | proved | `7uZUHS2sGD3mXLbPBCEaYuiSgC3a3kwXWJqzsEVdGp6o` |
 | [The Lazarsfeld–Mukai kernel](The-argument#lmkernel) | proved | `AshGSd1Tv3uWEFbT61bbRtiwY4WFPTuLEYuPnebasR6m` |
 | [The invariants of $`E`$ (Prop. 2.1)](Results#lminv) | proved | `2jJtwE2v2tibsARJzJ5LxaFh38KfKc3ag2BpGpb5bYzY` |
 | `lmE_invariants` | proved | `AczN2YWkhDcT6VyBvvKiAQLXdpUcYqWRpxea85tLZPkG` |
 | [Global generation by a basis (Costruzione, p. 8)](Results#gen) | proved | `8xmFAsghP714mTim2q2mYDPCkSAjzDuBDc1ZCjGvYMYf` |
 | [No flat subsheaf](The-argument#noflat) | proved | `J2PPhuHz1XNPhLipiTfvvKQcP3JtQRGF7ANW7DVQegJp` |
+| [Prop. 2.1: $`E`$ is stable](Results#lmstab) | proved | `969KmT6G2Nqr1YFYjJHeyEpd43DaSQMRvJjBo6DzvtYS` |
 | [The invariants of $`E`$ (Prop. 2.1)](Results#lminv) | proved | `5pmQezN2J61XDurSwGSy5PAZHzH23SvXdZHQ9D7DjNen` |
 | `mainTheorem_of_38` | proved | `CA5Z3LG8wmspapPAYwjKHxtFhRERW5vtiEKju7kxL7vg` |
 | `mainTheorem_of_39` | proved | `qvTnrDmd4hQWnvqAaBmw1pGHRyxGoe7Aym92NTTdZ7o` |
 | `mainTheorem_of_40` | proved | `J9j1fEmv5uSpTGFxRcPTt5pKM7e84UKNqS4APcQh7vmK` |
 | `mainTheorem_of_41` | proved | `BkALdicpAQUebC1egQoZEPVFsoxJai77MSrB5UMWcVj` |
 | `mainTheorem_of_42` | proved | `DRiyVM1aYuKgE5erWWLYxt7jrBgqKTMxpLUaV6rTJJTA` |
+| `mainTheorem_of_43` | proved | `EZnN2WmvbwCyJQdWcgAXRHymWrDSmotbRLRBPPY1FHJA` |
 | [Injective endomorphisms](Results#r-monoend) | proved | `5F7mkdKhmPS868NCS6fkFyFXXRKBKe9VfUmoyLovqVJe` |
 | [The zero section is not a curve](Notes-on-the-thesis#zero) | proved | `5vj85smGtFxCdfoxvNGvQQEuHApZDXLa5r4HCEDEzxZR` |
 | `openChiStructureZero` | proved | `F8RDLWmM8Kior6eH2y7bajxsCWEFCGvUyweDBonCBnfW` |
@@ -86,6 +90,7 @@ project stating it over the same definitions, the status follows from the ids al
 | [Prop. 3.1](The-argument#prop31) | proved | `XbqmyLStZyL9E2cH3ZnjZQFxNmLAH2eWx3X7cehRk5k` |
 | [Prop. 3.3](The-argument#prop33) | proved | `4K4ewRtvkZktSgMwz7juW2yEq5xdyRZmckHrokSpQxut` |
 | `rk_dual` | proved | `87AUUZxR53E5DWfBFDWFKfTXLkeTzdnHWKouVRXkD4KM` |
+| `rk_dualSheaf_of_isCoherent` | proved | `hZCrcTgTduxH4o6Tqg7DzdNM9t5cufo4eBVw41UdBKo` |
 | `rrSpaceFinite` | proved | `9cKM9U4ffL6e6XVFc72JLfwTcf5YXUwgmAkBDwF1QWX2` |
 | [Stable sheaves are simple](Results#r-simple) | proved | `Fq4q2unhdk5g95CQAZbD8s3a7y45uffJDfCEE9bGvVmx` |
 | [Torsion sheaves have non-negative degree](Results#r-torsion) | proved | `CAnEseQBxiS9FpN2VG9ALEQgTFseagNrd4ao5by2pYHW` |
@@ -109,4 +114,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@6ff69db3](https://github.com/marcellop71/AbelianPetri/tree/6ff69db335ed97281e51e8b7960c33670c71766b) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@3c1d9b5e](https://github.com/marcellop71/AbelianPetri/tree/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
