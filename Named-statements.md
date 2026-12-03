@@ -65,7 +65,7 @@ restriction to each curve $`C_c`$ at a point $`(c, D)`$ is $`\mathcal{O}(D)`$.
 >
 > CA: `openBNStratumPoincare`: `AEj5HUtYDgnGcx1kC3c9kqM79w3RziZnYDwTE6sqSoPj` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/228c4bea2eb171ee0a48a225bfb833dc5527095c/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/ba50fc8ca9c8b47b8f430ec4ffb7046f6e85788d/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
 
 ```lean
 def ExistsBNStratumPoincare : Prop :=
@@ -74,7 +74,7 @@ def ExistsBNStratumPoincare : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.openBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/228c4bea2eb171ee0a48a225bfb833dc5527095c/AbelianPetri/Petri/MainProof.lean#L28">Petri/MainProof.lean:28</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.openBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/ba50fc8ca9c8b47b8f430ec4ffb7046f6e85788d/AbelianPetri/Petri/MainProof.lean#L28">Petri/MainProof.lean:28</a>)</summary>
 
 ```lean
 theorem openBNStratumPoincare : OpenBNStratumPoincare
@@ -115,4 +115,4 @@ a translation by $`\varepsilon`$ times its normal section). The normal sections 
 independent modulo $`H^0(L)|_C`$ ($`T_0K(L) = 0`$).
 
 ---
-*Generated from [AbelianPetri@228c4bea](https://github.com/marcellop71/AbelianPetri/tree/228c4bea2eb171ee0a48a225bfb833dc5527095c) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@ba50fc8c](https://github.com/marcellop71/AbelianPetri/tree/ba50fc8ca9c8b47b8f430ec4ffb7046f6e85788d) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
