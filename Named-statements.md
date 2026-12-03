@@ -1,6 +1,6 @@
 # The named statements
 
-These six propositions are what the theorem still rests on. Everything else is proved:
+These five propositions are what the theorem still rests on. Everything else is proved:
 among other things [Prop. 2.1](Results#lmstab), [stable extensions](Results#ext),
 [Bogomolov's inequality](Results#bog), [Prop. 3.15](Results#p315), whose new proof makes
 Mukai's theorem and Prop. 3.14 unnecessary, and [Lemma 1.10](Results#l110). Each is stated in
@@ -33,24 +33,8 @@ $`K(L) = \{a : t_a^* L \cong L\}`$ is the kernel of the additive map $`\varphi_L
 and translations by it preserve the base locus and act freely on its points ([proved](Results#bert)).
 Its order is at least $`\chi(L)^2 = n^2`$ by Mumford's argument on $`X \times X`$ with
 $`M = \mu^* L \otimes \mathrm{pr}_2^* L^\vee`$: the shear $`(x, y) \mapsto (x + y, y)`$ carries
-$`\mathrm{pr}_1^* L \otimes \mathrm{pr}_2^* L^\vee`$ to $`M`$ (proved), and two facts are used:
-
-<a id="kun"></a>
-
-### Named statement (Künneth for χ)
-
-$`\chi(\mathrm{pr}_1^* L \otimes \mathrm{pr}_2^* L^\vee) = \chi(L)\,\chi(L^\vee)`$ on $`X \times X`$.
-
-> **Named statement**, not yet proved.
-
-<details><summary>Lean: <code>AbelianPetri.ChiProduct</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/00c6751bf39958a9e3bc9d64766cef78e6f73c34/AbelianPetri/KLRiemannRoch.lean#L44">KLRiemannRoch.lean:44</a>)</summary>
-
-```lean
-def ChiProduct : Prop :=
-  chi (X ⊗ X) (productBundle X L) = chi X L * chi X (Stacks.Duality.dualModule L)
-```
-
-</details>
+$`\mathrm{pr}_1^* L \otimes \mathrm{pr}_2^* L^\vee`$ to $`M`$ (proved), and Künneth $`\chi(\mathrm{pr}_1^* L \otimes \mathrm{pr}_2^* L^\vee) = \chi(L)\chi(L^\vee)`$ is
+[proved](Results#bert) (Leray along the second factor). What is left:
 
 <a id="kl"></a>
 
@@ -61,7 +45,7 @@ $`i = 2`$, with length one at each point.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/00c6751bf39958a9e3bc9d64766cef78e6f73c34/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3de851b146afb8842298fd185910cabf7528a47f/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
 
 ```lean
 def ChiKernelLe : Prop := chi (X ⊗ X) (mumfordBundle X L) ≤ Nat.card (kernelSet X L)
@@ -83,7 +67,7 @@ universal curve restricted to $`u`$ with $`h^0 \ge 2h^0(A)`$ (Grauert on the red
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsPiecesUniversal</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/00c6751bf39958a9e3bc9d64766cef78e6f73c34/AbelianPetri/SardUniversal.lean#L544">SardUniversal.lean:544</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsPiecesUniversal</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3de851b146afb8842298fd185910cabf7528a47f/AbelianPetri/SardUniversal.lean#L544">SardUniversal.lean:544</a>)</summary>
 
 ```lean
 def ExistsPiecesUniversal : Prop :=
@@ -104,7 +88,7 @@ $`\mathbb{A}^n`$ is $`V(t + \varepsilon u) \subset X \times \operatorname{Spec}\
 >
 > CA: `OpenUniversalCurveBaseChange`: `egD4eTKBvYHvrLut3yUW2kgYYJfCtxkAxtZMQC3BF8d` (open)
 
-<details><summary>Lean: <code>AbelianPetri.UniversalCurveBaseChange</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/00c6751bf39958a9e3bc9d64766cef78e6f73c34/AbelianPetri/SardUniversal.lean#L506">SardUniversal.lean:506</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.UniversalCurveBaseChange</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3de851b146afb8842298fd185910cabf7528a47f/AbelianPetri/SardUniversal.lean#L506">SardUniversal.lean:506</a>)</summary>
 
 ```lean
 def UniversalCurveBaseChange [Stacks.Ample.IsInvertibleModule X.left L] : Prop :=
@@ -126,7 +110,7 @@ with all its sections.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.EpsSequence</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/00c6751bf39958a9e3bc9d64766cef78e6f73c34/AbelianPetri/SardUniversal.lean#L202">SardUniversal.lean:202</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.EpsSequence</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3de851b146afb8842298fd185910cabf7528a47f/AbelianPetri/SardUniversal.lean#L202">SardUniversal.lean:202</a>)</summary>
 
 ```lean
 def EpsSequence : Prop :=
@@ -161,7 +145,7 @@ where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Se
 >
 > CA: `OpenPareschi18Split`: `9ezQq85SPTgUxXWLAuZWrFtDSP4chu9kHKibJQWQunm9` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/00c6751bf39958a9e3bc9d64766cef78e6f73c34/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3de851b146afb8842298fd185910cabf7528a47f/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
 
 ```lean
 def Pareschi18Split (n : ℕ) : Prop :=
@@ -183,4 +167,4 @@ def Pareschi18Split (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@00c6751b](https://github.com/marcellop71/AbelianPetri/tree/00c6751bf39958a9e3bc9d64766cef78e6f73c34) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@3de851b1](https://github.com/marcellop71/AbelianPetri/tree/3de851b146afb8842298fd185910cabf7528a47f) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

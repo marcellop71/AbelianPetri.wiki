@@ -15,10 +15,11 @@ project stating it over the same definitions, the status follows from the ids al
 | declaration | status | statement id |
 |---|---|---|
 | `CanSeq.TwistFam.twistFamily_of_stalkTwistRelation` | conditional on 1 open points | `CFYoLAEQFLZxDJrXvdfdT7zi2jo9VQ4EpoigL4mqvey6` |
-| [Paris 2000](Home#main) | conditional on 6 open points | `DuiL15WBzo1NiBRb9cBm1RPozkfA98hTy4QpiZ7rFfMv` |
+| [Paris 2000](Home#main) | conditional on 5 open points | `8AEYvMw33DbFeHfXN7TEQKcZWKMQJQ3jAtFThjZhPBKN` |
 | `mainTheorem_of_openPoints_baseLocus` | conditional on 7 open points | `4wg3yz6yyN9nw1Qzqnytzsv1Qim7EAgcCe6Jh7DE9tws` |
 | `mainTheorem_of_openPoints_bertini` | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
+| `mainTheorem_of_openPoints_chiProduct` | conditional on 6 open points | `DuiL15WBzo1NiBRb9cBm1RPozkfA98hTy4QpiZ7rFfMv` |
 | `mainTheorem_of_openPoints_class` | conditional on 6 open points | `AiuxhT9RH38LPcggVHVzeyMrKfhmiU7zLn74wXn83puj` |
 | `mainTheorem_of_openPoints_classInv` | conditional on 7 open points | `4sMgasFSXvCLxxAKaCm7Aon4GiMdmVwU9TY6N9pBe35K` |
 | `mainTheorem_of_openPoints_closed` | conditional on 8 open points | `2tPN7ejcrgs68pTFgY7DmMTLWV49xMnhWh5riDMu3pFu` |
@@ -64,7 +65,6 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenInfinitesimalCriterion` | open | `9Y8R3hLr8onsh9ZyAPBV2yNDgfapZLKEGnpDygvPVZtC` |
 | `OpenKLChiKernel` | open | `Dk1H6A8JC41J83WHeahQDJZajjv3MbbLtbWPCZnteSY9` |
 | `OpenKLChiKernelLe` | open | `A1poByuYb4HeGAgBKKjPCnib6EptweQaYtCKck591ioe` |
-| `OpenKLChiProduct` | open | `G4f6EEMCcao5JZxKPpWN2VpQ5gJvLkAP2o7EACyPrsfH` |
 | `OpenKLOrderChi` | open | `22CZRn3ikwsBSG7KQhQGfgKHwoxvFuyqY4PbzxBtpKGT` |
 | `OpenKLOrderChiLower` | open | `411goJj92xS5fQ7j4o3HDJUXSnmAJayexihm7BGjWe3d` |
 | `OpenKLTranslations` | open | `H7aqK3FE1EqgvPg7XMv8H4XZqHmx1Xob13dJ5dWLkrt1` |
@@ -130,6 +130,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenH1StructureTwo` | proved | `8rstBkfRZF56x7EaijckA4HAt23MgD1B5Gf9havGpuPX` |
 | `OpenHomCount` | proved | `54E5yoXkQX7b2kBbJHHkHHvMaASfSAXH3tLt1K1gJZ9Y` |
 | `OpenImageOnCurve` | proved | `BvEyNF3GVdTVrLfanXaFdZVV2ZUY5zRAiDj3KkgurHZE` |
+| `OpenKLChiProduct` | proved | `G4f6EEMCcao5JZxKPpWN2VpQ5gJvLkAP2o7EACyPrsfH` |
 | `OpenLMGeneration` | proved | `35KzbdJxz9S1h8eLi778QWiivsqYcdh6YTBPyytZsM7s` |
 | `OpenLMStability` | proved | `2PiLquc8oTsRixXtfkjjEKzjKsM4HNLiGyjrWTa3YhVE` |
 | `OpenLineBundleH0` | proved | `23G79ggzU6KsS2cLT6qyJwn1VFA17LNgrVUFbkxKVi3i` |
@@ -242,6 +243,8 @@ project stating it over the same definitions, the status follows from the ids al
 | `openH1StructureTwo` | proved | `HHiWHR3DmTSPjqDyVvVrgmVyzVuFUHwoo3XQt35QUeSu` |
 | `openHomCount` | proved | `6YTUeHDPxFUyeJxvCjc6FZ2ZDdVT14qDDBg6CeYoHZY9` |
 | `openImageOnCurve` | proved | `9zLZNp3fpRwmyNvGpp1yrfd38HngngyTw92oitCycDHw` |
+| `openKLChiProduct` | proved | `7b6HzFV7vmMkq24DbvfEGD1LPPJBEeRXh1JntxUyv5aU` |
+| `openKLOrderChiLower_of_edge'` | proved | `2iQdxz5f1rpxTniuk7pbffZQ1ruU5zCjhomCkDxNVR2z` |
 | `openLMGeneration` | proved | `m6UQ9BhQEsiGWpTRSxRAn9kxTubdLwbSxMUTYad5o5F` |
 | `openLMStability` | proved | `F94SGQeu18iUXqusnyfgjsYp6gojXDVMnpeLrtWVv5qL` |
 | `openLMStability_of` | conditional on 2 open points | `FVZT1p5hEhFQJnUB1cp22jrfaDbP9rKoJr2rkXZPnrbj` |
@@ -281,4 +284,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@00c6751b](https://github.com/marcellop71/AbelianPetri/tree/00c6751bf39958a9e3bc9d64766cef78e6f73c34) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@3de851b1](https://github.com/marcellop71/AbelianPetri/tree/3de851b146afb8842298fd185910cabf7528a47f) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

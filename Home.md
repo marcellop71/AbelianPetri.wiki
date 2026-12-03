@@ -23,9 +23,9 @@ In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic
 
 > **Proved from** the named statements [Sections over $`\mathbb{C}[\varepsilon]`$](Named-statements#heps), [The universal curve along a tangent vector](Named-statements#ucb), [Prop. 1.8 [Pareschi]](Named-statements#par).
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `DuiL15WBzo1NiBRb9cBm1RPozkfA98hTy4QpiZ7rFfMv` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `8AEYvMw33DbFeHfXN7TEQKcZWKMQJQ3jAtFThjZhPBKN` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/00c6751bf39958a9e3bc9d64766cef78e6f73c34/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3de851b146afb8842298fd185910cabf7528a47f/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,10 +50,10 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/00c6751bf39958a9e3bc9d64766cef78e6f73c34/AbelianPetri/OpenPoints.lean#L725">OpenPoints.lean:725</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3de851b146afb8842298fd185910cabf7528a47f/AbelianPetri/OpenPoints.lean#L804">OpenPoints.lean:804</a>)</summary>
 
 ```lean
-theorem mainTheorem_of_openPoints (hkun : OpenKLChiProduct) (hler : OpenKLChiKernelLe)
+theorem mainTheorem_of_openPoints (hler : OpenKLChiKernelLe)
     (hE : Sard.EpsSequence) (hU : OpenUniversalCurveBaseChange) (hP : OpenPiecesUniversal)
     (hp : OpenPareschi18Split) : MainTheorem
 ```
@@ -62,15 +62,15 @@ theorem mainTheorem_of_openPoints (hkun : OpenKLChiProduct) (hler : OpenKLChiKer
 
 ## Where the proof stands
 
-The theorem is proved from **6 named statements**: propositions the formalization does not
+The theorem is proved from **5 named statements**: propositions the formalization does not
 prove yet. Each is a hypothesis of the theorems that use it, never an axiom, so `#print axioms`
 shows only `propext`, `Classical.choice` and `Quot.sound`, and the list of named statements is
 exactly what the theorem still rests on.
 
 | kind | statements |
 |---|---|
-| named statements | 6: [Künneth for χ](Named-statements#kun), [Leray along the first factor](Named-statements#kl), [Brill–Noether strata over the universal curve](Named-statements#sard), [The universal curve along a tangent vector](Named-statements#ucb), [Sections over $`\mathbb{C}[\varepsilon]`$](Named-statements#heps), [Prop. 1.8 [Pareschi]](Named-statements#par) |
-| CA status of the theorem | conditional, on 6 open points |
+| named statements | 5: [Leray along the first factor](Named-statements#kl), [Brill–Noether strata over the universal curve](Named-statements#sard), [The universal curve along a tangent vector](Named-statements#ucb), [Sections over $`\mathbb{C}[\varepsilon]`$](Named-statements#heps), [Prop. 1.8 [Pareschi]](Named-statements#par) |
+| CA status of the theorem | conditional, on 5 open points |
 
 ## How to read these pages
 
@@ -95,4 +95,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@00c6751b](https://github.com/marcellop71/AbelianPetri/tree/00c6751bf39958a9e3bc9d64766cef78e6f73c34) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@3de851b1](https://github.com/marcellop71/AbelianPetri/tree/3de851b146afb8842298fd185910cabf7528a47f) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
