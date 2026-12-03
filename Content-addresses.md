@@ -8,14 +8,14 @@ without coordinating.
 
 `lake build` writes the project's registry to `registry/`: for each published declaration its
 statement id, its statement as a unit anyone can re-hash without Lean, and its status. The
-theorem, `mainTheorem_of_openPoints`, is recorded as **conditional** on the 14 named statements,
+theorem, `mainTheorem_of_openPoints`, is recorded as **conditional** on the named statements left (3 at present),
 each closed over the setting as an **open point**. When one of them is proved, here or in another
 project stating it over the same definitions, the status follows from the ids alone.
 
 | declaration | status | statement id |
 |---|---|---|
 | `CanSeq.TwistFam.twistFamily_of_stalkTwistRelation` | conditional on 1 open points | `CFYoLAEQFLZxDJrXvdfdT7zi2jo9VQ4EpoigL4mqvey6` |
-| [Paris 2000](Home#main) | conditional on 4 open points | `ELQwzhMQV2wwW6gu9M2wgKGYiBwxtfvK7A6jbSUiUy4V` |
+| [Paris 2000](Home#main) | conditional on 3 open points | `3wuyDvUweA8dwahDiHMpK4VaKahjkAhL13jQx7j2qsMy` |
 | `mainTheorem_of_openPoints_baseLocus` | conditional on 7 open points | `4wg3yz6yyN9nw1Qzqnytzsv1Qim7EAgcCe6Jh7DE9tws` |
 | `mainTheorem_of_openPoints_bertini` | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
@@ -43,6 +43,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_stalk` | conditional on 7 open points | `GdbWb6frPJguwSZZz78AptdousiVisQ7hLuTY7Uiy8j` |
 | `mainTheorem_of_openPoints_three` | conditional on 3 open points | `91mH8Zjh3dioPvuyGXQJneCaBtikDehmFcVmpczkp5j` |
 | `mainTheorem_of_openPoints_twist` | conditional on 9 open points | `5FL9ume7nDrhPHfDzJUBe3RssZeFsvVZUQHRXij4n2Sr` |
+| `mainTheorem_of_openPoints_twoTerm` | conditional on 4 open points | `ELQwzhMQV2wwW6gu9M2wgKGYiBwxtfvK7A6jbSUiUy4V` |
 | `mainTheorem_of_openPoints_univ` | conditional on 5 open points | `8AEYvMw33DbFeHfXN7TEQKcZWKMQJQ3jAtFThjZhPBKN` |
 | `mainTheorem_of_openPoints_zeroScheme` | conditional on 9 open points | `GyhmZA9RX3Ef3XFu9zbAz9GsM3oM8Lfu1PBgw5xfrd5z` |
 | `openBaseLengthBound_of` | conditional on 3 open points | `4BD6p7jCc2Uh22sPdFNQGHxzceZZEXfcysVqQ3iSb5A1` |
@@ -90,7 +91,6 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenTrivialExtends` | open | `3aQ3aGJTAwZJRkQc4yARSuhNmrzY1VXX138aQQhqAAoz` |
 | `Sard.GrauertDualNumbers` | open | `47SNmd4qcukyRp5PLrkYKhumfXBSCsDBj8yTFBArirkf` |
 | `Sard.H0EpsUpperBound` | open | `NRGma6nnADSw5TAYGbccfgP2pq6my17kViL7f235d5E` |
-| `Sard.H0TwoTermComplex` | open | `9cLxLNwYwxhmN1Q55WbAfps3JiBttBLxagg2D6ct2sfD` |
 | `Bogo.bogomolovSemistable_of_bogomolov` | proved | `97w91EyKzcn6bCG9n862vWUVpjp1fRKDT28J78UgFpNG` |
 | `Bogo.stableReflexiveReduction` | proved | `BDqfTKo8WYw4HQ6zMr41itcNQTQ47mKe3tv2QUfCTCAB` |
 | `CanSeq.canonicalSequence_of_cokernelOnCurve` | proved | `9hEDskBfbgD5SmRrokJBL7SRVa9rkWQT8xQsgk6KXgMG` |
@@ -151,12 +151,14 @@ project stating it over the same definitions, the status follows from the ids al
 | `Sard.DegreeBound` | proved | `5WczScWj8gXfgP1NPTCWW9r796yUWx4cAUJUxgitTvDB` |
 | `Sard.EpsSequence` | proved | `GfVvmCdFLYuwWEzCjAryBM3ZjKQjRYkyuTL8x3wvexcR` |
 | `Sard.ExistsSmoothPiece` | proved | `BNo4ZvxTEUSxCCcjTw21BbXDirSHnVNLz4EzyWd1Mt1g` |
+| `Sard.H0TwoTermComplex` | proved | `9cLxLNwYwxhmN1Q55WbAfps3JiBttBLxagg2D6ct2sfD` |
 | `Sard.SameZeroSchemeUnit` | proved | `J3AeRqCswk9nJ45BFafbctV5rVjGBRJHVwyuSyzGzA4g` |
 | `Sard.TrivialH0` | proved | `AQ7B1Pvqu49Ajqa5ZE2jL57G5x5wUH9Du4fmdXVAMJVj` |
 | `Sard.ZeroSchemeClosedFibre` | proved | `XmqUDNLsR4L3FB4UpDTSKeoeBehTE9Y8mkkMJ4sFEfm` |
 | `Sard.corollary19_of_decomposed` | conditional on 1 open points | `BihcXSPfhdYpkpSQPBeDiZNnSHoHxRkrcsqwC255aVNK` |
 | `Sard.epsSequence` | proved | `8zoAt1kGWhPAo99HQKYCDAic8npVXwKHobRV4zENQCuC` |
 | `Sard.existsBNPieces_of` | proved | `HiESWVqjYzeMi7s1T6pskpzcHQRSEaTRwe4CfdvnkedX` |
+| [Lemma 1.10 and the infinitesimal criterion](Results#l110) | proved | `97vuBTuhpmgSeUoCJFZNL2gu1XFxLggHNJq11uZZp5ob` |
 | `Sard.h0TwoTermComplex_of` | proved | `6pDxc7As6ZcU2dtg96Fch1gEJjqJGFR8uRGhHu4iSW2v` |
 | `Sard.kernelDimDualNumbers` | proved | `922tJrheFkb9xovJ7LGv44QynqWMKkCFrmZ887ccvhFs` |
 | `Sard.liftAtSmoothPoint` | proved | `Ci7FYZtavUsDPZt4fbe2x6VnsBj8M9Sy4UQb7tRWhdKY` |
@@ -195,6 +197,7 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | proved | `Hxitejr8u3AubVdx6JaXuPsL3Aq5ggwN5FnfwiejN8bc` |
 | [Flat subsheaves of trivial sheaves](Results#flat) | proved | `HNzo1JWKpXXFfvUj6tqTZShZzrKbpJ3ba3iWq5U9w2gU` |
 | [The base case on the generic curve](The-argument#genericpetri) | proved | `CWjaJptAwEiB8rtkprj6UhdshyfPTq96Wyu8avH2bPwC` |
+| `h0TwoTermComplex` | proved | `2Bkbp63Cy27kay8unPaa8iCqPymnj2u23ordMszMtFB8` |
 | `h1StructureTwo` | proved | `DJUKHdApFzodEcA3xCHFfCUNynSZpLUcwUgkBXq9vFTX` |
 | [Flat subsheaves of trivial sheaves](Results#flat) | proved | `F6nD3rUdEN69fqLG9ayX26dPFXCSBMqEWpD5yE6v1dcw` |
 | [The Euler characteristic of the structure sheaf](Results#r-chi) | proved | `HqohFgthu2NcSn8MXjsn5HYUFNCccKKn8ftkKBYas7U6` |
@@ -305,4 +308,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@337e4ca9](https://github.com/marcellop71/AbelianPetri/tree/337e4ca9c085b18fec1714dab2a93f125e6b8953) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@39b5190d](https://github.com/marcellop71/AbelianPetri/tree/39b5190d3d8ab060b22f63740fdf464ae839d46f) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

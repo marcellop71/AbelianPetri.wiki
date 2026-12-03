@@ -1,6 +1,6 @@
 # The named statements
 
-These four propositions are what the theorem still rests on. Everything else is proved:
+These three propositions are what the theorem still rests on. Everything else is proved:
 among other things [Prop. 2.1](Results#lmstab), [stable extensions](Results#ext),
 [Bogomolov's inequality](Results#bog), [Prop. 3.15](Results#p315), whose new proof makes
 Mukai's theorem and Prop. 3.14 unnecessary, and [Lemma 1.10](Results#l110). Each is stated in
@@ -45,7 +45,7 @@ $`i = 2`$, with length one at each point.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/337e4ca9c085b18fec1714dab2a93f125e6b8953/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/39b5190d3d8ab060b22f63740fdf464ae839d46f/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
 
 ```lean
 def ChiKernelLe : Prop := chi (X ⊗ X) (mumfordBundle X L) ≤ Nat.card (kernelSet X L)
@@ -68,7 +68,7 @@ restriction to each curve $`C_c`$ at a point $`(c, D)`$ is $`\mathcal{O}(D)`$.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/337e4ca9c085b18fec1714dab2a93f125e6b8953/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/39b5190d3d8ab060b22f63740fdf464ae839d46f/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
 
 ```lean
 def ExistsBNStratumPoincare : Prop :=
@@ -78,42 +78,9 @@ def ExistsBNStratumPoincare : Prop :=
 
 </details>
 
-<a id="heps"></a>
-
-### Named statement (A two-term complex for $`h^0`$)
-
-Near a point of a proper flat family over a reduced affine base $`\operatorname{Spec} A`$ there is a
-matrix $`d`$ over $`A`$ such that $`h^0`$ of each fibre is $`\dim \ker d(\varphi)`$, and over a
-$`\mathbb{C}[\varepsilon]`$-point it is $`\dim \ker (D_0 + \varepsilon D_1)`$. That constant rank on
-a reduced base stays constant to first order is [proved](Results#l110).
-
-> **Named statement**, not yet proved.
-
-<details><summary>Lean: <code>AbelianPetri.H0TwoTermComplex</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/337e4ca9c085b18fec1714dab2a93f125e6b8953/AbelianPetri/SardGrauert.lean#L484">SardGrauert.lean:484</a>)</summary>
-
-```lean
-def H0TwoTermComplex : Prop :=
-  ∀ (W : Scheme.{0}) [IsReduced W] (s : W ⟶ Spec (.of ℂ)) [LocallyOfFiniteType s]
-    (P : Scheme.{0}) (q : P ⟶ W) [IsProper q] [Flat q] (𝒜 : P.Modules)
-    [Stacks.Ample.IsInvertibleModule P 𝒜] (ξ' : Spec (.of (DualNumber ℂ)) ⟶ W),
-    ξ' ≫ s = dualStructure →
-    ∃ (A : Type) (_ : CommRing A) (_ : Algebra ℂ A) (_ : IsReduced A) (_ : Algebra.FiniteType ℂ A)
-      (U : Spec (.of A) ⟶ W) (_ : IsOpenImmersion U) (a b : ℕ) (d : Matrix (Fin b) (Fin a) A)
-      (ψ : A →ₐ[ℂ] DualNumber ℂ),
-      U ≫ s = Spec.map (CommRingCat.ofHom (algebraMap ℂ A)) ∧
-      Spec.map (CommRingCat.ofHom ψ.toRingHom) ≫ U = ξ' ∧
-      (∀ φ : A →ₐ[ℂ] ℂ,
-        Module.finrank ℂ (cohomologyOverField ℂ
-          (pullback.snd q (Spec.map (CommRingCat.ofHom φ.toRingHom) ≫ U))
-          ((Scheme.Modules.pullback
-            (pullback.fst q (Spec.map (CommRingCat.ofHom φ.toRingHom) ≫ U))).obj 𝒜) 0) =
-          Module.finrank ℂ (LinearMap.ker (d.map φ).mulVecLin)) ∧
-      Module.finrank ℂ (cohomologyOverField ℂ (pullback.snd q ξ' ≫ dualStructure)
-        ((Scheme.Modules.pullback (pullback.fst q ξ')).obj 𝒜) 0) =
-        Module.finrank ℂ (LinearMap.ker (epsMatrix d ψ).mulVecLin)
-```
-
-</details>
+Grauert over $`\mathbb{C}[\varepsilon]`$ (constant $`h^0`$ on the fibres of a proper flat family over a
+reduced base gives $`h^0 \ge 2m`$ at every $`\mathbb{C}[\varepsilon]`$-point) is
+[proved](Results#l110).
 
 Every section of $`L`$ over $`X \times \operatorname{Spec}\mathbb{C}[\varepsilon]`$ is
 $`a + \varepsilon w`$ (flat base change, [proved](Results#l110)). Every deformation of $`C_t`$ inside $`|L|`$ is
@@ -137,7 +104,7 @@ where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Se
 >
 > CA: `OpenPareschi18Split`: `9ezQq85SPTgUxXWLAuZWrFtDSP4chu9kHKibJQWQunm9` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/337e4ca9c085b18fec1714dab2a93f125e6b8953/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/39b5190d3d8ab060b22f63740fdf464ae839d46f/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
 
 ```lean
 def Pareschi18Split (n : ℕ) : Prop :=
@@ -159,4 +126,4 @@ def Pareschi18Split (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@337e4ca9](https://github.com/marcellop71/AbelianPetri/tree/337e4ca9c085b18fec1714dab2a93f125e6b8953) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@39b5190d](https://github.com/marcellop71/AbelianPetri/tree/39b5190d3d8ab060b22f63740fdf464ae839d46f) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
