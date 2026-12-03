@@ -14,22 +14,22 @@ project stating it over the same definitions, the status follows from the ids al
 
 | declaration | status | statement id |
 |---|---|---|
-| [Paris 2000](Home#main) | conditional on 9 open points | `E8qVQHisZwucembZFw6vieuNVY6egbHabHvUDubG7F8J` |
+| [Paris 2000](Home#main) | conditional on 8 open points | `BkwG595zpaVrtgRVPeZMBiZKVK3fvxVb1fYfMzffH1kA` |
 | `openLMStability_of` | conditional on 2 open points | `FVZT1p5hEhFQJnUB1cp22jrfaDbP9rKoJr2rkXZPnrbj` |
 | `openLMStableE_of` | conditional on 1 open points | `5URGNACLy34Z4jy1kRaKb1zPU2V8cgrwWL12TYTDDo7i` |
 | `OpenBogomolovSemistable` | open | `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` |
 | `OpenCanonicalMap` | open | `GndjDM2jZPMAA6YVqE14VJbMR8EHuQ7oxJoNha3hTrYo` |
 | `OpenDegreeDivisible` | open | `ETWnFtJzczG3Lw16pQmfz2XQL16Nk9hSpBifxB6WdKM1` |
 | `OpenExtensionStable` | open | `2h8neUPkzUiumtdANS5iRdDMmViKM7QA6UXfMM92WXVJ` |
-| `OpenFlatInTrivial` | open | `DjC6ytQuwvEs6CAji8ZThQH79cyvtD53SGKGNhif2Qsq` |
 | `OpenInfinitesimalCriterion` | open | `9Y8R3hLr8onsh9ZyAPBV2yNDgfapZLKEGnpDygvPVZtC` |
 | `OpenLMStability` | open | `2PiLquc8oTsRixXtfkjjEKzjKsM4HNLiGyjrWTa3YhVE` |
 | `OpenLMStableE` | open | `A4tBrwDqgxaFcRbSdVWpLJJjzhBtTZUmLfkEEzzk5CTR` |
 | `OpenMukaiKernelHomogeneous` | open | `5KYqAWCZj8iiLqMKpF8injgiK4SFsL78aKkAxhhh4Y1t` |
-| `OpenProp314` | open | `7eACJAR8zxwEFt6FppCosBpGM4UXrf8rMmmb1QGaso4A` |
-| `OpenProp315` | open | `BgdbtKsqAHy6D7qCgJmj5QEHTF4Y7Ag1yECnhNN3ae7c` |
+| `OpenProp314` | open | `2GhUzqMC9hYrUvetagiKXgpKKj2v67dcJbjHDcepjgjo` |
+| `OpenProp315` | open | `82rLAicrKKYC1mQ9TKAZvS4myGAKfkh9BYPZww6q5bnj` |
 | `LMDualAlgebra.nonempty_ker_linearEquiv_of_surjective` | proved | `4KHRvmvC5Ysw3SEeS3sXoW2xkxBt3dCC1qJs3Kw9AkNa` |
 | `OpenChiStructureZero` | proved | `5DFxa48LkbpYD33aDHJ9xDLwWp5rFqBo3vHZh9HpMXwC` |
+| `OpenFlatInTrivial` | proved | `DjC6ytQuwvEs6CAji8ZThQH79cyvtD53SGKGNhif2Qsq` |
 | `OpenH1StructureTwo` | proved | `8rstBkfRZF56x7EaijckA4HAt23MgD1B5Gf9havGpuPX` |
 | `OpenHomCount` | proved | `54E5yoXkQX7b2kBbJHHkHHvMaASfSAXH3tLt1K1gJZ9Y` |
 | `OpenImageOnCurve` | proved | `BvEyNF3GVdTVrLfanXaFdZVV2ZUY5zRAiDj3KkgurHZE` |
@@ -52,11 +52,13 @@ project stating it over the same definitions, the status follows from the ids al
 | [The Euler characteristic of the structure sheaf](Results#chi) | proved | `4pEBoVug4C1WeSCiw2LWxQUfS9LAiDcc5bqWK3o7dS8a` |
 | [Serre duality for vector bundles](Results#r-bundle) | proved | `FJ7PgLCkYkXdT8crTigZyT463zwPqwa4earMDg6EuLQm` |
 | [Counting homomorphisms (§3)](Results#count) | proved | `Hxitejr8u3AubVdx6JaXuPsL3Aq5ggwN5FnfwiejN8bc` |
+| [Flat subsheaves of trivial sheaves](Results#flat) | proved | `HNzo1JWKpXXFfvUj6tqTZShZzrKbpJ3ba3iWq5U9w2gU` |
 | [The base case on the generic curve](The-argument#genericpetri) | proved | `CWjaJptAwEiB8rtkprj6UhdshyfPTq96Wyu8avH2bPwC` |
 | `h1StructureTwo` | proved | `DJUKHdApFzodEcA3xCHFfCUNynSZpLUcwUgkBXq9vFTX` |
+| [Flat subsheaves of trivial sheaves](Results#flat) | proved | `F6nD3rUdEN69fqLG9ayX26dPFXCSBMqEWpD5yE6v1dcw` |
 | [The Euler characteristic of the structure sheaf](Results#r-chi) | proved | `HqohFgthu2NcSn8MXjsn5HYUFNCccKKn8ftkKBYas7U6` |
 | [Counting homomorphisms (§3)](Results#count) | proved | `G8YhWpL5mPPYQTqxjypDnwMHEQXoLG9qiXSBvABVUXSU` |
-| [Homomorphisms from homogeneous kernels](The-argument#homkernels) | proved | `C7M69xmmsWa74oQQTjEgHgjAWj45dazW2VUMfowomGJx` |
+| [Homomorphisms from homogeneous kernels](The-argument#homkernels) | proved | `6t89ufM7tho5u6JizMqUvfvQjSkWkAPsi6MnjgnRZJ86` |
 | [One homomorphism to the curve](The-argument#homone) | proved | `4VQ3xsCHeCz5SWZ5V8W7JQpPRPrGQsrM9QeZDhvgcJxk` |
 | [The image on the curve (Prop. 3.1)](Results#image) | proved | `Djaj7EsQU7G9pXZXFA1ApWoFySthDnHYbLQtDKEHhEpD` |
 | [The invariants of $`E`$ (Prop. 2.1)](Results#lminv) | proved | `AqweKooy8f3uKS6kE6G5KvhkdgptT5SQ6ar6Z2gF8hE9` |
@@ -70,16 +72,18 @@ project stating it over the same definitions, the status follows from the ids al
 | [No flat subsheaf](The-argument#noflat) | proved | `J2PPhuHz1XNPhLipiTfvvKQcP3JtQRGF7ANW7DVQegJp` |
 | [Prop. 2.1: $`E`$ is stable](Results#lmstab) | proved | `969KmT6G2Nqr1YFYjJHeyEpd43DaSQMRvJjBo6DzvtYS` |
 | [The invariants of $`E`$ (Prop. 2.1)](Results#lminv) | proved | `5pmQezN2J61XDurSwGSy5PAZHzH23SvXdZHQ9D7DjNen` |
-| `mainTheorem_of_38` | proved | `CA5Z3LG8wmspapPAYwjKHxtFhRERW5vtiEKju7kxL7vg` |
-| `mainTheorem_of_39` | proved | `qvTnrDmd4hQWnvqAaBmw1pGHRyxGoe7Aym92NTTdZ7o` |
-| `mainTheorem_of_40` | proved | `J9j1fEmv5uSpTGFxRcPTt5pKM7e84UKNqS4APcQh7vmK` |
-| `mainTheorem_of_41` | proved | `BkALdicpAQUebC1egQoZEPVFsoxJai77MSrB5UMWcVj` |
-| `mainTheorem_of_42` | proved | `DRiyVM1aYuKgE5erWWLYxt7jrBgqKTMxpLUaV6rTJJTA` |
-| `mainTheorem_of_43` | proved | `EZnN2WmvbwCyJQdWcgAXRHymWrDSmotbRLRBPPY1FHJA` |
+| `mainTheorem_of_38` | proved | `D85BWiYfoQvQVq22xh9A1NYzNwFEjtrA7XoLrUkXNKm6` |
+| `mainTheorem_of_39` | proved | `BnKwrarRK5Q2M97YLmnapHXQb6LBTsGwrhtt6tihVRiP` |
+| `mainTheorem_of_40` | proved | `6Y88aYuFUvTeCuVGPVawFFG5t9xUtfkqi2FVQiVRYJaV` |
+| `mainTheorem_of_41` | proved | `N4TMyzMhs27UUXQYyqxfCN3bUFH57VnN1hitLQpDfbf` |
+| `mainTheorem_of_42` | proved | `DyTiKyiHEQq2Vtv7LSpN1PtdFkbLr1f1NrrT4GYmZcgK` |
+| `mainTheorem_of_43` | proved | `D3VUAxUsF7Cz1fAw7R7xqb9yFF79WD1TYR6besJzGLW8` |
+| `mainTheorem_of_44` | proved | `3TwZzq7izJXCLnTJfGZeL4bwspE8esaXUtJSso3yadVf` |
 | [Injective endomorphisms](Results#r-monoend) | proved | `5F7mkdKhmPS868NCS6fkFyFXXRKBKe9VfUmoyLovqVJe` |
 | [The zero section is not a curve](Notes-on-the-thesis#zero) | proved | `5vj85smGtFxCdfoxvNGvQQEuHApZDXLa5r4HCEDEzxZR` |
 | `openChiStructureZero` | proved | `F8RDLWmM8Kior6eH2y7bajxsCWEFCGvUyweDBonCBnfW` |
 | `openChiStructureZero_of_h1` | conditional on 1 open points | `C2SEGbunhzN7XmeKrgthrQRb2t6wAJg3P1QWPehQybxn` |
+| `openFlatInTrivial` | proved | `BecntmxCqYSfJhqkM6f5UXVrfUGEcmvHopERuCCkSvFa` |
 | `openH1StructureTwo` | proved | `HHiWHR3DmTSPjqDyVvVrgmVyzVuFUHwoo3XQt35QUeSu` |
 | `openHomCount` | proved | `6YTUeHDPxFUyeJxvCjc6FZ2ZDdVT14qDDBg6CeYoHZY9` |
 | `openImageOnCurve` | proved | `9zLZNp3fpRwmyNvGpp1yrfd38HngngyTw92oitCycDHw` |
@@ -114,4 +118,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@3c1d9b5e](https://github.com/marcellop71/AbelianPetri/tree/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@2c1247c7](https://github.com/marcellop71/AbelianPetri/tree/2c1247c71a26a1021c91faaf88567acbccf5319b) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

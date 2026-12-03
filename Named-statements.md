@@ -1,8 +1,8 @@
 # The named statements
 
-These nine propositions are what the theorem still rests on (four more are now proved:
+These eight propositions are what the theorem still rests on (five more are now proved, among them [flat subsheaves](Results#flat):
 [global generation by a basis](Results#gen), [$`\chi(\mathcal{O}_X) = 0`$](Results#chi),
-[the image on the curve](Results#image) and [the hom count](Results#count); and Prop. 2.1 follows from two of the nine, [below](Results#lmstab)). Each is stated in Lean for given
+[the image on the curve](Results#image) and [the hom count](Results#count); and Prop. 2.1 follows from the first one, [below](Results#lmstab)). Each is stated in Lean for given
 $`(X, L, n)`$; closed over the setting of the theorem it is a single proposition, published as a CA
 open point (`OpenPoints.lean`).
 
@@ -20,34 +20,11 @@ sheaves.
 >
 > CA: `OpenDegreeDivisible`: `ETWnFtJzczG3Lw16pQmfz2XQL16Nk9hSpBifxB6WdKM1` (open)
 
-<details><summary>Lean: <code>AbelianPetri.DegreeDivisible</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/Stability.lean#L28">Stability.lean:28</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.DegreeDivisible</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2c1247c71a26a1021c91faaf88567acbccf5319b/AbelianPetri/Stability.lean#L28">Stability.lean:28</a>)</summary>
 
 ```lean
 def DegreeDivisible : Prop :=
   ∀ G : X.left.Modules, G.IsCoherent → 2 * chi X L ∣ degH X L G
-```
-
-</details>
-
-<a id="flat"></a>
-
-### Named statement (Flat subsheaves of trivial sheaves)
-
-A subsheaf $`G \subseteq \mathcal{O}_X^m`$ with $`c_1(G) \cdot H = 0`$ lies in a trivial subsheaf
-$`\mathcal{O}_X^k \subseteq \mathcal{O}_X^m`$ with $`k = \operatorname{rk} G`$.
-
-> **Named statement**, not yet proved.
->
-> CA: `OpenFlatInTrivial`: `DjC6ytQuwvEs6CAji8ZThQH79cyvtD53SGKGNhif2Qsq` (open)
-
-<details><summary>Lean: <code>AbelianPetri.FlatInTrivial</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/NoFlat.lean#L62">NoFlat.lean:62</a>)</summary>
-
-```lean
-def FlatInTrivial : Prop :=
-  ∀ (m : ℕ) (G : X.left.Modules) (ι : G ⟶ trivialSheaf X.left m), Mono ι → G.IsCoherent →
-    degH X L G = 0 →
-    ∃ (k : ℕ) (j : trivialSheaf X.left k ⟶ trivialSheaf X.left m) (g : G ⟶ trivialSheaf X.left k),
-      g ≫ j = ι ∧ k = rk X G
 ```
 
 </details>
@@ -64,7 +41,7 @@ There is a nonzero surjection $`E_{C,A} \to i_*(A^\vee \otimes K_C)`$ (§3).
 >
 > CA: `OpenCanonicalMap`: `GndjDM2jZPMAA6YVqE14VJbMR8EHuQ7oxJoNha3hTrYo` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CanonicalMap</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/HomFromKernels.lean#L60">HomFromKernels.lean:60</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CanonicalMap</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2c1247c71a26a1021c91faaf88567acbccf5319b/AbelianPetri/HomFromKernels.lean#L60">HomFromKernels.lean:60</a>)</summary>
 
 ```lean
 def CanonicalMap : Prop :=
@@ -91,7 +68,7 @@ $`\lambda(F) \ge 0`$ for every $`\mu_H`$-semistable $`F`$ (p. 14).
 >
 > CA: `OpenBogomolovSemistable`: `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` (open)
 
-<details><summary>Lean: <code>AbelianPetri.BogomolovSemistable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/NoLineBundle.lean#L96">NoLineBundle.lean:96</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.BogomolovSemistable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2c1247c71a26a1021c91faaf88567acbccf5319b/AbelianPetri/NoLineBundle.lean#L96">NoLineBundle.lean:96</a>)</summary>
 
 ```lean
 def BogomolovSemistable : Prop :=
@@ -111,7 +88,7 @@ $`c_1 \cdot H = 0`$ and $`\chi = 0`$, is homogeneous (Mukai 4.6, 4.14).
 >
 > CA: `OpenMukaiKernelHomogeneous`: `5KYqAWCZj8iiLqMKpF8injgiK4SFsL78aKkAxhhh4Y1t` (open)
 
-<details><summary>Lean: <code>AbelianPetri.MukaiKernelHomogeneous</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/Homogeneous.lean#L55">Homogeneous.lean:55</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MukaiKernelHomogeneous</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2c1247c71a26a1021c91faaf88567acbccf5319b/AbelianPetri/Homogeneous.lean#L55">Homogeneous.lean:55</a>)</summary>
 
 ```lean
 def MukaiKernelHomogeneous : Prop :=
@@ -133,14 +110,14 @@ def MukaiKernelHomogeneous : Prop :=
 
 ### Named statement (Prop. 3.14)
 
-When $`\chi(E) \ne 0`$ and the kernels are homogeneous, the kernel of every nonzero $`\varphi`$ is
-unipotent.
+For $`K`$ canonical: when $`\chi(E) \ne 0`$ and the kernels are homogeneous, the kernel of every
+nonzero $`\varphi`$ is unipotent.
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenProp314`: `7eACJAR8zxwEFt6FppCosBpGM4UXrf8rMmmb1QGaso4A` (open)
+> CA: `OpenProp314`: `2GhUzqMC9hYrUvetagiKXgpKKj2v67dcJbjHDcepjgjo` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Prop314</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/HomFromKernels.lean#L71">HomFromKernels.lean:71</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Prop314</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2c1247c71a26a1021c91faaf88567acbccf5319b/AbelianPetri/HomFromKernels.lean#L71">HomFromKernels.lean:71</a>)</summary>
 
 ```lean
 def Prop314 : Prop :=
@@ -148,7 +125,8 @@ def Prop314 : Prop :=
     [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
     (D K : ClosedPoint (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme →₀ ℤ)
     (s : Fin (h0 (curveOf X L t) D) → (pushedLineBundle L t D).sections),
-    IsBasePointFree (curveOf X L t) D → IsLMData L t D s → chi X (lmE _ s) ≠ 0 →
+    IsCanonicalDivisor (curveOf X L t) K → IsBasePointFree (curveOf X L t) D →
+    IsLMData L t D s → chi X (lmE _ s) ≠ 0 →
     (∀ φ : lmE _ s ⟶ pushedLineBundle L t (K - D), φ ≠ 0 → IsHomogeneous X (kernel φ)) →
     ∀ φ : lmE _ s ⟶ pushedLineBundle L t (K - D), φ ≠ 0 → IsUnipotent (kernel φ)
 ```
@@ -166,7 +144,7 @@ a $`\mu_H`$-stable part. See [Notes](Notes-on-the-thesis#stable-extensions).
 >
 > CA: `OpenExtensionStable`: `2h8neUPkzUiumtdANS5iRdDMmViKM7QA6UXfMM92WXVJ` (open)
 
-<details><summary>Lean: <code>AbelianPetri.ExtensionStable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/HomFromKernels.lean#L82">HomFromKernels.lean:82</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExtensionStable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2c1247c71a26a1021c91faaf88567acbccf5319b/AbelianPetri/HomFromKernels.lean#L83">HomFromKernels.lean:83</a>)</summary>
 
 ```lean
 def ExtensionStable : Prop :=
@@ -188,14 +166,14 @@ def ExtensionStable : Prop :=
 
 ### Named statement (Prop. 3.15)
 
-Given the stable extensions, every nonzero $`\varphi`$ with homogeneous unipotent kernel is
+For $`K`$ canonical, given the stable extensions, every nonzero $`\varphi`$ with homogeneous unipotent kernel is
 $`e \circ \mathrm{can}`$ for a nonzero endomorphism $`e`$ of $`E`$.
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenProp315`: `BgdbtKsqAHy6D7qCgJmj5QEHTF4Y7Ag1yECnhNN3ae7c` (open)
+> CA: `OpenProp315`: `82rLAicrKKYC1mQ9TKAZvS4myGAKfkh9BYPZww6q5bnj` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Prop315</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/HomFromKernels.lean#L96">HomFromKernels.lean:96</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Prop315</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2c1247c71a26a1021c91faaf88567acbccf5319b/AbelianPetri/HomFromKernels.lean#L97">HomFromKernels.lean:97</a>)</summary>
 
 ```lean
 def Prop315 : Prop :=
@@ -204,7 +182,8 @@ def Prop315 : Prop :=
     [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
     (D K : ClosedPoint (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme →₀ ℤ)
     (s : Fin (h0 (curveOf X L t) D) → (pushedLineBundle L t D).sections),
-    IsBasePointFree (curveOf X L t) D → IsLMData L t D s → 0 < chi X (lmE _ s) →
+    IsCanonicalDivisor (curveOf X L t) K → IsBasePointFree (curveOf X L t) D →
+    IsLMData L t D s → 0 < chi X (lmE _ s) →
     ∀ can : lmE _ s ⟶ pushedLineBundle L t (K - D), Epi can →
     ∀ φ : lmE _ s ⟶ pushedLineBundle L t (K - D), φ ≠ 0 →
       IsHomogeneous X (kernel φ) → IsUnipotent (kernel φ) →
@@ -224,7 +203,7 @@ injective on the generic one (Prop. 1.8 [Pareschi], Cor. 1.9, Lemma 1.10).
 >
 > CA: `OpenInfinitesimalCriterion`: `9Y8R3hLr8onsh9ZyAPBV2yNDgfapZLKEGnpDygvPVZtC` (open)
 
-<details><summary>Lean: <code>AbelianPetri.InfinitesimalCriterion</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479/AbelianPetri/GenericPetri.lean#L113">GenericPetri.lean:113</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.InfinitesimalCriterion</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2c1247c71a26a1021c91faaf88567acbccf5319b/AbelianPetri/GenericPetri.lean#L113">GenericPetri.lean:113</a>)</summary>
 
 ```lean
 def InfinitesimalCriterion (X : Over (Spec (.of ℂ))) (L : X.left.Modules) (n : ℕ) : Prop :=
@@ -234,4 +213,4 @@ def InfinitesimalCriterion (X : Over (Spec (.of ℂ))) (L : X.left.Modules) (n :
 </details>
 
 ---
-*Generated from [AbelianPetri@3c1d9b5e](https://github.com/marcellop71/AbelianPetri/tree/3c1d9b5e836c4c4f6d98c146ef21d4f5c4d28479) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@2c1247c7](https://github.com/marcellop71/AbelianPetri/tree/2c1247c71a26a1021c91faaf88567acbccf5319b) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
