@@ -14,12 +14,12 @@ project stating it over the same definitions, the status follows from the ids al
 
 | declaration | status | statement id |
 |---|---|---|
-| `Sard.corollary19_of_decomposed` | conditional on 1 open points | `2yzsNPFtpmnJjQ5Zx389ALgRWLQtchUbBMgVJAnm4c9G` |
-| `mainTheorem_of_56` | conditional on 1 open points | `9RyFHatVkhrBWke9TDs4rjUSQUaARTNJtzBZkjtZfaE1` |
-| `mainTheorem_of_57` | conditional on 1 open points | `2hgUfH8t4w8wp8oKKRjmT2p9xjmSfKFGpR4YLFNNxr1o` |
-| [Paris 2000](Home#main) | conditional on 6 open points | `9fJ5BzGFQTiUPWd2MA5UnN8WW9hNx89HhrdNgoKM8aCV` |
+| `Sard.corollary19_of_decomposed` | conditional on 1 open points | `BihcXSPfhdYpkpSQPBeDiZNnSHoHxRkrcsqwC255aVNK` |
+| `mainTheorem_of_56` | conditional on 1 open points | `CYgD4aPKnj9omQNcfEWCGgkNMpRfoayNRfFVrX9ZMb8e` |
+| `mainTheorem_of_57` | conditional on 1 open points | `89G1X7L3HAym29gLAGHQpGbdeNmqXKR4oLaBUDmCXacV` |
+| [Paris 2000](Home#main) | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
-| `mainTheorem_of_openPoints_class` | conditional on 6 open points | `E2wWPc2Nxu88729mknGgjdfrPBgqzjPmopiBQ1X6qBQv` |
+| `mainTheorem_of_openPoints_class` | conditional on 6 open points | `AiuxhT9RH38LPcggVHVzeyMrKfhmiU7zLn74wXn83puj` |
 | `mainTheorem_of_openPoints_cokernel` | conditional on 4 open points | `imPymc4ex7Sze7WAq3rrgvFK6abiCoDmfEncmRR2qU1` |
 | `mainTheorem_of_openPoints_deformations` | conditional on 4 open points | `HqMV2Tnasa3DEyvSHq2JLtSU99rukipbXe1KR1Kbg9WC` |
 | `mainTheorem_of_openPoints_five` | conditional on 5 open points | `BxWPuVY7Cf3awE7Z3FTjzw7QgwrFmyJmSEKCop7p8uuL` |
@@ -43,7 +43,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenMukaiKernelHomogeneous` | open | `5KYqAWCZj8iiLqMKpF8injgiK4SFsL78aKkAxhhh4Y1t` |
 | `OpenPareschi18` | open | `3fAjExDgwoxZsrxqwTQwzne2P4t9Bri5Qk73ZM35svJM` |
 | `OpenPareschi18Normal` | open | `547Nj43iEBVMtr32wtyPGL7Jw9h3PG35sDMrcQPfQ3gC` |
-| `OpenPareschi18NormalSpan` | open | `6yosVKxQUzutgFB4gNZx7cf6baho8FXKeSXRMtkAP4hn` |
+| `OpenPareschi18NormalSpan` | open | `Aws1KPSorAXzPN8fTFwEvaQDxfj3dyzw8mUNd72w2cof` |
 | `OpenProp314` | open | `2GhUzqMC9hYrUvetagiKXgpKKj2v67dcJbjHDcepjgjo` |
 | `OpenProp315` | open | `82rLAicrKKYC1mQ9TKAZvS4myGAKfkh9BYPZww6q5bnj` |
 | `OpenSardStep` | open | `31LR4hMeMFxaKuJj1r5tspU787iv7BQGEsn9cdBoLwmA` |
@@ -196,4 +196,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@14f96619](https://github.com/marcellop71/AbelianPetri/tree/14f966199baeb63899b83882f9a93e68717adf6f) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@0eb6c670](https://github.com/marcellop71/AbelianPetri/tree/0eb6c67075a2d34a87b34a52d536a3f2fd64db9b) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
