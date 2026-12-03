@@ -1,6 +1,6 @@
 # The named statements
 
-These six propositions are what the theorem still rests on. Everything else is proved:
+These seven propositions are what the theorem still rests on. Everything else is proved:
 among other things [Prop. 2.1](Results#lmstab), [stable extensions](Results#ext),
 [Bogomolov's inequality](Results#bog), [Prop. 3.15](Results#p315), whose new proof makes
 Mukai's theorem and Prop. 3.14 unnecessary, and [Lemma 1.10](Results#l110). Each is stated in
@@ -14,18 +14,20 @@ published as a CA open point (`OpenPoints.lean`).
 ### Named statement (The canonical sequence)
 
 For $`K`$ canonical, the map $`\iota \colon H^0(A)^\vee \otimes \mathcal{O}_X \to E_{C,A}`$ dual to
-$`E^\vee \subset H^0(A) \otimes \mathcal{O}_X`$ is injective and its cokernel is $`i_*N`$ for a sheaf
-$`N`$ on $`C`$, a line bundle (all [proved](Results#cs)). The statement: $`N \otimes A \cong L|_C`$; classically $`\mathcal{E}xt^1(i_*A, \mathcal{O}_X) \cong i_*(A^\vee \otimes K_C)`$ (p. 8, §3). Then
-$`0 \to \mathcal{O}_X^h \to E_{C,A} \to i_*(A^\vee \otimes K_C) \to 0`$ is exact.
+$`E^\vee \subset H^0(A) \otimes \mathcal{O}_X`$ is injective, its cokernel is $`i_*N`$ for a line
+bundle $`N`$ on $`C`$ of degree $`\deg K_C - \deg A`$ (all [proved](Results#cs)). The statement: there
+is a nonzero map $`N \otimes A \to L|_C`$. Equal degrees then make it an isomorphism, so
+$`N \cong A^\vee \otimes K_C`$ and $`0 \to \mathcal{O}_X^h \to E_{C,A} \to i_*(A^\vee \otimes K_C) \to 0`$ is exact (classically, $`\mathcal{E}xt^1(i_*A, \mathcal{O}_X) \cong i_*(A^\vee \otimes K_C)`$,
+p. 8, §3).
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenCokernelClassInv`: `2Grzq1UqceQYscPKJupDt5F9EipUtGPgVAw2B3RFpfeV` (open)
+> CA: `OpenCokernelPairing`: `BzMTs2vLJJBYAXALhFEyqyWJ1e5xY8adRwnvPVsy9EML` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CokernelClassInv</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116/AbelianPetri/CokernelInvertible.lean#L345">CokernelInvertible.lean:345</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CokernelPairing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5/AbelianPetri/CokernelPairing.lean#L30">CokernelPairing.lean:30</a>)</summary>
 
 ```lean
-def CokernelClassInv (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
+def CokernelPairing (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
     (L : X.left.Modules) [Stacks.Ample.IsInvertibleModule X.left L] : Prop :=
   ∀ (t : Γ(L, ⊤)) [IsProper (curveOf X L t)] [Smooth (curveOf X L t)] [IsCurve ℂ (curveOf X L t)]
     [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
@@ -33,20 +35,14 @@ def CokernelClassInv (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
     (s : Fin (h0 (curveOf X L t) D) → (pushedLineBundle L t D).sections),
     IsCanonicalDivisor (curveOf X L t) K → IsBasePointFree (curveOf X L t) D →
     IsLMData L t D s →
-    ∀ (N : (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.Modules)
-      (hN : Stacks.SheafOfModules.IsInvertible
+    ∀ (N : (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.Modules),
+      Stacks.SheafOfModules.IsInvertible
         (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.sheaf.obj
-        (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.ringCatSheaf.property N),
+        (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.ringCatSheaf.property N →
       Nonempty ((Scheme.Modules.pushforward (curveι L t)).obj N ≅ cokernel (lmIota _ s)) →
-    ∃ (hM : Stacks.SheafOfModules.IsInvertible
-        (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.sheaf.obj
-        (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme.ringCatSheaf.property
-        ((Scheme.Modules.pullback (curveι L t)).obj L)),
-      (Stacks.SheafOfModules.picardClass _ _ N hN :
-          Stacks.Picard.ofScheme (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme) +
-          divisorClass (curveOf X L t) D =
-        (Stacks.SheafOfModules.picardClass _ _ _ hM :
-          Stacks.Picard.ofScheme (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme)
+    ∃ γ : curveTensor N (Stacks.Picard.picardRepresentative _
+        (divisorClass (curveOf X L t) D)).obj ⟶ (Scheme.Modules.pullback (curveι L t)).obj L,
+      γ ≠ 0
 ```
 
 </details>
@@ -72,7 +68,7 @@ $`K(L) \cong (\mathbb{Z}/2)^2`$ and $`L^2 = 4`$, so the members meet transversal
 >
 > CA: `OpenBaseLocus`: `EVjENqpQc39DAPqxEA2zRQ3EjrjAxfjPiWcABcUYEK4q` (open)
 
-<details><summary>Lean: <code>AbelianPetri.BaseLocus</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116/AbelianPetri/SimpleBasePoints.lean#L646">SimpleBasePoints.lean:646</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.BaseLocus</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5/AbelianPetri/SimpleBasePoints.lean#L646">SimpleBasePoints.lean:646</a>)</summary>
 
 ```lean
 def BaseLocus (X : Over (Spec (.of ℂ))) (L : X.left.Modules)
@@ -84,68 +80,89 @@ def BaseLocus (X : Over (Spec (.of ℂ))) (L : X.left.Modules)
 
 <a id="sard"></a>
 
-### Named statement (A Brill–Noether family over $`L`$)
+### Named statement (Brill–Noether pieces over $`L`$)
 
-In coordinates on $`H^0(L)`$ there is a scheme $`W`$ of finite type over $`\mathbb{A}^n`$ (the relative
-$`W^r_d`$ over the curves of the linear system) whose points cover the curves on which the Petri
-map fails, such that at a point of $`W`$ where every tangent direction of $`\mathbb{A}^n`$ lifts, the
-curve fails with a line bundle $`A`$ that extends with all its sections along every deformation
-$`V(t + \varepsilon u)`$.
+In coordinates on $`H^0(L)`$, for each $`(r, d)`$ there is a scheme $`W`$ of finite type over
+$`\mathbb{A}^n`$ (the relative $`W^r_d`$ over the curves of the linear system) whose points cover the
+curves on which the Petri map fails with $`h^0(A) = r + 1`$, $`\deg A = d`$, such that at a point of
+$`W`$ where every tangent direction of $`\mathbb{A}^n`$ lifts, the curve fails with a line bundle $`A`$
+that extends with all its sections along every deformation $`V(t + \varepsilon u)`$.
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenExistsBNFamily`: `51UG54oPrdAHfCfGoGWoMgBMEimrAMCcC9CCgv3rXDY8` (open)
+> CA: `OpenExistsBNPieces`: `FNvhMZhGPJz2w4mFHdEzJw2RCqVnk3b68GxKLm6sn67A` (open)
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116/AbelianPetri/SardDecomposition.lean#L450">SardDecomposition.lean:450</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNPieces</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5/AbelianPetri/SardStrata.lean#L337">SardStrata.lean:337</a>)</summary>
 
 ```lean
-def ExistsBNFamily : Prop := ∀ b : Fin n → Γ(L, ⊤), IsCoordBasis X L b → Nonempty (BNFamily X L n b)
+def ExistsBNPieces : Prop :=
+  ∀ b : Fin n → Γ(L, ⊤), IsCoordBasis X L b → ∀ r d : ℕ, 1 ≤ r → d < n →
+    Nonempty (BNPiece X L n b r d)
 ```
 
 </details>
 
-<a id="smooth"></a>
+<a id="deg"></a>
 
-### Named statement (Generic smoothness at a point)
+### Named statement (A degree bound)
 
-A scheme of finite type over $`\mathbb{C}`$ mapping to $`\mathbb{A}^m`$, whose complex points have
-Zariski-dense image, has a complex point of a piece smooth over $`\mathbb{A}^m`$.
+On a smooth projective curve, $`h^0(D) \ge 1`$ implies $`h^0(D) \le \deg D + 1`$.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsSmoothPiece</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116/AbelianPetri/SardDecomposition.lean#L297">SardDecomposition.lean:297</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.DegreeBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5/AbelianPetri/SardStrata.lean#L342">SardStrata.lean:342</a>)</summary>
 
 ```lean
-def ExistsSmoothPiece : Prop :=
-  ∀ (m : ℕ) (W : Scheme.{0}) (s : W ⟶ Spec (.of ℂ)) [LocallyOfFiniteType s] [QuasiCompact s]
-    (p : W ⟶ affSp m), p ≫ affStr m = s → PointsDense s p →
-    ∃ (V : Scheme.{0}) (ι : V ⟶ W) (c : Fin m → ℂ) (v : Spec (.of ℂ) ⟶ V)
-      (_ : LocallyOfFinitePresentation (ι ≫ p)),
-      v ≫ ι ≫ s = 𝟙 _ ∧ v ≫ ι ≫ p = evalPt c ∧ ∀ x, v x ∈ (ι ≫ p).smoothLocus
+def DegreeBound : Prop :=
+  ∀ {C : Scheme.{0}} (f : C ⟶ Spec (.of ℂ)) [IsProper f] [Smooth f] [IsCurve ℂ f]
+    [IsLocallyNoetherian C] (D : ClosedPoint C →₀ ℤ), 1 ≤ h0 f D → (h0 f D : ℤ) ≤ divDeg D + 1
+```
+
+</details>
+
+<a id="lb"></a>
+
+### Named statement (Sections of $`\mathcal{O}(D)`$)
+
+On $`C \in |L|`$ smooth, $`h^0`$ of the line bundle of a divisor $`D`$ is $`\dim L(D)`$.
+
+> **Named statement**, not yet proved.
+>
+> CA: `OpenLineBundleH0`: `23G79ggzU6KsS2cLT6qyJwn1VFA17LNgrVUFbkxKVi3i` (open)
+
+<details><summary>Lean: <code>AbelianPetri.LineBundleH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5/AbelianPetri/SardStrata.lean#L267">SardStrata.lean:267</a>)</summary>
+
+```lean
+def LineBundleH0 : Prop :=
+  ∀ (t : Γ(L, ⊤)) [IsProper (curveOf X L t)] [Smooth (curveOf X L t)] [IsCurve ℂ (curveOf X L t)]
+    [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
+    (D : ClosedPoint (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme →₀ ℤ),
+    Module.finrank ℂ (cohomologyOverField ℂ (curveOf X L t) (lineBundle L t D) 0) =
+      h0 (curveOf X L t) D
 ```
 
 </details>
 
 <a id="triv"></a>
 
-### Named statement (Trivial deformations)
+### Named statement (Flat base change for $`H^0`$)
 
-On $`C \times \operatorname{Spec} \mathbb{C}[\varepsilon]`$ every line bundle extends with all its
-sections.
+On $`C \times \operatorname{Spec} \mathbb{C}[\varepsilon]`$, $`C`$ proper, $`h^0`$ of a line bundle pulled
+back from $`C`$ is $`2\,h^0`$; so along a trivial deformation every line bundle extends with all
+its sections.
 
 > **Named statement**, not yet proved.
->
-> CA: `OpenTrivialExtends`: `3aQ3aGJTAwZJRkQc4yARSuhNmrzY1VXX138aQQhqAAoz` (open)
 
-<details><summary>Lean: <code>AbelianPetri.TrivialExtends</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116/AbelianPetri/SardDecomposition.lean#L97">SardDecomposition.lean:97</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.TrivialH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5/AbelianPetri/SardStrata.lean#L276">SardStrata.lean:276</a>)</summary>
 
 ```lean
-def TrivialExtends : Prop :=
-  ∀ (t : Γ(L, ⊤)) [IsProper (curveOf X L t)] [Smooth (curveOf X L t)] [IsCurve ℂ (curveOf X L t)]
-    [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
-    (v : EmbeddedFirstOrder X L t), IsTrivialDeformation v →
-    ∀ D : ClosedPoint (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme →₀ ℤ,
-      ExtendsWithSections v D
+def TrivialH0 : Prop :=
+  ∀ {C : Scheme.{0}} (fC : C ⟶ Spec (.of ℂ)) [IsProper fC] (F : C.Modules)
+    [Stacks.Ample.IsInvertibleModule C F] {Z : Scheme.{0}} (e : Z ≅ pullback fC dualStructure)
+    (f : Z ⟶ Spec (.of ℂ)), f = e.hom ≫ pullback.snd fC dualStructure ≫ dualStructure →
+    Module.finrank ℂ (cohomologyOverField ℂ f
+      ((Scheme.Modules.pullback (e.hom ≫ pullback.fst fC dualStructure)).obj F) 0) =
+      2 * Module.finrank ℂ (cohomologyOverField ℂ fC F 0)
 ```
 
 </details>
@@ -166,7 +183,7 @@ and abstractly trivial ones (vector fields of $`X`$); together they span $`H^0(N
 >
 > CA: `OpenPareschi18NormalSpan`: `Aws1KPSorAXzPN8fTFwEvaQDxfj3dyzw8mUNd72w2cof` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18NormalSpan</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116/AbelianPetri/SardDecomposition.lean#L132">SardDecomposition.lean:132</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18NormalSpan</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5/AbelianPetri/SardDecomposition.lean#L132">SardDecomposition.lean:132</a>)</summary>
 
 ```lean
 def Pareschi18NormalSpan (n : ℕ) : Prop :=
@@ -190,4 +207,4 @@ def Pareschi18NormalSpan (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@3e6b8e15](https://github.com/marcellop71/AbelianPetri/tree/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@a711c2ea](https://github.com/marcellop71/AbelianPetri/tree/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

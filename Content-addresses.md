@@ -14,16 +14,17 @@ project stating it over the same definitions, the status follows from the ids al
 
 | declaration | status | statement id |
 |---|---|---|
-| `Sard.corollary19_of_decomposed` | conditional on 1 open points | `BihcXSPfhdYpkpSQPBeDiZNnSHoHxRkrcsqwC255aVNK` |
-| `mainTheorem_of_56` | conditional on 1 open points | `CYgD4aPKnj9omQNcfEWCGgkNMpRfoayNRfFVrX9ZMb8e` |
-| `mainTheorem_of_57` | conditional on 1 open points | `89G1X7L3HAym29gLAGHQpGbdeNmqXKR4oLaBUDmCXacV` |
-| `mainTheorem_of_58` | conditional on 1 open points | `EPpp57B4MAret1oViA86egp5LmgythUgpG9sJEZYN95t` |
-| [Paris 2000](Home#main) | conditional on 6 open points | `6eichW3mE9G9dgBxXX3RLsUyEDHUFvy2WZ3Ni7pE5VK2` |
+| `Sard.trivialExtends_of` | conditional on 1 open points | `7VNQ928VL1ab8ZkGB2cRSUHEFE73T5R2XiWVdQvVZMjN` |
+| `mainTheorem_of_59` | conditional on 2 open points | `D9oxRdsfPCMjWBhgqFqB5NGmDUzFe7WcqsGaRzwuPGH5` |
+| `mainTheorem_of_60` | conditional on 2 open points | `C9rctAq1gRpSPH6GR4i7Wst72QbYyXnZ7pzZuy76A3Ek` |
+| [Paris 2000](Home#main) | conditional on 7 open points | `4wg3yz6yyN9nw1Qzqnytzsv1Qim7EAgcCe6Jh7DE9tws` |
 | `mainTheorem_of_openPoints_bertini` | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
 | `mainTheorem_of_openPoints_class` | conditional on 6 open points | `AiuxhT9RH38LPcggVHVzeyMrKfhmiU7zLn74wXn83puj` |
+| `mainTheorem_of_openPoints_classInv` | conditional on 7 open points | `4sMgasFSXvCLxxAKaCm7Aon4GiMdmVwU9TY6N9pBe35K` |
 | `mainTheorem_of_openPoints_cokernel` | conditional on 4 open points | `imPymc4ex7Sze7WAq3rrgvFK6abiCoDmfEncmRR2qU1` |
 | `mainTheorem_of_openPoints_deformations` | conditional on 4 open points | `HqMV2Tnasa3DEyvSHq2JLtSU99rukipbXe1KR1Kbg9WC` |
+| `mainTheorem_of_openPoints_family` | conditional on 6 open points | `6eichW3mE9G9dgBxXX3RLsUyEDHUFvy2WZ3Ni7pE5VK2` |
 | `mainTheorem_of_openPoints_five` | conditional on 5 open points | `BxWPuVY7Cf3awE7Z3FTjzw7QgwrFmyJmSEKCop7p8uuL` |
 | `mainTheorem_of_openPoints_sard` | conditional on 4 open points | `9emDoXWyUaLMfBX1tRbV7yTLm1nqhKVzSW1dwZyPjPWY` |
 | `mainTheorem_of_openPoints_sequence` | conditional on 3 open points | `AfswTh7A5WQ3stmVAJfxeG1UTciWbM69PHGBw7JXD1J5` |
@@ -40,9 +41,12 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenCokernelClass` | open | `6kFX9rZA1UtJTL6tWMc1TieceDmJhMu1Bsuu4cuHaQYk` |
 | `OpenCokernelClassInv` | open | `2Grzq1UqceQYscPKJupDt5F9EipUtGPgVAw2B3RFpfeV` |
 | `OpenCokernelOnCurve` | open | `BErxECd1XUEGBJ4ZhDA9VbBDgFCwgjBWNMBvpR3AgszW` |
+| `OpenCokernelPairing` | open | `BzMTs2vLJJBYAXALhFEyqyWJ1e5xY8adRwnvPVsy9EML` |
 | `OpenExistsBNFamily` | open | `51UG54oPrdAHfCfGoGWoMgBMEimrAMCcC9CCgv3rXDY8` |
+| `OpenExistsBNPieces` | open | `FNvhMZhGPJz2w4mFHdEzJw2RCqVnk3b68GxKLm6sn67A` |
 | `OpenInfinitesimalCriterion` | open | `9Y8R3hLr8onsh9ZyAPBV2yNDgfapZLKEGnpDygvPVZtC` |
 | `OpenLMStableE` | open | `A4tBrwDqgxaFcRbSdVWpLJJjzhBtTZUmLfkEEzzk5CTR` |
+| `OpenLineBundleH0` | open | `23G79ggzU6KsS2cLT6qyJwn1VFA17LNgrVUFbkxKVi3i` |
 | `OpenMukaiKernelHomogeneous` | open | `5KYqAWCZj8iiLqMKpF8injgiK4SFsL78aKkAxhhh4Y1t` |
 | `OpenPareschi18` | open | `3fAjExDgwoxZsrxqwTQwzne2P4t9Bri5Qk73ZM35svJM` |
 | `OpenPareschi18Normal` | open | `547Nj43iEBVMtr32wtyPGL7Jw9h3PG35sDMrcQPfQ3gC` |
@@ -52,11 +56,13 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenSardStep` | open | `31LR4hMeMFxaKuJj1r5tspU787iv7BQGEsn9cdBoLwmA` |
 | `OpenSmoothGenerically` | open | `9NXxDvYSWqiafkzP5jPBjKLoGtbjX2ebhGaN8ESs6G2k` |
 | `OpenTrivialExtends` | open | `3aQ3aGJTAwZJRkQc4yARSuhNmrzY1VXX138aQQhqAAoz` |
-| `Sard.ExistsSmoothPiece` | open | `BNo4ZvxTEUSxCCcjTw21BbXDirSHnVNLz4EzyWd1Mt1g` |
+| `Sard.DegreeBound` | open | `5WczScWj8gXfgP1NPTCWW9r796yUWx4cAUJUxgitTvDB` |
+| `Sard.TrivialH0` | open | `AQ7B1Pvqu49Ajqa5ZE2jL57G5x5wUH9Du4fmdXVAMJVj` |
 | `Bogo.bogomolovSemistable_of_bogomolov` | proved | `97w91EyKzcn6bCG9n862vWUVpjp1fRKDT28J78UgFpNG` |
 | `Bogo.stableReflexiveReduction` | proved | `BDqfTKo8WYw4HQ6zMr41itcNQTQ47mKe3tv2QUfCTCAB` |
 | `CanSeq.canonicalSequence_of_cokernelOnCurve` | proved | `9hEDskBfbgD5SmRrokJBL7SRVa9rkWQT8xQsgk6KXgMG` |
 | `CanSeq.chi_cokernel_lmIota` | proved | `CWq8MdsABqYwqqoahxceDbDF1L662DM5uesLpe8udHf6` |
+| `CanSeq.cokernelClassInv_of_pairing` | proved | `GKRrpCXv4dy59kcWchwebwDFMG6scYRHLFDKg3KxXLU7` |
 | `CanSeq.cokernelOnCurve_of_class` | proved | `8ZpyXsqkSqran5Q4LdXF1ZKiDCWg3ReGzQ2XT3nCgyEX` |
 | `CanSeq.cokernel_lmIota_mem_essImage` | proved | `8CPLd1wvZXdEuXZPDymHNcRRQaRD18KQkn535G26HXYw` |
 | `CanSeq.essImage_of_germ` | proved | `7bQZxGFcvrVVZjSTkCpAraMkmgZQQ98HXe7ZjhWEy153` |
@@ -88,6 +94,8 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenLMStability` | proved | `2PiLquc8oTsRixXtfkjjEKzjKsM4HNLiGyjrWTa3YhVE` |
 | `P315.homIsOne_of_canonicalSequence` | proved | `AGQGMBwpQrei9Ydv4Xecxc9yd4xbsMJYfQauSLnc4w98` |
 | `P315.prop315_of_canonicalSequence` | proved | `pZB3dmM7vFcJ5BycXDHMKCQ6tVyvMFPi1Qy25vcfoN2` |
+| `Sard.ExistsSmoothPiece` | proved | `BNo4ZvxTEUSxCCcjTw21BbXDirSHnVNLz4EzyWd1Mt1g` |
+| `Sard.corollary19_of_decomposed` | conditional on 1 open points | `BihcXSPfhdYpkpSQPBeDiZNnSHoHxRkrcsqwC255aVNK` |
 | `Sard.liftAtSmoothPoint` | proved | `Ci7FYZtavUsDPZt4fbe2x6VnsBj8M9Sy4UQb7tRWhdKY` |
 | `SimpleBertini.forGeneral_smooth_of_simpleBasePoints` | proved | `FPNPUK2Dc5bS8D2PqoTLq18ApJmL4wp7tCwovY2B2BRc` |
 | [Adjunction](Results#r-adj) | proved | `9t7yZFvAcmunX4RiuLTgUtwQtXCkxAZTyEZHaXTfbyTT` |
@@ -109,6 +117,7 @@ project stating it over the same definitions, the status follows from the ids al
 | [Degrees are divisible](Results#div) | proved | `Fcf4d1JawyRU6nnWPrQSCwbVmcrh13FJBcz11hTBMhqV` |
 | `divisorClass_canonical_eq_restriction` | proved | `3bKoG975ZMdo7vuEWr9A22e34hgFR8g5Umy5eLMooQct` |
 | [Elementary modification](The-argument#elem) | proved | `DXMqWJxNApFQM3DJpMf7snngS6YTY6bmT6pEuJhmgEA2` |
+| `existsSmoothPiece_proved` | proved | `EzVZXFD7b9u7Aok4R5XKrP9kNXQCKrEeoeJGYbFfjJKx` |
 | [The evaluation map is onto](Results#r-evalepi) | proved | `9ngBvz4L2Wd1ou3YAs2oGC26jBXSirVdacFhhBNnhCbR` |
 | [A base-point-free divisor generates its line bundle](Results#r-gen) | proved | `BiLR47D7Bgh8r7myL4UkEaQTsmzSH42icKEcH4HjpMvN` |
 | [Prop. 3.15: stable extensions](Results#ext) | proved | `3ozscbrSLYQ1qkwyzmGLXCw1Lg6PbGUzZwnTWc59M2QU` |
@@ -154,6 +163,9 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_53` | proved | `9MK7oVKznknY38DEQWf8mFBQhcfeQY7iLuLx7CSzPTfL` |
 | `mainTheorem_of_54` | proved | `41jNqprbwo8X86yiVc9zjwoUQTMwX8sCQtmw68Hfxh8X` |
 | `mainTheorem_of_55` | proved | `J1WxKym5J5FSd4Z37fdFXjZ3mmoQbHzNE38PQGYRTtNW` |
+| `mainTheorem_of_56` | conditional on 1 open points | `CYgD4aPKnj9omQNcfEWCGgkNMpRfoayNRfFVrX9ZMb8e` |
+| `mainTheorem_of_57` | conditional on 1 open points | `89G1X7L3HAym29gLAGHQpGbdeNmqXKR4oLaBUDmCXacV` |
+| `mainTheorem_of_58` | conditional on 1 open points | `EPpp57B4MAret1oViA86egp5LmgythUgpG9sJEZYN95t` |
 | [Injective endomorphisms](Results#r-monoend) | proved | `5F7mkdKhmPS868NCS6fkFyFXXRKBKe9VfUmoyLovqVJe` |
 | [The zero section is not a curve](Notes-on-the-thesis#zero) | proved | `5vj85smGtFxCdfoxvNGvQQEuHApZDXLa5r4HCEDEzxZR` |
 | `openBogomolovSemistable` | proved | `G3NppNFGVytXPUuJ19PUGjJJEHbv5joAL5p121AWjoMV` |
@@ -201,4 +213,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@3e6b8e15](https://github.com/marcellop71/AbelianPetri/tree/3e6b8e1571a0cce0b6d88b4ef08f50b3a7d4b116) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@a711c2ea](https://github.com/marcellop71/AbelianPetri/tree/a711c2ea3bfebba8b96fdc9b82d9dda22731b0b5) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
