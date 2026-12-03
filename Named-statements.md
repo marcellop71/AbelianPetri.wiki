@@ -1,6 +1,6 @@
 # The named statements
 
-These seven propositions are what the theorem still rests on. Everything else is proved:
+These six propositions are what the theorem still rests on. Everything else is proved:
 among other things [Prop. 2.1](Results#lmstab), [stable extensions](Results#ext),
 [Bogomolov's inequality](Results#bog), [Prop. 3.15](Results#p315), whose new proof makes
 Mukai's theorem and Prop. 3.14 unnecessary, and [Lemma 1.10](Results#l110). Each is stated in
@@ -9,35 +9,8 @@ published as a CA open point (`OpenPoints.lean`).
 
 ## A construction on the curve
 
-<a id="cs"></a>
-
-### Named statement (The canonical sequence)
-
-For $`K`$ canonical, the map $`\iota \colon H^0(A)^\vee \otimes \mathcal{O}_X \to E_{C,A}`$ is
-injective with cokernel $`i_*N`$, $`N`$ a line bundle on $`C`$ of degree $`\deg K_C - \deg A`$, and maps
-$`\varphi_k \colon N \to L|_C`$, one for each section of $`A`$, not all zero, satisfy the relation of
-$`E^\vee`$ on every stalk (all [proved](Results#cs)). The statement is general: for a closed
-immersion $`i`$, $`N`$ invertible and maps $`\varphi_k \colon N \to M`$, a relation
-$`\sum_k v_k \varphi_k = 0`$ that holds on stalks holds for the map
-$`\mathcal{O}^h \to i_*(M \otimes N^{-1})`$. Then $`A \cong L|_C \otimes N^{-1}`$, so $`N \cong A^\vee \otimes K_C`$ and $`0 \to \mathcal{O}_X^h \to E_{C,A} \to i_*(A^\vee \otimes K_C) \to 0`$ is exact.
-
-> **Named statement**, not yet proved.
-
-<details><summary>Lean: <code>AbelianPetri.StalkTwistRelation</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2607ecb3dce3b355d45df56749e2fb2607b9ff88/AbelianPetri/TwistFamilyProof.lean#L315">TwistFamilyProof.lean:315</a>)</summary>
-
-```lean
-def StalkTwistRelation : Prop :=
-  ∀ {Y C : Scheme.{0}} (i : C ⟶ Y) [IsClosedImmersion i] (N M : C.Modules)
-    [SheafOfModules.IsInvertible C.presheaf C.ringCatSheaf.2 N] {h : ℕ} (φ : Fin h → (N ⟶ M))
-    (F E : Y.Modules) (g : F ⟶ trivialSheaf Y h) (π : E ⟶ (Scheme.Modules.pushforward i).obj N),
-    Epi π →
-    (∀ (y : Y) (v : modStalk F y) (ψ : modStalk E y),
-      ∑ k, coordK y k (stalkHom g y v) •
-        stalkHom (π ≫ (Scheme.Modules.pushforward i).map (φ k)) y ψ = 0) →
-    g ≫ twistFamilyMap i φ = 0
-```
-
-</details>
+The canonical sequence $`0 \to \mathcal{O}_X^h \to E_{C,A} \to i_*(A^\vee \otimes K_C) \to 0`$ of
+chapter 3 is [proved](Results#cs).
 
 ## Chapter 1
 
@@ -70,7 +43,7 @@ $`\chi(\mathrm{pr}_1^* L \otimes \mathrm{pr}_2^* L^\vee) = \chi(L)\,\chi(L^\vee)
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ChiProduct</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2607ecb3dce3b355d45df56749e2fb2607b9ff88/AbelianPetri/KLRiemannRoch.lean#L44">KLRiemannRoch.lean:44</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiProduct</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/00c6751bf39958a9e3bc9d64766cef78e6f73c34/AbelianPetri/KLRiemannRoch.lean#L44">KLRiemannRoch.lean:44</a>)</summary>
 
 ```lean
 def ChiProduct : Prop :=
@@ -88,7 +61,7 @@ $`i = 2`$, with length one at each point.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2607ecb3dce3b355d45df56749e2fb2607b9ff88/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/00c6751bf39958a9e3bc9d64766cef78e6f73c34/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
 
 ```lean
 def ChiKernelLe : Prop := chi (X ⊗ X) (mumfordBundle X L) ≤ Nat.card (kernelSet X L)
@@ -110,7 +83,7 @@ universal curve restricted to $`u`$ with $`h^0 \ge 2h^0(A)`$ (Grauert on the red
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsPiecesUniversal</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2607ecb3dce3b355d45df56749e2fb2607b9ff88/AbelianPetri/SardUniversal.lean#L544">SardUniversal.lean:544</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsPiecesUniversal</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/00c6751bf39958a9e3bc9d64766cef78e6f73c34/AbelianPetri/SardUniversal.lean#L544">SardUniversal.lean:544</a>)</summary>
 
 ```lean
 def ExistsPiecesUniversal : Prop :=
@@ -131,7 +104,7 @@ $`\mathbb{A}^n`$ is $`V(t + \varepsilon u) \subset X \times \operatorname{Spec}\
 >
 > CA: `OpenUniversalCurveBaseChange`: `egD4eTKBvYHvrLut3yUW2kgYYJfCtxkAxtZMQC3BF8d` (open)
 
-<details><summary>Lean: <code>AbelianPetri.UniversalCurveBaseChange</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2607ecb3dce3b355d45df56749e2fb2607b9ff88/AbelianPetri/SardUniversal.lean#L506">SardUniversal.lean:506</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.UniversalCurveBaseChange</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/00c6751bf39958a9e3bc9d64766cef78e6f73c34/AbelianPetri/SardUniversal.lean#L506">SardUniversal.lean:506</a>)</summary>
 
 ```lean
 def UniversalCurveBaseChange [Stacks.Ample.IsInvertibleModule X.left L] : Prop :=
@@ -153,7 +126,7 @@ with all its sections.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.EpsSequence</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2607ecb3dce3b355d45df56749e2fb2607b9ff88/AbelianPetri/SardUniversal.lean#L202">SardUniversal.lean:202</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.EpsSequence</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/00c6751bf39958a9e3bc9d64766cef78e6f73c34/AbelianPetri/SardUniversal.lean#L202">SardUniversal.lean:202</a>)</summary>
 
 ```lean
 def EpsSequence : Prop :=
@@ -188,7 +161,7 @@ where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Se
 >
 > CA: `OpenPareschi18Split`: `9ezQq85SPTgUxXWLAuZWrFtDSP4chu9kHKibJQWQunm9` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2607ecb3dce3b355d45df56749e2fb2607b9ff88/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/00c6751bf39958a9e3bc9d64766cef78e6f73c34/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
 
 ```lean
 def Pareschi18Split (n : ℕ) : Prop :=
@@ -210,4 +183,4 @@ def Pareschi18Split (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@2607ecb3](https://github.com/marcellop71/AbelianPetri/tree/2607ecb3dce3b355d45df56749e2fb2607b9ff88) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@00c6751b](https://github.com/marcellop71/AbelianPetri/tree/00c6751bf39958a9e3bc9d64766cef78e6f73c34) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
