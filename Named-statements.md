@@ -1,6 +1,6 @@
 # The named statements
 
-These eleven propositions are what the theorem still rests on. Everything else is proved:
+These nine propositions are what the theorem still rests on. Everything else is proved:
 among other things [Prop. 2.1](Results#lmstab), [stable extensions](Results#ext),
 [Bogomolov's inequality](Results#bog), [Prop. 3.15](Results#p315), whose new proof makes
 Mukai's theorem and Prop. 3.14 unnecessary, and [Lemma 1.10](Results#l110). Each is stated in
@@ -24,7 +24,7 @@ by equal degrees, so $`N \cong A^\vee \otimes K_C`$ and $`0 \to \mathcal{O}_X^h 
 >
 > CA: `OpenTwistFamily`: `9gyBrf7XaJt1bmrZTjFtcSkRxLihEgWzTu9DMvkULWZi` (open)
 
-<details><summary>Lean: <code>AbelianPetri.TwistFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/4bd45fbb912d2e4e8426ed84abd3bcadd6414871/AbelianPetri/CokernelTwist.lean#L229">CokernelTwist.lean:229</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.TwistFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/CokernelTwist.lean#L229">CokernelTwist.lean:229</a>)</summary>
 
 ```lean
 def TwistFamily (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
@@ -58,74 +58,32 @@ simple points for $`n = 2`$; Bertini then gives a smooth generic $`C \in |L|`$. 
 since $`L \cdot W > 0`$ is divisible by $`L^2 = 2n`$ for every curve $`W`$). Two facts are used:
 
 Two members $`C_1`$, $`C_2`$ with no common curve component exist ([proved](Results#bert)); with
-$`Z = C_1 \cap C_2`$ and $`\mu(x)`$ the length of $`\mathcal{O}_{Z,x}`$, three facts bound the multiplicities:
+$`Z = C_1 \cap C_2`$ and $`\mu(x)`$ the length of $`\mathcal{O}_{Z,x}`$, the lengths are at least 1 and sum
+to at most $`\chi(\mathcal{O}_Z)`$, and length one makes $`x`$ a simple base point (both
+[proved](Results#bert)). Also $`L \cdot L = L \cdot C_1`$ (proved). What is left:
 
 <a id="len"></a>
 
-### Named statement (The Koszul identity)
+### Named statement (The cut on a curve)
 
-$`\chi(\mathcal{O}_Z) = L \cdot L`$, from $`0 \to L^{-2} \to L^{-1} \oplus L^{-1} \to \mathcal{O}_X \to \mathcal{O}_Z \to 0`$.
+On $`C_1`$: $`L \cdot C_1 = \chi(\mathcal{O}_{C_1 \cap C_2})`$, i.e. $`s_2|_{C_1}`$ cuts out $`C_1 \cap C_2`$ as an
+effective Cartier divisor on $`C_1`$.
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenKoszulIdentity`: `G2PP1NfVnuHV4A5RW2vAzTWoSH1GAsL5hwL8FLdqUJpe` (open)
+> CA: `OpenCurveCut`: `AahA5nruk6DUd5sU1sBEVT4AJwjV65rap8cEuVjtCj4k` (open)
 
-<details><summary>Lean: <code>AbelianPetri.KoszulIdentity</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/4bd45fbb912d2e4e8426ed84abd3bcadd6414871/AbelianPetri/LengthBound.lean#L56">LengthBound.lean:56</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CurveCut</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/Koszul.lean#L67">Koszul.lean:67</a>)</summary>
 
 ```lean
-def KoszulIdentity (hd : topologicalKrullDim X.left ≤ ((2 : ℕ) : WithBot ℕ∞)) : Prop :=
-  ∀ s₁ s₂ : Γ(L, ⊤), s₁ ≠ 0 → s₂ ≠ 0 →
+def CurveCut (hd : topologicalKrullDim X.left ≤ ((2 : ℕ) : WithBot ℕ∞)) : Prop :=
+  ∀ (s₁ s₂ : Γ(L, ⊤)) (hs₁ : s₁ ≠ 0), s₂ ≠ 0 →
     (∀ x ∈ ((meet L s₁ s₂).support : Set X.left), IsClosed ({x} : Set X.left)) →
-    chi X (structSheaf (meet L s₁ s₂)) = intersectionNumber ℂ X.hom (𝟙 X.left) 2 hd ![L, L]
-```
-
-</details>
-
-<a id="zdl"></a>
-
-### Named statement (Lengths)
-
-On a subscheme with finitely many points the lengths are at least 1 on the support and sum to at
-most $`\chi(\mathcal{O}_Z)`$.
-
-> **Named statement**, not yet proved.
->
-> CA: `OpenZeroDimLength`: `GuLeo9ZjsRumPQcibG5yfGBmEKWX4rTZS8ggvMWaN38S` (open)
-
-<details><summary>Lean: <code>AbelianPetri.ZeroDimLength</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/4bd45fbb912d2e4e8426ed84abd3bcadd6414871/AbelianPetri/LengthBound.lean#L49">LengthBound.lean:49</a>)</summary>
-
-```lean
-def ZeroDimLength : Prop :=
-  ∀ Z : X.left.IdealSheafData, (∀ x ∈ (Z.support : Set X.left), IsClosed ({x} : Set X.left)) →
-    (∀ x ∈ (Z.support : Set X.left), 1 ≤ len Z x) ∧
-    ∀ s : Finset X.left, (↑s : Set X.left) ⊆ Z.support → ∑ x ∈ s, len Z x ≤ chi X (structSheaf Z)
-```
-
-</details>
-
-<a id="llo"></a>
-
-### Named statement (Length one)
-
-At a point where $`\mathcal{O}_{Z,x}`$ has length one, the local equations $`f_1, f_2`$ of the two
-members generate the maximal ideal. Then some equation is not in $`\mathfrak{m}_x^2`$ (proved, by
-Nakayama): the point is a simple base point.
-
-> **Named statement**, not yet proved.
->
-> CA: `OpenLocalLengthOne`: `8rw6mqjPo2MjRBamXg6PwaSH5Xb8CSPPr4NPQ3b5vfR8` (open)
-
-<details><summary>Lean: <code>AbelianPetri.LocalLengthOne</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/4bd45fbb912d2e4e8426ed84abd3bcadd6414871/AbelianPetri/LengthBound.lean#L191">LengthBound.lean:191</a>)</summary>
-
-```lean
-def LocalLengthOne : Prop :=
-  ∀ [FiniteDimensional ℂ (globalSections ℂ X.hom L)] (w₁ w₂ : (GenericAlg.sectionsFamily X L).V)
-    (c : (GenericAlg.sectionsFamily X L).Chart) (x : c.U.toScheme), w₁ ≠ 0 → w₂ ≠ 0 →
-    (∀ x ∈ ((meet L w₁ w₂).support : Set X.left), IsClosed ({x} : Set X.left)) →
-    c.U.ι x ∈ ((meet L w₁ w₂).support : Set X.left) → len (meet L w₁ w₂) (c.U.ι x) = 1 →
-    ∃ s ∉ (c.U.toScheme.toSpecΓ x).asIdeal, ∀ p ∈ (c.U.toScheme.toSpecΓ x).asIdeal,
-      s * p ∈ Ideal.span {FamilyDivisors.chartFunction c.triv w₁,
-        FamilyDivisors.chartFunction c.triv w₂}
+    haveI := isEffectiveCartierDivisor_zeroScheme L s₁ hs₁
+    intersectionNumber ℂ X.hom ((zeroScheme X.left L s₁).subschemeι ≫ 𝟙 X.left) 1
+        (topologicalKrullDim_subscheme_le_of_isEffectiveCartierDivisor_of_isProper ℂ X.hom
+          (𝟙 X.left) 1 hd (zeroScheme X.left L s₁)) (fun t : Fin 1 => ![L, L] t.succ) =
+      chi X (structSheaf (meet L s₁ s₂))
 ```
 
 </details>
@@ -144,7 +102,7 @@ $`\chi(\mathrm{pr}_1^* L \otimes \mathrm{pr}_2^* L^\vee) = \chi(L)\,\chi(L^\vee)
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ChiProduct</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/4bd45fbb912d2e4e8426ed84abd3bcadd6414871/AbelianPetri/KLRiemannRoch.lean#L44">KLRiemannRoch.lean:44</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiProduct</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/KLRiemannRoch.lean#L44">KLRiemannRoch.lean:44</a>)</summary>
 
 ```lean
 def ChiProduct : Prop :=
@@ -162,7 +120,7 @@ $`i = 2`$, with length one at each point.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/4bd45fbb912d2e4e8426ed84abd3bcadd6414871/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiKernelLe</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/KLRiemannRoch.lean#L62">KLRiemannRoch.lean:62</a>)</summary>
 
 ```lean
 def ChiKernelLe : Prop := chi (X ⊗ X) (mumfordBundle X L) ≤ Nat.card (kernelSet X L)
@@ -182,7 +140,7 @@ extension $`A_\varepsilon`$ along $`V(t + \varepsilon u)`$ with $`h^0(A_\varepsi
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsPiecesWithTangentBounds</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/4bd45fbb912d2e4e8426ed84abd3bcadd6414871/AbelianPetri/SardBaseChange.lean#L364">SardBaseChange.lean:364</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsPiecesWithTangentBounds</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/SardBaseChange.lean#L364">SardBaseChange.lean:364</a>)</summary>
 
 ```lean
 def ExistsPiecesWithTangentBounds : Prop :=
@@ -202,7 +160,7 @@ statement, $`A`$ extends with all its sections.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.H0EpsUpperBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/4bd45fbb912d2e4e8426ed84abd3bcadd6414871/AbelianPetri/SardBaseChange.lean#L297">SardBaseChange.lean:297</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.H0EpsUpperBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/SardBaseChange.lean#L297">SardBaseChange.lean:297</a>)</summary>
 
 ```lean
 def H0EpsUpperBound : Prop :=
@@ -231,7 +189,7 @@ If $`V(a + \varepsilon w)`$ is a first-order deformation of $`C_t`$, then $`V(a)
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ZeroSchemeClosedFibre</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/4bd45fbb912d2e4e8426ed84abd3bcadd6414871/AbelianPetri/SardBaseChange.lean#L237">SardBaseChange.lean:237</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ZeroSchemeClosedFibre</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/SardBaseChange.lean#L237">SardBaseChange.lean:237</a>)</summary>
 
 ```lean
 def ZeroSchemeClosedFibre : Prop :=
@@ -258,7 +216,7 @@ unit.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.SameZeroSchemeUnit</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/4bd45fbb912d2e4e8426ed84abd3bcadd6414871/AbelianPetri/SardBaseChange.lean#L252">SardBaseChange.lean:252</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.SameZeroSchemeUnit</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/SardBaseChange.lean#L252">SardBaseChange.lean:252</a>)</summary>
 
 ```lean
 def SameZeroSchemeUnit : Prop :=
@@ -286,7 +244,7 @@ where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Se
 >
 > CA: `OpenPareschi18Split`: `9ezQq85SPTgUxXWLAuZWrFtDSP4chu9kHKibJQWQunm9` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/4bd45fbb912d2e4e8426ed84abd3bcadd6414871/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
 
 ```lean
 def Pareschi18Split (n : ℕ) : Prop :=
@@ -308,4 +266,4 @@ def Pareschi18Split (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@4bd45fbb](https://github.com/marcellop71/AbelianPetri/tree/4bd45fbb912d2e4e8426ed84abd3bcadd6414871) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@c973b1a3](https://github.com/marcellop71/AbelianPetri/tree/c973b1a3f6b310c45c2fb5275e2ee490f13a2f4f) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
