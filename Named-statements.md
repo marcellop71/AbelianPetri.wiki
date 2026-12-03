@@ -1,6 +1,6 @@
 # The named statements
 
-These four propositions are what the theorem still rests on. Everything else is proved:
+These six propositions are what the theorem still rests on. Everything else is proved:
 among other things [Prop. 2.1](Results#lmstab), [stable extensions](Results#ext),
 [Bogomolov's inequality](Results#bog), [Prop. 3.15](Results#p315), whose new proof makes
 Mukai's theorem and Prop. 3.14 unnecessary, and [Lemma 1.10](Results#l110). Each is stated in
@@ -23,7 +23,7 @@ $`0 \to \mathcal{O}_X^h \to E_{C,A} \to i_*(A^\vee \otimes K_C) \to 0`$ is exact
 >
 > CA: `OpenCokernelClass`: `6kFX9rZA1UtJTL6tWMc1TieceDmJhMu1Bsuu4cuHaQYk` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CokernelClass</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/33c84ebb83c282275161ddbeb7b29b6ddb636072/AbelianPetri/CokernelImage.lean#L293">CokernelImage.lean:293</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CokernelClass</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/764aa62f8553b4667044e499eb1556ae9fdeba35/AbelianPetri/CokernelImage.lean#L293">CokernelImage.lean:293</a>)</summary>
 
 ```lean
 def CokernelClass (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
@@ -54,7 +54,9 @@ def CokernelClass (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
 
 ## Chapter 1
 
-The infinitesimal criterion is proved from three statements ([below](Results#l110)).
+The infinitesimal criterion is proved from the statements below ([how](Results#l110)). The
+family argument of Cor. 1.9 runs over $`|L|`$ alone: deformations of $`C`$ that translate it are
+abstractly trivial, so $`A`$ extends along them for free.
 
 <a id="bert"></a>
 
@@ -69,7 +71,7 @@ $`C \in |L|`$ is smooth of genus $`n + 1`$.
 >
 > CA: `OpenBertiniInput`: `4pnXyLsLPUjANzijj9XukAqq9kwDdLdEisDjmg36Lhb1` (open)
 
-<details><summary>Lean: <code>AbelianPetri.BertiniInput</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/33c84ebb83c282275161ddbeb7b29b6ddb636072/AbelianPetri/CharZeroBertini.lean#L877">CharZeroBertini.lean:877</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.BertiniInput</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/764aa62f8553b4667044e499eb1556ae9fdeba35/AbelianPetri/CharZeroBertini.lean#L877">CharZeroBertini.lean:877</a>)</summary>
 
 ```lean
 def BertiniInput (X : Over (Spec (.of ℂ))) (L : X.left.Modules)
@@ -81,30 +83,68 @@ def BertiniInput (X : Over (Spec (.of ℂ))) (L : X.left.Modules)
 
 <a id="sard"></a>
 
-### Named statement (Cor. 1.9, the family half)
+### Named statement (A Brill–Noether family over $`L`$)
 
-If the Petri map fails to be injective on a Zariski-dense set of curves $`C \in |L|`$, there is a
-failing $`(C, A)`$ at which every first-order deformation of $`C`$ in $`X`$ carries $`A`$ along with all
-its sections. (A smooth point of a component of $`W^r_d`$ dominating the curves; the deformations
-include the translates of $`C`$, which $`|L|`$ alone does not reach.)
+In coordinates on $`H^0(L)`$ there is a scheme $`W`$ of finite type over $`\mathbb{A}^n`$ (the relative
+$`W^r_d`$ over the curves of the linear system) whose points cover the curves on which the Petri
+map fails, such that at a point of $`W`$ where every tangent direction of $`\mathbb{A}^n`$ lifts, the
+curve fails with a line bundle $`A`$ that extends with all its sections along every deformation
+$`V(t + \varepsilon u)`$.
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenSardStep`: `31LR4hMeMFxaKuJj1r5tspU787iv7BQGEsn9cdBoLwmA` (open)
+> CA: `OpenExistsBNFamily`: `51UG54oPrdAHfCfGoGWoMgBMEimrAMCcC9CCgv3rXDY8` (open)
 
-<details><summary>Lean: <code>AbelianPetri.SardStep</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/33c84ebb83c282275161ddbeb7b29b6ddb636072/AbelianPetri/InfinitesimalProof.lean#L119">InfinitesimalProof.lean:119</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/764aa62f8553b4667044e499eb1556ae9fdeba35/AbelianPetri/SardDecomposition.lean#L446">SardDecomposition.lean:446</a>)</summary>
 
 ```lean
-def SardStep (n : ℕ) : Prop :=
-  ∀ b : Fin n → Γ(L, ⊤), IsCoordBasis X L b → FailureDense X L n b →
-  ∃ t : Γ(L, ⊤), IsSmoothCurveOfGenus X L t (n + 1) ∧
-    ∃ (_ : IsProper (curveOf X L t)) (_ : Smooth (curveOf X L t)) (_ : IsCurve ℂ (curveOf X L t))
-      (_ : IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme)
-      (D K : ClosedPoint (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme →₀ ℤ),
-      IsCanonicalDivisor (curveOf X L t) K ∧ IsBasePointFree (curveOf X L t) D ∧
-      2 ≤ h0 (curveOf X L t) D ∧ divDeg D < n ∧
-      ¬ Function.Injective (petriMap (curveOf X L t) D K) ∧
-      ∀ v : EmbeddedFirstOrder X L t, ExtendsWithSections v D
+def ExistsBNFamily : Prop := ∀ b : Fin n → Γ(L, ⊤), IsCoordBasis X L b → Nonempty (BNFamily X L n b)
+```
+
+</details>
+
+<a id="smooth"></a>
+
+### Named statement (Generic smoothness at a point)
+
+A scheme of finite type over $`\mathbb{C}`$ mapping to $`\mathbb{A}^m`$, whose complex points have
+Zariski-dense image, has a complex point of a piece smooth over $`\mathbb{A}^m`$.
+
+> **Named statement**, not yet proved.
+
+<details><summary>Lean: <code>AbelianPetri.ExistsSmoothPiece</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/764aa62f8553b4667044e499eb1556ae9fdeba35/AbelianPetri/SardDecomposition.lean#L293">SardDecomposition.lean:293</a>)</summary>
+
+```lean
+def ExistsSmoothPiece : Prop :=
+  ∀ (m : ℕ) (W : Scheme.{0}) (s : W ⟶ Spec (.of ℂ)) [LocallyOfFiniteType s] [QuasiCompact s]
+    (p : W ⟶ affSp m), p ≫ affStr m = s → PointsDense s p →
+    ∃ (V : Scheme.{0}) (ι : V ⟶ W) (c : Fin m → ℂ) (v : Spec (.of ℂ) ⟶ V)
+      (_ : LocallyOfFinitePresentation (ι ≫ p)),
+      v ≫ ι ≫ s = 𝟙 _ ∧ v ≫ ι ≫ p = evalPt c ∧ ∀ x, v x ∈ (ι ≫ p).smoothLocus
+```
+
+</details>
+
+<a id="triv"></a>
+
+### Named statement (Trivial deformations)
+
+On $`C \times \operatorname{Spec} \mathbb{C}[\varepsilon]`$ every line bundle extends with all its
+sections.
+
+> **Named statement**, not yet proved.
+>
+> CA: `OpenTrivialExtends`: `3aQ3aGJTAwZJRkQc4yARSuhNmrzY1VXX138aQQhqAAoz` (open)
+
+<details><summary>Lean: <code>AbelianPetri.TrivialExtends</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/764aa62f8553b4667044e499eb1556ae9fdeba35/AbelianPetri/SardDecomposition.lean#L97">SardDecomposition.lean:97</a>)</summary>
+
+```lean
+def TrivialExtends : Prop :=
+  ∀ (t : Γ(L, ⊤)) [IsProper (curveOf X L t)] [Smooth (curveOf X L t)] [IsCurve ℂ (curveOf X L t)]
+    [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
+    (v : EmbeddedFirstOrder X L t), IsTrivialDeformation v →
+    ∀ D : ClosedPoint (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme →₀ ℤ,
+      ExtendsWithSections v D
 ```
 
 </details>
@@ -118,16 +158,17 @@ $`V(t + \varepsilon\tilde u)`$ of $`C`$ in $`X`$. If $`A`$ extends along it with
 $`\nu(u)`$ vanishes on the image of $`\delta(C, A)`$, where
 $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Serre duality. Since $`\nu`$ is
 an isomorphism ([proved](Results#l110)), a $`w`$ with $`\delta(C, A)\,w \ne 0`$ gives a deformation
-along which $`A`$ does not extend.
+along which $`A`$ does not extend. The deformations used are $`V(t + \varepsilon s)`$, $`s \in H^0(L)`$,
+and abstractly trivial ones (vector fields of $`X`$); together they span $`H^0(N_C)`$.
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenPareschi18Normal`: `547Nj43iEBVMtr32wtyPGL7Jw9h3PG35sDMrcQPfQ3gC` (open)
+> CA: `OpenPareschi18NormalSpan`: `6yosVKxQUzutgFB4gNZx7cf6baho8FXKeSXRMtkAP4hn` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Normal</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/33c84ebb83c282275161ddbeb7b29b6ddb636072/AbelianPetri/NormalSections.lean#L106">NormalSections.lean:106</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18NormalSpan</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/764aa62f8553b4667044e499eb1556ae9fdeba35/AbelianPetri/SardDecomposition.lean#L129">SardDecomposition.lean:129</a>)</summary>
 
 ```lean
-def Pareschi18Normal (n : ℕ) : Prop :=
+def Pareschi18NormalSpan (n : ℕ) : Prop :=
   ∀ (t : Γ(L, ⊤)) [IsProper (curveOf X L t)] [Smooth (curveOf X L t)] [IsCurve ℂ (curveOf X L t)]
     [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
     (D K : ClosedPoint (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme →₀ ℤ),
@@ -140,10 +181,11 @@ def Pareschi18Normal (n : ℕ) : Prop :=
       (deform : cohomologyOverField ℂ (curveOf X L t) (normalBundle L t) 0 →
         EmbeddedFirstOrder X L t),
       Function.Exact (cohomologyOverFieldMap ℂ (curveOf X L t) c.S.g 0) d ∧
-      ∀ u, ExtendsWithSections (deform u) D → ∀ w, nu L t α u (c.delta d w) = 0
+      (∀ u, ExtendsWithSections (deform u) D → ∀ w, nu L t α u (c.delta d w) = 0) ∧
+      DeformSpans X L t deform
 ```
 
 </details>
 
 ---
-*Generated from [AbelianPetri@33c84ebb](https://github.com/marcellop71/AbelianPetri/tree/33c84ebb83c282275161ddbeb7b29b6ddb636072) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@764aa62f](https://github.com/marcellop71/AbelianPetri/tree/764aa62f8553b4667044e499eb1556ae9fdeba35) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
