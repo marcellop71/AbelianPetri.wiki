@@ -13,6 +13,14 @@ Prop. 3.15 cites the stability induction of Prop. 2.3 for extensions by $`V \oti
 That induction uses distinct $`\alpha_i \in \mathrm{Pic}^0 X`$; with all $`\alpha_i = \mathcal{O}_X`$
 the stability needs its own argument. It is now [proved](Results#ext) without 2.3.
 
+## Proposition 3.15
+
+The thesis proves $`\hom(E, i_*(A^\vee \otimes K_C)) = 1`$ through Mukai's description of
+homogeneous kernels and Prop. 3.14, then a tower of extensions $`E^{(k)}`$. Two steps there need
+more than is written: that $`E^{(k)}`$ has no trivial summand, and $`\operatorname{rk} E^{(1)}`$,
+which is $`\operatorname{rk} E + h^0(A) - 1`$. The formalization [avoids both and Mukai
+altogether](Results#p315).
+
 ## The zero section
 
 The curves of $`|L|`$ are the $`C_t`$ with $`t \ne 0`$. The zero section cuts out all of $`X`$, smooth
@@ -29,7 +37,7 @@ For $`t = 0`$, $`C_t = X`$ is smooth but not a curve of any genus.
 >
 > CA: `not_isSmoothCurveOfGenus_zero`: `5vj85smGtFxCdfoxvNGvQQEuHApZDXLa5r4HCEDEzxZR` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.not_isSmoothCurveOfGenus_zero</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/37f0deed6e3801d5d47dc3ec59529d17f8c9a237/AbelianPetri/ZeroSection.lean#L38">ZeroSection.lean:38</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.not_isSmoothCurveOfGenus_zero</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6c283259863bea76150343951b66489f46bfeaa1/AbelianPetri/ZeroSection.lean#L38">ZeroSection.lean:38</a>)</summary>
 
 ```lean
 theorem not_isSmoothCurveOfGenus_zero (hdim : topologicalKrullDim X.left = 2)
@@ -45,4 +53,4 @@ The proof of 3.11 cites "3.11"; Cor. 2.2 lacks a minus sign; in 3.11 "se si aves
 $`c_1(\ker\psi)`$" is missing "$`= 0`$".
 
 ---
-*Generated from [AbelianPetri@37f0deed](https://github.com/marcellop71/AbelianPetri/tree/37f0deed6e3801d5d47dc3ec59529d17f8c9a237) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@6c283259](https://github.com/marcellop71/AbelianPetri/tree/6c283259863bea76150343951b66489f46bfeaa1) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

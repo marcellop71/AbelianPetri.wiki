@@ -21,11 +21,11 @@ with $`n \ge 2`$, so that every smooth $`C \in |H|`$ has genus $`g = n+1`$. Then
 
 In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic}\,X = \mathbb{Z}[L] + \mathrm{Pic}^0 X`$; the curves of $`|L|`$ are the zero schemes $`C_t`$ of the sections $`t \ne 0`$; *generic* means off the zero set of a nonzero polynomial in the coordinates of a basis of $`H^0(X, L)`$.
 
-> **Proved from** the named statements [The canonical map, on the curve](Named-statements#can), [Bogomolov's inequality](Named-statements#bog), [Mukai, homogeneous kernels](Named-statements#mukai), [Prop. 3.14](Named-statements#p314), [Prop. 3.15](Named-statements#p315), [The infinitesimal criterion](Named-statements#inf).
+> **Proved from** the named statements [Bogomolov's inequality](Named-statements#bog), [The canonical sequence](Named-statements#cs), [The infinitesimal criterion](Named-statements#inf).
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `GRXTXtaWuQeUkwEv8VipbKGtQCKLbyFRXkMnJbj4Atrb` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/37f0deed6e3801d5d47dc3ec59529d17f8c9a237/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6c283259863bea76150343951b66489f46bfeaa1/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,29 +50,26 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/37f0deed6e3801d5d47dc3ec59529d17f8c9a237/AbelianPetri/OpenPoints.lean#L160">OpenPoints.lean:160</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/6c283259863bea76150343951b66489f46bfeaa1/AbelianPetri/OpenPoints.lean#L191">OpenPoints.lean:191</a>)</summary>
 
 ```lean
-theorem mainTheorem_of_openPoints
-    (hq : OpenCanonicalQuotientOnCurve) (hBog : OpenBogomolovSemistable)
-    (hM : OpenMukaiKernelHomogeneous) (h314 : OpenProp314)
-    (h315 : OpenProp315) (h1 : OpenInfinitesimalCriterion) :
-    MainTheorem
+theorem mainTheorem_of_openPoints (hBog : OpenBogomolovSemistable)
+    (hcs : OpenCanonicalSequence) (h1 : OpenInfinitesimalCriterion) : MainTheorem
 ```
 
 </details>
 
 ## Where the proof stands
 
-The theorem is proved from **6 named statements**: propositions the formalization does not
+The theorem is proved from **3 named statements**: propositions the formalization does not
 prove yet. Each is a hypothesis of the theorems that use it, never an axiom, so `#print axioms`
 shows only `propext`, `Classical.choice` and `Quot.sound`, and the list of named statements is
 exactly what the theorem still rests on.
 
 | kind | statements |
 |---|---|
-| named statements | 6: [The canonical map, on the curve](Named-statements#can), [Bogomolov's inequality](Named-statements#bog), [Mukai, homogeneous kernels](Named-statements#mukai), [Prop. 3.14](Named-statements#p314), [Prop. 3.15](Named-statements#p315), [The infinitesimal criterion](Named-statements#inf) |
-| CA status of the theorem | conditional, on 6 open points |
+| named statements | 3: [The canonical sequence](Named-statements#cs), [Bogomolov's inequality](Named-statements#bog), [The infinitesimal criterion](Named-statements#inf) |
+| CA status of the theorem | conditional, on 3 open points |
 
 ## How to read these pages
 
@@ -97,4 +94,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@37f0deed](https://github.com/marcellop71/AbelianPetri/tree/37f0deed6e3801d5d47dc3ec59529d17f8c9a237) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@6c283259](https://github.com/marcellop71/AbelianPetri/tree/6c283259863bea76150343951b66489f46bfeaa1) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
