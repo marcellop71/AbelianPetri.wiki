@@ -15,8 +15,8 @@ project stating it over the same definitions, the status follows from the ids al
 | declaration | status | statement id |
 |---|---|---|
 | `CanSeq.TwistFam.twistFamily_of_stalkTwistRelation` | conditional on 1 open points | `CFYoLAEQFLZxDJrXvdfdT7zi2jo9VQ4EpoigL4mqvey6` |
-| `mainTheoremFull_of_openPoints` | conditional on 3 open points | `9mQs5B4eYLXDNSyKgXaDnaFaaCUBHWNaKXS3g2NJWyUj` |
-| [Paris 2000](Home#main) | conditional on 3 open points | `E5NmzfrEWZWWFaAEkYT9xzphhZfWh4rN4rXrx1Zb3qfo` |
+| `mainTheoremFull_of_openPoints` | conditional on 3 open points | `CcwQ97vTQVQd7tnoB5ZEHsKPFYcrSyU1QE4EVb5umYYy` |
+| [Paris 2000](Home#main) | conditional on 3 open points | `AZp8mctTh7VV7jwH46V59wetRAD7vfdVWLJ5dWRz6Kvn` |
 | `mainTheorem_of_openPoints_baseLocus` | conditional on 7 open points | `4wg3yz6yyN9nw1Qzqnytzsv1Qim7EAgcCe6Jh7DE9tws` |
 | `mainTheorem_of_openPoints_bertini` | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
@@ -44,11 +44,13 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_smooth` | conditional on 4 open points | `H4FkEdCtaGvp4KgJdSRuUgrne6F5irjTVxZvoCgRAT4R` |
 | `mainTheorem_of_openPoints_split` | conditional on 3 open points | `36PAQTcafirzDtaufoNyyKy1GwBeSTvP68FDzkWGYJom` |
 | `mainTheorem_of_openPoints_stalk` | conditional on 7 open points | `GdbWb6frPJguwSZZz78AptdousiVisQ7hLuTY7Uiy8j` |
+| `mainTheorem_of_openPoints_strata` | conditional on 3 open points | `E5NmzfrEWZWWFaAEkYT9xzphhZfWh4rN4rXrx1Zb3qfo` |
 | `mainTheorem_of_openPoints_three` | conditional on 3 open points | `91mH8Zjh3dioPvuyGXQJneCaBtikDehmFcVmpczkp5j` |
 | `mainTheorem_of_openPoints_twist` | conditional on 9 open points | `5FL9ume7nDrhPHfDzJUBe3RssZeFsvVZUQHRXij4n2Sr` |
 | `mainTheorem_of_openPoints_twoTerm` | conditional on 4 open points | `ELQwzhMQV2wwW6gu9M2wgKGYiBwxtfvK7A6jbSUiUy4V` |
 | `mainTheorem_of_openPoints_univ` | conditional on 5 open points | `8AEYvMw33DbFeHfXN7TEQKcZWKMQJQ3jAtFThjZhPBKN` |
 | `mainTheorem_of_openPoints_zeroScheme` | conditional on 9 open points | `GyhmZA9RX3Ef3XFu9zbAz9GsM3oM8Lfu1PBgw5xfrd5z` |
+| `openBNStratumPoincare_of_petri` | conditional on 1 open points | `7qdpgh6QNuPmWgnpXnXs8QcU9LsNh9ydkUdjaszKH8Wf` |
 | `openBNStratumPoincare_of_split` | conditional on 2 open points | `3MkigfUU6HJfh6ARNqm4HrEajPyV2gpQw9R1NJdR38iZ` |
 | `openBaseLengthBound_of` | conditional on 3 open points | `4BD6p7jCc2Uh22sPdFNQGHxzceZZEXfcysVqQ3iSb5A1` |
 | `openCanonicalMap_of` | conditional on 2 open points | `5wG4YdVM6psze7JWNcroWWUWhVovksUSugkPpTrsBqdd` |
@@ -61,7 +63,6 @@ project stating it over the same definitions, the status follows from the ids al
 | `CanSeq.TwistFam.StalkTwistRelation` | open | `DGEQZZQfuTMTqVk3sLBFkQEzpPRcuJcJDmNeFsxMid4C` |
 | `OpenBNStratumFamily` | open | `5wLzaAmHmpRmbXCJBKDLKmj9BYiT8qFcc7zbwTQoiVtu` |
 | `OpenBNStratumPoincare` | open | `EXJq8MjBFUZF3afhbkMdzT7xahkyocWTWkfwwVKuRGE2` |
-| `OpenBPFOpenOnStratum` | open | `51M6AazU83jVyyJNz5oc6T8ETFp4biqETdUoYPzsDL4r` |
 | `OpenBaseLengthBound` | open | `7ouUauJ27JptNaHbyFCWCvybhtAAZmTHDMuVjQr9sTtE` |
 | `OpenBaseLocus` | open | `EVjENqpQc39DAPqxEA2zRQ3EjrjAxfjPiWcABcUYEK4q` |
 | `OpenBertiniInput` | open | `4pnXyLsLPUjANzijj9XukAqq9kwDdLdEisDjmg36Lhb1` |
@@ -142,6 +143,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `Koszul.selfIntersection_eq_curve` | proved | `Du29uamBsjvjpXAdWUR7JkpRnbx1SrFt11nwSSrcxJb8` |
 | `LMDualAlgebra.nonempty_ker_linearEquiv_of_surjective` | proved | `4KHRvmvC5Ysw3SEeS3sXoW2xkxBt3dCC1qJs3Kw9AkNa` |
 | `LengthBoundProof.twoMembers_of` | proved | `4Nmuq6A7vRkm2X3UZ1Aig4pwkFmVDe5wE8YVAQ6fFAix` |
+| `OpenBPFOpenOnStratum` | proved | `51M6AazU83jVyyJNz5oc6T8ETFp4biqETdUoYPzsDL4r` |
 | `OpenBasePointsClosed` | proved | `sqi6N5j4zEoAUDrvSuZzHdmX1b8m6MKriDVzChrQNPq` |
 | `OpenBogomolovSemistable` | proved | `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` |
 | `OpenChiEndFormula` | proved | `6nFqTJzr633rSMNP1CYL1cpQv79PVT474F5vMmcYHf5R` |
@@ -163,6 +165,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenZeroDimLength` | proved | `GuLeo9ZjsRumPQcibG5yfGBmEKWX4rTZS8ggvMWaN38S` |
 | `P315.homIsOne_of_canonicalSequence` | proved | `AGQGMBwpQrei9Ydv4Xecxc9yd4xbsMJYfQauSLnc4w98` |
 | `P315.prop315_of_canonicalSequence` | proved | `pZB3dmM7vFcJ5BycXDHMKCQ6tVyvMFPi1Qy25vcfoN2` |
+| `Sard.CutG.fibreNV_locally_open` | proved | `6pjcyusfXBoiYQtMPGopRLDZGYmjBZGF9RimBNE4q7j8` |
 | `Sard.DegreeBound` | proved | `5WczScWj8gXfgP1NPTCWW9r796yUWx4cAUJUxgitTvDB` |
 | `Sard.EpsSequence` | proved | `GfVvmCdFLYuwWEzCjAryBM3ZjKQjRYkyuTL8x3wvexcR` |
 | `Sard.ExistsSmoothPiece` | proved | `BNo4ZvxTEUSxCCcjTw21BbXDirSHnVNLz4EzyWd1Mt1g` |
@@ -264,6 +267,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_64` | conditional on 1 open points | `5KY4FbYFdk8orSLcMEa4BtAdsVCsMzgfkGbyQsCAShm8` |
 | [Injective endomorphisms](Results#r-monoend) | proved | `5F7mkdKhmPS868NCS6fkFyFXXRKBKe9VfUmoyLovqVJe` |
 | [The zero section is not a curve](Notes-on-the-thesis#zero) | proved | `5vj85smGtFxCdfoxvNGvQQEuHApZDXLa5r4HCEDEzxZR` |
+| [Bertini in characteristic 0](Results#bert) | proved | `DgZ1quYaRKezpVsVuHJefJgN8rZYrA6ucx74TqMNfLBg` |
 | `openBasePointsClosed` | proved | `6b8eUxMBZXQ1nNK93EaHk61WRqMxTQtqy6pp2t7hjsbM` |
 | `openBogomolovSemistable` | proved | `G3NppNFGVytXPUuJ19PUGjJJEHbv5joAL5p121AWjoMV` |
 | `openBogomolovSemistable_of` | conditional on 1 open points | `58BUGiHic2jPP27ApJrtXU7i6mEdS9XA2h3hP74HJ9Lm` |
@@ -336,4 +340,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@23cff7e2](https://github.com/marcellop71/AbelianPetri/tree/23cff7e28ad7733f7cc4805b2db73cd31984bf7a) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@53d89c12](https://github.com/marcellop71/AbelianPetri/tree/53d89c128e33fe6d6731a76f7464fac06a83cc04) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

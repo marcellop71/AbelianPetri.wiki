@@ -47,7 +47,7 @@ $`x \in K(L)`$; this is the reducedness of $`K(L)`$ (Cartier, characteristic $`0
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.MumfordRTwoStalkReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/23cff7e28ad7733f7cc4805b2db73cd31984bf7a/AbelianPetri/MumfordStalks.lean#L259">MumfordStalks.lean:259</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MumfordRTwoStalkReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/53d89c128e33fe6d6731a76f7464fac06a83cc04/AbelianPetri/MumfordStalks.lean#L259">MumfordStalks.lean:259</a>)</summary>
 
 ```lean
 def MumfordRTwoStalkReduced : Prop :=
@@ -65,7 +65,7 @@ Two statements give the Brill–Noether pieces:
 
 <a id="sard"></a>
 
-### Named statement (Brill–Noether strata over $`L`$)
+### Named statement (Brill–Noether strata over $`L`$ (reduced))
 
 For each $`(r, d)`$ the reduced stratum of $`W^r_d`$ where the Petri map fails, inside the relative
 Picard scheme of the smooth curves of $`|L|`$, on an étale cover carrying a Poincaré family whose
@@ -73,7 +73,7 @@ restriction to each curve $`C_c`$ at a point $`(c, D)`$ is $`\mathcal{O}(D)`$.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/23cff7e28ad7733f7cc4805b2db73cd31984bf7a/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/53d89c128e33fe6d6731a76f7464fac06a83cc04/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
 
 ```lean
 def ExistsBNStratumPoincare : Prop :=
@@ -86,9 +86,31 @@ def ExistsBNStratumPoincare : Prop :=
 The relative Picard atlas is [proved](Results#sard) (the Hilbert scheme of divisors of degree
 $`d + 2n`$ of the universal curve over the smooth locus, twisted by $`L^{-1}`$: on a curve of genus
 $`n + 1`$ every class of degree $`\ge g`$ is effective), as are the $`h^0`$ of the family on each fibre
-and the invariance under $`\mathcal{O}(D) \cong \mathcal{O}(D')`$. Two statements are left inside it:
-base-point freeness is open on each stratum, and the failure of the Petri map is cut out by minors
-there.
+and the invariance under $`\mathcal{O}(D) \cong \mathcal{O}(D')`$. Base-point freeness is open on each stratum
+([proved](Results#sard): the frames of the free sections span every fibre, and the common zeros of
+the frames have closed image under the proper map). What is left:
+
+<a id="petri"></a>
+
+### Named statement (Petri failure on the strata)
+
+On each stratum $`h^0(A) = r + 1`$, the points where the Petri map
+$`\mu_0 : H^0(A) \otimes H^0(K_C - A) \to H^0(K_C)`$ fails to be injective are cut out by minors
+on every affine chart.
+
+> **Named statement**, not yet proved.
+>
+> CA: `OpenPetriClosedOnStratum`: `C24oJV8JcSBGFXV3rgoQTn9u7puUhHffcp43w5Q9ar37` (open)
+
+<details><summary>Lean: <code>AbelianPetri.PetriClosedOnStratum</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/53d89c128e33fe6d6731a76f7464fac06a83cc04/AbelianPetri/BNStrata.lean#L928">BNStrata.lean:928</a>)</summary>
+
+```lean
+def PetriClosedOnStratum : Prop :=
+  ∀ (b : Fin n → Γ(L, ⊤)) (r d : ℕ) (A : PicardAtlas X L n b d),
+    OnStratumCharts A r (PetriFailsAt X L n A.p A.𝒜)
+```
+
+</details>
 
 Grauert over $`\mathbb{C}[\varepsilon]`$ (constant $`h^0`$ on the fibres of a proper flat family over a
 reduced base gives $`h^0 \ge 2m`$ at every $`\mathbb{C}[\varepsilon]`$-point) is
@@ -120,7 +142,7 @@ where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Se
 >
 > CA: `OpenPareschi18Vanishing`: `BTBV5vofPHCeuHsqE82rmWU84YTr7cLvN6FACh2RgBan` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Vanishing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/23cff7e28ad7733f7cc4805b2db73cd31984bf7a/AbelianPetri/PareschiSplit.lean#L167">PareschiSplit.lean:167</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Vanishing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/53d89c128e33fe6d6731a76f7464fac06a83cc04/AbelianPetri/PareschiSplit.lean#L167">PareschiSplit.lean:167</a>)</summary>
 
 ```lean
 def Pareschi18Vanishing (n : ℕ) (nT : ∀ t : Γ(L, ⊤), TangentVector X → H0N L t) : Prop :=
@@ -139,4 +161,4 @@ def Pareschi18Vanishing (n : ℕ) (nT : ∀ t : Γ(L, ⊤), TangentVector X → 
 </details>
 
 ---
-*Generated from [AbelianPetri@23cff7e2](https://github.com/marcellop71/AbelianPetri/tree/23cff7e28ad7733f7cc4805b2db73cd31984bf7a) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@53d89c12](https://github.com/marcellop71/AbelianPetri/tree/53d89c128e33fe6d6731a76f7464fac06a83cc04) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
