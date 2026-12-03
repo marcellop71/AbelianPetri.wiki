@@ -23,7 +23,7 @@ $`0 \to \mathcal{O}_X^h \to E_{C,A} \to i_*(A^\vee \otimes K_C) \to 0`$ is exact
 >
 > CA: `OpenCokernelClass`: `6kFX9rZA1UtJTL6tWMc1TieceDmJhMu1Bsuu4cuHaQYk` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CokernelClass</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0bd359602032b85e6caeaf9c60d975bf8f9802a6/AbelianPetri/CokernelImage.lean#L293">CokernelImage.lean:293</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CokernelClass</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/93bca364e7032bb49745ed50af84d41675400b78/AbelianPetri/CokernelImage.lean#L293">CokernelImage.lean:293</a>)</summary>
 
 ```lean
 def CokernelClass (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
@@ -66,7 +66,7 @@ The generic $`C \in |L|`$ is smooth, of genus $`n + 1`$.
 >
 > CA: `OpenSmoothGenerically`: `9NXxDvYSWqiafkzP5jPBjKLoGtbjX2ebhGaN8ESs6G2k` (open)
 
-<details><summary>Lean: <code>AbelianPetri.SmoothGenerically</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0bd359602032b85e6caeaf9c60d975bf8f9802a6/AbelianPetri/InfinitesimalProof.lean#L111">InfinitesimalProof.lean:111</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.SmoothGenerically</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/93bca364e7032bb49745ed50af84d41675400b78/AbelianPetri/InfinitesimalProof.lean#L111">InfinitesimalProof.lean:111</a>)</summary>
 
 ```lean
 def SmoothGenerically (n : ℕ) : Prop :=
@@ -88,7 +88,7 @@ include the translates of $`C`$, which $`|L|`$ alone does not reach.)
 >
 > CA: `OpenSardStep`: `31LR4hMeMFxaKuJj1r5tspU787iv7BQGEsn9cdBoLwmA` (open)
 
-<details><summary>Lean: <code>AbelianPetri.SardStep</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0bd359602032b85e6caeaf9c60d975bf8f9802a6/AbelianPetri/InfinitesimalProof.lean#L119">InfinitesimalProof.lean:119</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.SardStep</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/93bca364e7032bb49745ed50af84d41675400b78/AbelianPetri/InfinitesimalProof.lean#L119">InfinitesimalProof.lean:119</a>)</summary>
 
 ```lean
 def SardStep (n : ℕ) : Prop :=
@@ -120,7 +120,7 @@ along which $`A`$ does not extend.
 >
 > CA: `OpenPareschi18Normal`: `547Nj43iEBVMtr32wtyPGL7Jw9h3PG35sDMrcQPfQ3gC` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Normal</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0bd359602032b85e6caeaf9c60d975bf8f9802a6/AbelianPetri/NormalSections.lean#L106">NormalSections.lean:106</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Normal</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/93bca364e7032bb49745ed50af84d41675400b78/AbelianPetri/NormalSections.lean#L106">NormalSections.lean:106</a>)</summary>
 
 ```lean
 def Pareschi18Normal (n : ℕ) : Prop :=
@@ -142,4 +142,4 @@ def Pareschi18Normal (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@0bd35960](https://github.com/marcellop71/AbelianPetri/tree/0bd359602032b85e6caeaf9c60d975bf8f9802a6) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@93bca364](https://github.com/marcellop71/AbelianPetri/tree/93bca364e7032bb49745ed50af84d41675400b78) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

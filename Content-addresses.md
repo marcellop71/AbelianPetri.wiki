@@ -52,6 +52,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `ExtMin.minimalExtensionStable` | proved | `27P34bDdHMqK1sRCgCx8UX15nzQGZoTpuYDJ9FbS77o8` |
 | `ExtSplit.extSplitOff` | proved | `DVrhYETQkjM1UzKQFrYrGsGz7sCQCZEcZQXsFdSYZq5Y` |
 | `InfBN.corollary19_of` | proved | `GqxPrG1nQJcGHrd4bXYmZ5BaX5TsUsyYTszpUFqgXRMP` |
+| `InfBN.normalIsCanonical` | proved | `5ffK6Ahu6Mqn2amAHczHNVqJRMH5sa9EyyLY1G3D3NNd` |
 | `InfBN.nu_separates` | proved | `C1L4tK9TzXrKRQhmYuk5SRkjw6fEcCSDLWXXRachP98Z` |
 | `InfBN.pareschi18_of_normal` | proved | `CZoUQVXPUCurQvwmG7kfhA9ijJ7561vcGTwS9het3h9K` |
 | `LMDualAlgebra.nonempty_ker_linearEquiv_of_surjective` | proved | `4KHRvmvC5Ysw3SEeS3sXoW2xkxBt3dCC1qJs3Kw9AkNa` |
@@ -177,4 +178,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@0bd35960](https://github.com/marcellop71/AbelianPetri/tree/0bd359602032b85e6caeaf9c60d975bf8f9802a6) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@93bca364](https://github.com/marcellop71/AbelianPetri/tree/93bca364e7032bb49745ed50af84d41675400b78) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
