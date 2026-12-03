@@ -23,9 +23,9 @@ In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic
 
 > **Proved from** the named statements [Prop. 1.8 [Pareschi]](Named-statements#par).
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `36PAQTcafirzDtaufoNyyKy1GwBeSTvP68FDzkWGYJom` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `E5NmzfrEWZWWFaAEkYT9xzphhZfWh4rN4rXrx1Zb3qfo` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/8eb787830fb067c21972dd446bb7cd9f1b8cfbc4/AbelianPetri/Statement.lean#L158">Statement.lean:158</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/23cff7e28ad7733f7cc4805b2db73cd31984bf7a/AbelianPetri/Statement.lean#L158">Statement.lean:158</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,11 +50,11 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/8eb787830fb067c21972dd446bb7cd9f1b8cfbc4/AbelianPetri/OpenPoints.lean#L1120">OpenPoints.lean:1120</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/23cff7e28ad7733f7cc4805b2db73cd31984bf7a/AbelianPetri/MainReduction.lean#L32">MainReduction.lean:32</a>)</summary>
 
 ```lean
 theorem mainTheorem_of_openPoints (hred : OpenKLStalkReduced) (hS : OpenBNStratumPoincare)
-    (hp : OpenPareschi18Split) : MainTheorem
+    (hV : OpenPareschi18Vanishing) : MainTheorem
 ```
 
 </details>
@@ -94,4 +94,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@8eb78783](https://github.com/marcellop71/AbelianPetri/tree/8eb787830fb067c21972dd446bb7cd9f1b8cfbc4) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@23cff7e2](https://github.com/marcellop71/AbelianPetri/tree/23cff7e28ad7733f7cc4805b2db73cd31984bf7a) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

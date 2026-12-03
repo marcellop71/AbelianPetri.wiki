@@ -47,7 +47,7 @@ $`x \in K(L)`$; this is the reducedness of $`K(L)`$ (Cartier, characteristic $`0
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.MumfordRTwoStalkReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/8eb787830fb067c21972dd446bb7cd9f1b8cfbc4/AbelianPetri/MumfordStalks.lean#L259">MumfordStalks.lean:259</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MumfordRTwoStalkReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/23cff7e28ad7733f7cc4805b2db73cd31984bf7a/AbelianPetri/MumfordStalks.lean#L259">MumfordStalks.lean:259</a>)</summary>
 
 ```lean
 def MumfordRTwoStalkReduced : Prop :=
@@ -73,7 +73,7 @@ restriction to each curve $`C_c`$ at a point $`(c, D)`$ is $`\mathcal{O}(D)`$.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/8eb787830fb067c21972dd446bb7cd9f1b8cfbc4/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/23cff7e28ad7733f7cc4805b2db73cd31984bf7a/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
 
 ```lean
 def ExistsBNStratumPoincare : Prop :=
@@ -99,6 +99,10 @@ $`a + \varepsilon w`$ (flat base change, [proved](Results#l110)). Every deformat
 of the form $`V(t + \varepsilon u)`$ ([proved](Results#l110): zero schemes commute with restriction to the closed
 fibre, and two sections with the same zero scheme differ by a unit).
 
+The independence of the translations modulo the restrictions is [proved](Results#l110): the normal
+section of a translation is linear in the tangent vector, and $`T_0K(L) = 0`$ (Cartier, through a
+finite group scheme at the origin). What is left is the vanishing:
+
 <a id="par"></a>
 
 ### Named statement (Prop. 1.8 [Pareschi])
@@ -114,28 +118,25 @@ where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Se
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenPareschi18Split`: `9ezQq85SPTgUxXWLAuZWrFtDSP4chu9kHKibJQWQunm9` (open)
+> CA: `OpenPareschi18Vanishing`: `BTBV5vofPHCeuHsqE82rmWU84YTr7cLvN6FACh2RgBan` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/8eb787830fb067c21972dd446bb7cd9f1b8cfbc4/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Vanishing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/23cff7e28ad7733f7cc4805b2db73cd31984bf7a/AbelianPetri/PareschiSplit.lean#L167">PareschiSplit.lean:167</a>)</summary>
 
 ```lean
-def Pareschi18Split (n : ℕ) : Prop :=
+def Pareschi18Vanishing (n : ℕ) (nT : ∀ t : Γ(L, ⊤), TangentVector X → H0N L t) : Prop :=
   ∀ (t : Γ(L, ⊤)) [IsProper (curveOf X L t)] [Smooth (curveOf X L t)] [IsCurve ℂ (curveOf X L t)]
     [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
     (D K : ClosedPoint (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme →₀ ℤ),
     IsCanonicalDivisor (curveOf X L t) K → IsBasePointFree (curveOf X L t) D →
     2 ≤ h0 (curveOf X L t) D → divDeg D < n →
     ∀ s, IsLMData L t D s →
-    ∃ (c : Costruzione L t D K s) (d : cohomologyOverField ℂ (curveOf X L t) c.S.X₃ 0 ⟶
-        cohomologyOverField ℂ (curveOf X L t) c.S.X₁ 1)
-      (ν : EmbeddedFirstOrder X L t →
-        Module.Dual ℂ (cohomologyOverField ℂ (curveOf X L t) (structureModule _) 1)),
+    t ≠ 0 ∧ ∃ (c : Costruzione L t D K s) (d : cohomologyOverField ℂ (curveOf X L t) c.S.X₃ 0 ⟶
+        cohomologyOverField ℂ (curveOf X L t) c.S.X₁ 1) (α : normalBundle L t ≅ omegaC L t),
       Function.Exact (cohomologyOverFieldMap ℂ (curveOf X L t) c.S.g 0) d ∧
-      (∀ v, ExtendsWithSections v D → ∀ w, ν v (c.delta d w) = 0) ∧
-      (∀ η, η ≠ 0 → ∃ v, ν v η ≠ 0)
+      LinearVanishing c d α ∧ TranslationVanishing c d α (nT t)
 ```
 
 </details>
 
 ---
-*Generated from [AbelianPetri@8eb78783](https://github.com/marcellop71/AbelianPetri/tree/8eb787830fb067c21972dd446bb7cd9f1b8cfbc4) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@23cff7e2](https://github.com/marcellop71/AbelianPetri/tree/23cff7e28ad7733f7cc4805b2db73cd31984bf7a) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
