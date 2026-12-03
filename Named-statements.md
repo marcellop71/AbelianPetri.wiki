@@ -23,7 +23,7 @@ $`0 \to \mathcal{O}_X^h \to E_{C,A} \to i_*(A^\vee \otimes K_C) \to 0`$ is exact
 >
 > CA: `OpenCokernelClass`: `6kFX9rZA1UtJTL6tWMc1TieceDmJhMu1Bsuu4cuHaQYk` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CokernelClass</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2bc254894d6bf0dc29c039faa13c8a44822d5c68/AbelianPetri/CokernelImage.lean#L293">CokernelImage.lean:293</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CokernelClass</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/12d3033de806b9690dad9aabf8eb6ce05e91472e/AbelianPetri/CokernelImage.lean#L293">CokernelImage.lean:293</a>)</summary>
 
 ```lean
 def CokernelClass (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left]
@@ -66,7 +66,7 @@ The generic $`C \in |L|`$ is smooth, of genus $`n + 1`$.
 >
 > CA: `OpenSmoothGenerically`: `9NXxDvYSWqiafkzP5jPBjKLoGtbjX2ebhGaN8ESs6G2k` (open)
 
-<details><summary>Lean: <code>AbelianPetri.SmoothGenerically</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2bc254894d6bf0dc29c039faa13c8a44822d5c68/AbelianPetri/InfinitesimalProof.lean#L111">InfinitesimalProof.lean:111</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.SmoothGenerically</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/12d3033de806b9690dad9aabf8eb6ce05e91472e/AbelianPetri/InfinitesimalProof.lean#L111">InfinitesimalProof.lean:111</a>)</summary>
 
 ```lean
 def SmoothGenerically (n : ℕ) : Prop :=
@@ -88,7 +88,7 @@ include the translates of $`C`$, which $`|L|`$ alone does not reach.)
 >
 > CA: `OpenSardStep`: `31LR4hMeMFxaKuJj1r5tspU787iv7BQGEsn9cdBoLwmA` (open)
 
-<details><summary>Lean: <code>AbelianPetri.SardStep</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2bc254894d6bf0dc29c039faa13c8a44822d5c68/AbelianPetri/InfinitesimalProof.lean#L119">InfinitesimalProof.lean:119</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.SardStep</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/12d3033de806b9690dad9aabf8eb6ce05e91472e/AbelianPetri/InfinitesimalProof.lean#L119">InfinitesimalProof.lean:119</a>)</summary>
 
 ```lean
 def SardStep (n : ℕ) : Prop :=
@@ -109,17 +109,21 @@ def SardStep (n : ℕ) : Prop :=
 
 ### Named statement (Prop. 1.8 [Pareschi])
 
-If $`w \in \ker \mu_0`$ has $`\delta(C, A)\,w \ne 0`$, some first-order deformation of $`C`$ in $`X`$
-does not carry $`A`$ with its sections.
+A normal section $`u \in H^0(C, N_C)`$, $`N_C = L|_C \cong K_C`$, gives a first-order deformation
+$`V(t + \varepsilon\tilde u)`$ of $`C`$ in $`X`$. If $`A`$ extends along it with all its sections, then
+$`\nu(u)`$ vanishes on the image of $`\delta(C, A)`$, where
+$`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Serre duality. Since $`\nu`$ is
+an isomorphism ([proved](Results#l110)), a $`w`$ with $`\delta(C, A)\,w \ne 0`$ gives a deformation
+along which $`A`$ does not extend.
 
 > **Named statement**, not yet proved.
 >
-> CA: `OpenPareschi18`: `3fAjExDgwoxZsrxqwTQwzne2P4t9Bri5Qk73ZM35svJM` (open)
+> CA: `OpenPareschi18Normal`: `547Nj43iEBVMtr32wtyPGL7Jw9h3PG35sDMrcQPfQ3gC` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2bc254894d6bf0dc29c039faa13c8a44822d5c68/AbelianPetri/InfinitesimalProof.lean#L136">InfinitesimalProof.lean:136</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Normal</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/12d3033de806b9690dad9aabf8eb6ce05e91472e/AbelianPetri/NormalSections.lean#L106">NormalSections.lean:106</a>)</summary>
 
 ```lean
-def Pareschi18 (n : ℕ) : Prop :=
+def Pareschi18Normal (n : ℕ) : Prop :=
   ∀ (t : Γ(L, ⊤)) [IsProper (curveOf X L t)] [Smooth (curveOf X L t)] [IsCurve ℂ (curveOf X L t)]
     [IsLocallyNoetherian (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme]
     (D K : ClosedPoint (Stacks.RegularSectionSequence.zeroScheme X.left L t).subscheme →₀ ℤ),
@@ -127,12 +131,15 @@ def Pareschi18 (n : ℕ) : Prop :=
     2 ≤ h0 (curveOf X L t) D → divDeg D < n →
     ∀ s, IsLMData L t D s →
     ∃ (c : Costruzione L t D K s) (d : cohomologyOverField ℂ (curveOf X L t) c.S.X₃ 0 ⟶
-        cohomologyOverField ℂ (curveOf X L t) c.S.X₁ 1),
+        cohomologyOverField ℂ (curveOf X L t) c.S.X₁ 1)
+      (α : normalBundle L t ≅ omegaC L t)
+      (deform : cohomologyOverField ℂ (curveOf X L t) (normalBundle L t) 0 →
+        EmbeddedFirstOrder X L t),
       Function.Exact (cohomologyOverFieldMap ℂ (curveOf X L t) c.S.g 0) d ∧
-      ∀ w, c.delta d w ≠ 0 → ∃ v : EmbeddedFirstOrder X L t, ¬ ExtendsWithSections v D
+      ∀ u, ExtendsWithSections (deform u) D → ∀ w, nu L t α u (c.delta d w) = 0
 ```
 
 </details>
 
 ---
-*Generated from [AbelianPetri@2bc25489](https://github.com/marcellop71/AbelianPetri/tree/2bc254894d6bf0dc29c039faa13c8a44822d5c68) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@12d3033d](https://github.com/marcellop71/AbelianPetri/tree/12d3033de806b9690dad9aabf8eb6ce05e91472e) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

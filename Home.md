@@ -23,9 +23,9 @@ In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic
 
 > **Proved from** the named statements [The canonical sequence](Named-statements#cs), [Bertini for the linear system](Named-statements#bert), [Cor. 1.9, the family half](Named-statements#sard), [Prop. 1.8 [Pareschi]](Named-statements#par).
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `HqMV2Tnasa3DEyvSHq2JLtSU99rukipbXe1KR1Kbg9WC` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `H4FkEdCtaGvp4KgJdSRuUgrne6F5irjTVxZvoCgRAT4R` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2bc254894d6bf0dc29c039faa13c8a44822d5c68/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/12d3033de806b9690dad9aabf8eb6ce05e91472e/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,11 +50,12 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2bc254894d6bf0dc29c039faa13c8a44822d5c68/AbelianPetri/OpenPoints.lean#L282">OpenPoints.lean:282</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/12d3033de806b9690dad9aabf8eb6ce05e91472e/AbelianPetri/OpenPoints.lean#L298">OpenPoints.lean:298</a>)</summary>
 
 ```lean
 theorem mainTheorem_of_openPoints (hc : OpenCokernelClass)
-    (hsm : OpenSmoothGenerically) (hsard : OpenSardStep) (hp : OpenPareschi18) : MainTheorem
+    (hsm : OpenSmoothGenerically) (hsard : OpenSardStep) (hp : OpenPareschi18Normal) :
+    MainTheorem
 ```
 
 </details>
@@ -94,4 +95,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@2bc25489](https://github.com/marcellop71/AbelianPetri/tree/2bc254894d6bf0dc29c039faa13c8a44822d5c68) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@12d3033d](https://github.com/marcellop71/AbelianPetri/tree/12d3033de806b9690dad9aabf8eb6ce05e91472e) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

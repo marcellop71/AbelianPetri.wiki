@@ -14,9 +14,10 @@ project stating it over the same definitions, the status follows from the ids al
 
 | declaration | status | statement id |
 |---|---|---|
-| [Paris 2000](Home#main) | conditional on 4 open points | `HqMV2Tnasa3DEyvSHq2JLtSU99rukipbXe1KR1Kbg9WC` |
+| [Paris 2000](Home#main) | conditional on 4 open points | `H4FkEdCtaGvp4KgJdSRuUgrne6F5irjTVxZvoCgRAT4R` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
 | `mainTheorem_of_openPoints_cokernel` | conditional on 4 open points | `imPymc4ex7Sze7WAq3rrgvFK6abiCoDmfEncmRR2qU1` |
+| `mainTheorem_of_openPoints_deformations` | conditional on 4 open points | `HqMV2Tnasa3DEyvSHq2JLtSU99rukipbXe1KR1Kbg9WC` |
 | `mainTheorem_of_openPoints_five` | conditional on 5 open points | `BxWPuVY7Cf3awE7Z3FTjzw7QgwrFmyJmSEKCop7p8uuL` |
 | `mainTheorem_of_openPoints_sequence` | conditional on 3 open points | `AfswTh7A5WQ3stmVAJfxeG1UTciWbM69PHGBw7JXD1J5` |
 | `mainTheorem_of_openPoints_six` | conditional on 6 open points | `GRXTXtaWuQeUkwEv8VipbKGtQCKLbyFRXkMnJbj4Atrb` |
@@ -32,6 +33,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenLMStableE` | open | `A4tBrwDqgxaFcRbSdVWpLJJjzhBtTZUmLfkEEzzk5CTR` |
 | `OpenMukaiKernelHomogeneous` | open | `5KYqAWCZj8iiLqMKpF8injgiK4SFsL78aKkAxhhh4Y1t` |
 | `OpenPareschi18` | open | `3fAjExDgwoxZsrxqwTQwzne2P4t9Bri5Qk73ZM35svJM` |
+| `OpenPareschi18Normal` | open | `547Nj43iEBVMtr32wtyPGL7Jw9h3PG35sDMrcQPfQ3gC` |
 | `OpenProp314` | open | `2GhUzqMC9hYrUvetagiKXgpKKj2v67dcJbjHDcepjgjo` |
 | `OpenProp315` | open | `82rLAicrKKYC1mQ9TKAZvS4myGAKfkh9BYPZww6q5bnj` |
 | `OpenSardStep` | open | `31LR4hMeMFxaKuJj1r5tspU787iv7BQGEsn9cdBoLwmA` |
@@ -50,6 +52,8 @@ project stating it over the same definitions, the status follows from the ids al
 | `ExtMin.minimalExtensionStable` | proved | `27P34bDdHMqK1sRCgCx8UX15nzQGZoTpuYDJ9FbS77o8` |
 | `ExtSplit.extSplitOff` | proved | `DVrhYETQkjM1UzKQFrYrGsGz7sCQCZEcZQXsFdSYZq5Y` |
 | `InfBN.corollary19_of` | proved | `GqxPrG1nQJcGHrd4bXYmZ5BaX5TsUsyYTszpUFqgXRMP` |
+| `InfBN.nu_separates` | proved | `C1L4tK9TzXrKRQhmYuk5SRkjw6fEcCSDLWXXRachP98Z` |
+| `InfBN.pareschi18_of_normal` | proved | `CZoUQVXPUCurQvwmG7kfhA9ijJ7561vcGTwS9het3h9K` |
 | `LMDualAlgebra.nonempty_ker_linearEquiv_of_surjective` | proved | `4KHRvmvC5Ysw3SEeS3sXoW2xkxBt3dCC1qJs3Kw9AkNa` |
 | `OpenBogomolovSemistable` | proved | `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` |
 | `OpenChiEndFormula` | proved | `6nFqTJzr633rSMNP1CYL1cpQv79PVT474F5vMmcYHf5R` |
@@ -125,6 +129,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_51` | proved | `9PT7XG6CMEwgAUfDQBRy3TUPzmHonsCrkYK9TJ9raTpc` |
 | `mainTheorem_of_52` | proved | `CSP3YxQqcy3Gjzp4jxcVGKsbm6sRpV3dY1stU4NtyQ8W` |
 | `mainTheorem_of_53` | proved | `9MK7oVKznknY38DEQWf8mFBQhcfeQY7iLuLx7CSzPTfL` |
+| `mainTheorem_of_54` | proved | `41jNqprbwo8X86yiVc9zjwoUQTMwX8sCQtmw68Hfxh8X` |
 | [Injective endomorphisms](Results#r-monoend) | proved | `5F7mkdKhmPS868NCS6fkFyFXXRKBKe9VfUmoyLovqVJe` |
 | [The zero section is not a curve](Notes-on-the-thesis#zero) | proved | `5vj85smGtFxCdfoxvNGvQQEuHApZDXLa5r4HCEDEzxZR` |
 | `openBogomolovSemistable` | proved | `G3NppNFGVytXPUuJ19PUGjJJEHbv5joAL5p121AWjoMV` |
@@ -172,4 +177,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@2bc25489](https://github.com/marcellop71/AbelianPetri/tree/2bc254894d6bf0dc29c039faa13c8a44822d5c68) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@12d3033d](https://github.com/marcellop71/AbelianPetri/tree/12d3033de806b9690dad9aabf8eb6ce05e91472e) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
