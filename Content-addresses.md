@@ -119,6 +119,8 @@ project stating it over the same definitions, the status follows from the ids al
 | `ExtSplit.extSplitOff` | proved | `DVrhYETQkjM1UzKQFrYrGsGz7sCQCZEcZQXsFdSYZq5Y` |
 | `GenericAlg.genericSmoothCurve_of_generates` | proved | `4yc9LzFxFnyTgQD4Lkczk6i1jvKa6duY9oLwLDCd55vE` |
 | `InfBN.ENU.embeddedNormalUnique` | proved | `3fTiusk9tFhoURYWExHggienUU3gMVqNPsWUdZo3mqxb` |
+| `InfBN.TPD.nTransAdd` | proved | `EmRnZm6rsrSwNsrVFF8iBe83ixQFCRC4i4w3dFJBLewG` |
+| `InfBN.TPD.twoParamDecomp` | proved | `6q1gp5fAKrCveGF36m1gUU224LAmm9hp9kQAfsLc9R3E` |
 | `InfBN.corollary19_of` | proved | `GqxPrG1nQJcGHrd4bXYmZ5BaX5TsUsyYTszpUFqgXRMP` |
 | `InfBN.linearZero_flat` | proved | `GiqE7ipcqMdh9jgFQHjc6qBaMLp1QefjZkEpBmFM8evC` |
 | `InfBN.nTransSMul` | proved | `8cXtkfc1yoM9U2vt1SqHbAoYdc6QeSkFWejZszj7fYpc` |
@@ -330,4 +332,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@56f2a246](https://github.com/marcellop71/AbelianPetri/tree/56f2a2461512fd3827bdc3b29b6d59b1d3db4a66) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@8eb78783](https://github.com/marcellop71/AbelianPetri/tree/8eb787830fb067c21972dd446bb7cd9f1b8cfbc4) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
