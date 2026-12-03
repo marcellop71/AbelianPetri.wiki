@@ -15,7 +15,7 @@ project stating it over the same definitions, the status follows from the ids al
 | declaration | status | statement id |
 |---|---|---|
 | `CanSeq.TwistFam.twistFamily_of_stalkTwistRelation` | conditional on 1 open points | `CFYoLAEQFLZxDJrXvdfdT7zi2jo9VQ4EpoigL4mqvey6` |
-| [Paris 2000](Home#main) | conditional on 8 open points | `hX7MpWN8aXvSKiFiZjiLM4i7xgixtTUeP8xuqqGWfot` |
+| [Paris 2000](Home#main) | conditional on 7 open points | `GdbWb6frPJguwSZZz78AptdousiVisQ7hLuTY7Uiy8j` |
 | `mainTheorem_of_openPoints_baseLocus` | conditional on 7 open points | `4wg3yz6yyN9nw1Qzqnytzsv1Qim7EAgcCe6Jh7DE9tws` |
 | `mainTheorem_of_openPoints_bertini` | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
@@ -23,6 +23,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_classInv` | conditional on 7 open points | `4sMgasFSXvCLxxAKaCm7Aon4GiMdmVwU9TY6N9pBe35K` |
 | `mainTheorem_of_openPoints_closed` | conditional on 8 open points | `2tPN7ejcrgs68pTFgY7DmMTLWV49xMnhWh5riDMu3pFu` |
 | `mainTheorem_of_openPoints_cokernel` | conditional on 4 open points | `imPymc4ex7Sze7WAq3rrgvFK6abiCoDmfEncmRR2qU1` |
+| `mainTheorem_of_openPoints_curveCut` | conditional on 8 open points | `hX7MpWN8aXvSKiFiZjiLM4i7xgixtTUeP8xuqqGWfot` |
 | `mainTheorem_of_openPoints_deformations` | conditional on 4 open points | `HqMV2Tnasa3DEyvSHq2JLtSU99rukipbXe1KR1Kbg9WC` |
 | `mainTheorem_of_openPoints_family` | conditional on 6 open points | `6eichW3mE9G9dgBxXX3RLsUyEDHUFvy2WZ3Ni7pE5VK2` |
 | `mainTheorem_of_openPoints_five` | conditional on 5 open points | `BxWPuVY7Cf3awE7Z3FTjzw7QgwrFmyJmSEKCop7p8uuL` |
@@ -56,7 +57,6 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenCokernelClassInv` | open | `2Grzq1UqceQYscPKJupDt5F9EipUtGPgVAw2B3RFpfeV` |
 | `OpenCokernelOnCurve` | open | `BErxECd1XUEGBJ4ZhDA9VbBDgFCwgjBWNMBvpR3AgszW` |
 | `OpenCokernelPairing` | open | `BzMTs2vLJJBYAXALhFEyqyWJ1e5xY8adRwnvPVsy9EML` |
-| `OpenCurveCut` | open | `AahA5nruk6DUd5sU1sBEVT4AJwjV65rap8cEuVjtCj4k` |
 | `OpenExistsBNFamily` | open | `51UG54oPrdAHfCfGoGWoMgBMEimrAMCcC9CCgv3rXDY8` |
 | `OpenExistsBNPieces` | open | `FNvhMZhGPJz2w4mFHdEzJw2RCqVnk3b68GxKLm6sn67A` |
 | `OpenExistsPiecesWithTangents` | open | `7fuDYV2oQJyZA885Aru7XBRx5qUnrVSzx4kbvDeMq2Zg` |
@@ -123,6 +123,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenBogomolovSemistable` | proved | `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` |
 | `OpenChiEndFormula` | proved | `6nFqTJzr633rSMNP1CYL1cpQv79PVT474F5vMmcYHf5R` |
 | `OpenChiStructureZero` | proved | `5DFxa48LkbpYD33aDHJ9xDLwWp5rFqBo3vHZh9HpMXwC` |
+| `OpenCurveCut` | proved | `AahA5nruk6DUd5sU1sBEVT4AJwjV65rap8cEuVjtCj4k` |
 | `OpenDegreeDivisible` | proved | `ETWnFtJzczG3Lw16pQmfz2XQL16Nk9hSpBifxB6WdKM1` |
 | `OpenExtensionStable` | proved | `2h8neUPkzUiumtdANS5iRdDMmViKM7QA6UXfMM92WXVJ` |
 | `OpenFlatInTrivial` | proved | `DjC6ytQuwvEs6CAji8ZThQH79cyvtD53SGKGNhif2Qsq` |
@@ -233,6 +234,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `openChiEndFormula` | proved | `9zp1tPYhsducnzCVtEcXgMuvSdKEotwJ3qHnFoZqvBqt` |
 | `openChiStructureZero` | proved | `F8RDLWmM8Kior6eH2y7bajxsCWEFCGvUyweDBonCBnfW` |
 | `openChiStructureZero_of_h1` | conditional on 1 open points | `C2SEGbunhzN7XmeKrgthrQRb2t6wAJg3P1QWPehQybxn` |
+| `openCurveCut` | proved | `H15twD4wCHhB7V518pz2uYpiztq1BNWwVVTFpofnodvG` |
 | `openDegreeDivisible` | proved | `3uZo2YrrEVy4oksmw8fmBzbf7LiyrWAJXGWGj35nsTr3` |
 | `openExtensionStable` | proved | `D2Xk7TjUyrGphoCiFifJzDwsbtqezkD3SnQ3qfiZc3xz` |
 | `openFlatInTrivial` | proved | `BecntmxCqYSfJhqkM6f5UXVrfUGEcmvHopERuCCkSvFa` |
@@ -277,4 +279,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@c89d6c02](https://github.com/marcellop71/AbelianPetri/tree/c89d6c023ee13b880f92e588f5c794305f5dd19c) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@2607ecb3](https://github.com/marcellop71/AbelianPetri/tree/2607ecb3dce3b355d45df56749e2fb2607b9ff88) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
