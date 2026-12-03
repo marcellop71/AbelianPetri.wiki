@@ -21,11 +21,11 @@ with $`n \ge 2`$, so that every smooth $`C \in |H|`$ has genus $`g = n+1`$. Then
 
 In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic}\,X = \mathbb{Z}[L] + \mathrm{Pic}^0 X`$; the curves of $`|L|`$ are the zero schemes $`C_t`$ of the sections $`t \ne 0`$; *generic* means off the zero set of a nonzero polynomial in the coordinates of a basis of $`H^0(X, L)`$.
 
-> **Proved from** the named statements [Riemann–Roch for $`\mathrm{End}\,F`$](Named-statements#chiend), [The canonical sequence](Named-statements#cs), [The infinitesimal criterion](Named-statements#inf).
+> **Proved from** the named statements [The canonical sequence](Named-statements#cs), [Bertini for the linear system](Named-statements#bert), [Cor. 1.9, the family half](Named-statements#sard), [Prop. 1.8 [Pareschi]](Named-statements#par).
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `91mH8Zjh3dioPvuyGXQJneCaBtikDehmFcVmpczkp5j` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `imPymc4ex7Sze7WAq3rrgvFK6abiCoDmfEncmRR2qU1` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2083d5ef3044fb5e97c09cacbdf96edcba8f73dd/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/e246d13bb7d4bbc7588e71ceea90e296e664ebca/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,26 +50,26 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/2083d5ef3044fb5e97c09cacbdf96edcba8f73dd/AbelianPetri/OpenPoints.lean#L227">OpenPoints.lean:227</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/e246d13bb7d4bbc7588e71ceea90e296e664ebca/AbelianPetri/OpenPoints.lean#L266">OpenPoints.lean:266</a>)</summary>
 
 ```lean
-theorem mainTheorem_of_openPoints (hC : OpenChiEndFormula)
-    (hq : OpenCokernelOnCurve) (h1 : OpenInfinitesimalCriterion) : MainTheorem
+theorem mainTheorem_of_openPoints (hq : OpenCokernelOnCurve)
+    (hsm : OpenSmoothGenerically) (hsard : OpenSardStep) (hp : OpenPareschi18) : MainTheorem
 ```
 
 </details>
 
 ## Where the proof stands
 
-The theorem is proved from **3 named statements**: propositions the formalization does not
+The theorem is proved from **4 named statements**: propositions the formalization does not
 prove yet. Each is a hypothesis of the theorems that use it, never an axiom, so `#print axioms`
 shows only `propext`, `Classical.choice` and `Quot.sound`, and the list of named statements is
 exactly what the theorem still rests on.
 
 | kind | statements |
 |---|---|
-| named statements | 3: [The canonical sequence](Named-statements#cs), [Riemann–Roch for $`\mathrm{End}\,F`$](Named-statements#chiend), [The infinitesimal criterion](Named-statements#inf) |
-| CA status of the theorem | conditional, on 3 open points |
+| named statements | 4: [The canonical sequence](Named-statements#cs), [Bertini for the linear system](Named-statements#bert), [Cor. 1.9, the family half](Named-statements#sard), [Prop. 1.8 [Pareschi]](Named-statements#par) |
+| CA status of the theorem | conditional, on 4 open points |
 
 ## How to read these pages
 
@@ -94,4 +94,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@2083d5ef](https://github.com/marcellop71/AbelianPetri/tree/2083d5ef3044fb5e97c09cacbdf96edcba8f73dd) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@e246d13b](https://github.com/marcellop71/AbelianPetri/tree/e246d13bb7d4bbc7588e71ceea90e296e664ebca) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
