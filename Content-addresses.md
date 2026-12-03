@@ -236,7 +236,7 @@ project stating it over the same definitions, the status follows from the ids al
 | [No flat subsheaf](The-argument#noflat) | proved | `J2PPhuHz1XNPhLipiTfvvKQcP3JtQRGF7ANW7DVQegJp` |
 | [Prop. 2.1: $`E`$ is stable](Results#lmstab) | proved | `969KmT6G2Nqr1YFYjJHeyEpd43DaSQMRvJjBo6DzvtYS` |
 | [The invariants of $`E`$ (Prop. 2.1)](Results#lminv) | proved | `5pmQezN2J61XDurSwGSy5PAZHzH23SvXdZHQ9D7DjNen` |
-| [Paris 2000](Home#main) | proved | `56xtt1MELewNkQNc4A1qUUDQX8chaVCk7YMjdW6Pokq5` |
+| [the Petri property](Home#main) | proved | `56xtt1MELewNkQNc4A1qUUDQX8chaVCk7YMjdW6Pokq5` |
 | `mainTheoremFull` | proved | `yh3JAXFWQLDWU2R5yuQYmjR1f2HHdoeRgvzFtD1Jt1Z` |
 | `mainTheoremFull_of_mainTheorem` | proved | `3wVt7sxBceyhxdUL8Rx7NurXkuu5Vpg74LbSYwAkDebF` |
 | `mainTheoremFull_of_openPoints` | conditional on 2 open points | `96YGXh8kNfx5hchgR3gLk69NJ98TY789J7nMWRwJ7KWL` |
@@ -352,7 +352,7 @@ project stating it over the same definitions, the status follows from the ids al
 | [The Lazarsfeld–Mukai kernel](The-argument#lmkernel) | definition | `HBLGdrnzJKETcbVPKiehzaJPHp1cshkamugx6LyJxn9k` |
 | [No flat subsheaf](The-argument#noflat) | definition | `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` |
 | [Prop. 2.1, the Lazarsfeld–Mukai sheaf is stable](The-argument#lmstab) | definition | `HBLGdrnzJKETcbVPKiehzaJPHp1cshkamugx6LyJxn9k` |
-| [Paris 2000](Home#main) | definition | `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` |
+| [the Petri property](Home#main) | definition | `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` |
 | `MainTheoremFull` | definition | `EKitgjv7CKRpM7vcTkTLgWurBgQKpD83GVanV5jbD6F7` |
 | [Injective endomorphisms](Results#r-monoend) | definition | `HB69xmkP1QcNRUHrQr2gMTKbE76f7CV4frp6MYJvJjE6` |
 | [Stable sheaves are simple](Results#r-simple) | definition | `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` |
@@ -361,4 +361,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@8fdcaadf](https://github.com/marcellop71/AbelianPetri/tree/8fdcaadfccaa82f9ea178e65348e75e94512df73) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@e4f20b81](https://github.com/marcellop71/AbelianPetri/tree/e4f20b81c07aefb1a0d6ff017e643a8a729148c9) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

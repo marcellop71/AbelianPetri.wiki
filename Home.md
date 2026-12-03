@@ -6,7 +6,7 @@ mathematical notation.
 
 <a id="main"></a>
 
-### Theorem (Paris 2000)
+### Theorem (the Petri property)
 
 Let $`X`$ be a complex abelian surface with $`\mathrm{NS}(X) = \mathbb{Z}\,c_1(H)`$, of type $`(1,n)`$
 with $`n \ge 2`$, so that every smooth $`C \in |H|`$ has genus $`g = n+1`$. Then
@@ -25,7 +25,7 @@ In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic
 >
 > CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem`: `56xtt1MELewNkQNc4A1qUUDQX8chaVCk7YMjdW6Pokq5` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/8fdcaadfccaa82f9ea178e65348e75e94512df73/AbelianPetri/Statement.lean#L158">Statement.lean:158</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/e4f20b81c07aefb1a0d6ff017e643a8a729148c9/AbelianPetri/Statement.lean#L158">Statement.lean:158</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,7 +50,7 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/8fdcaadfccaa82f9ea178e65348e75e94512df73/AbelianPetri/Petri/MainProof.lean#L35">Petri/MainProof.lean:35</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/e4f20b81c07aefb1a0d6ff017e643a8a729148c9/AbelianPetri/Petri/MainProof.lean#L35">Petri/MainProof.lean:35</a>)</summary>
 
 ```lean
 theorem mainTheorem : MainTheorem
@@ -96,4 +96,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@8fdcaadf](https://github.com/marcellop71/AbelianPetri/tree/8fdcaadfccaa82f9ea178e65348e75e94512df73) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@e4f20b81](https://github.com/marcellop71/AbelianPetri/tree/e4f20b81c07aefb1a0d6ff017e643a8a729148c9) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
