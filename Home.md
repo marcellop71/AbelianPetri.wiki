@@ -25,7 +25,7 @@ In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic
 >
 > CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem`: `56xtt1MELewNkQNc4A1qUUDQX8chaVCk7YMjdW6Pokq5` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/e4f20b81c07aefb1a0d6ff017e643a8a729148c9/AbelianPetri/Statement.lean#L158">Statement.lean:158</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/302cdcb32957e5abe8ac502be6c19d28f281f7e9/AbelianPetri/Statement.lean#L158">Statement.lean:158</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,7 +50,7 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/e4f20b81c07aefb1a0d6ff017e643a8a729148c9/AbelianPetri/Petri/MainProof.lean#L35">Petri/MainProof.lean:35</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/302cdcb32957e5abe8ac502be6c19d28f281f7e9/AbelianPetri/Petri/MainProof.lean#L35">Petri/MainProof.lean:35</a>)</summary>
 
 ```lean
 theorem mainTheorem : MainTheorem
@@ -88,7 +88,7 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 ## Pages
 
 - [The argument, from the theorem down](The-argument)
-- [Chapter 1 and the linear system](Named-statements)
+- [The linear system and the infinitesimal criterion](Named-statements)
 - [Results, by part of the thesis](Results)
 - [Catalogue: classical algebraic geometry proved along the way](Catalogue): surfaces, abelian
   varieties, curves, families, each result with its Lean name, hypotheses and gaps
@@ -96,4 +96,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@e4f20b81](https://github.com/marcellop71/AbelianPetri/tree/e4f20b81c07aefb1a0d6ff017e643a8a729148c9) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@302cdcb3](https://github.com/marcellop71/AbelianPetri/tree/302cdcb32957e5abe8ac502be6c19d28f281f7e9) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

@@ -1,7 +1,7 @@
 **[Home](Home)**
 
 - [The argument](The-argument)
-- [Chapter 1 and the linear system](Named-statements)
+- [The linear system and the infinitesimal criterion](Named-statements)
 - [Results](Results)
 - [Catalogue of classical results](Catalogue)
 - [Notes on the thesis](Notes-on-the-thesis)

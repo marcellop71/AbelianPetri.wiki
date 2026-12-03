@@ -37,7 +37,7 @@ endomorphism of a coherent sheaf is an isomorphism.
 - **Hypotheses in Lean:** `[IsProper X.hom]`, `topologicalKrullDim X.left = 2`, `L` invertible
   and ample. No smoothness or integrality is assumed.
 - **Proof idea (docstring):** the cokernel $`Q`$ has $`\chi(Q\otimes L^{m}) = 0`$ for every twist.
-  Writing $`\chi`$ of twists through the top-dimensional components of $`\operatorname{Supp} Q`$
+  Writing $`\chi`$ of twists through the top-dimensional components of $`\mathrm{Supp}\,Q`$
   forces $`Q = 0`$.
 - **Rests on:** Stacks 0BEN (Euler characteristic of twists through the top-dimensional
   components), 0BEV (positivity of $`L^d\cdot Z`$ for $`L`$ ample).
@@ -67,7 +67,7 @@ c_1(Q)\cdot H \ge 0 \qquad (H\ \text{ample}).
   proved.
 - **Hypotheses in Lean:** `X.left` integral and locally noetherian, `X.hom` proper,
   `topologicalKrullDim X.left = 2`, `L` invertible and ample.
-- **Gap:** $`c_1\cdot H`$ is `degH`, defined by $`\chi(Q\otimes L) - \chi(Q) - \operatorname{rk}(Q)\chi(L)`$.
+- **Gap:** $`c_1\cdot H`$ is `degH`, defined by $`\chi(Q\otimes L) - \chi(Q) - \mathrm{rk}(Q)\chi(L)`$.
   For rank $`0`$ this is $`c_1(Q)\cdot H`$ on any surface.
 - **Rests on:** Stacks 0AYT (5) (support of dimension $`\le 0`$), 0BEN (the one-dimensional
   components with multiplicities), 0BEV ($`L\cdot Z > 0`$).
@@ -78,7 +78,7 @@ c_1(Q)\cdot H \ge 0 \qquad (H\ \text{ample}).
 
 On a normal proper surface with $`\chi(\mathcal O_X)=0`$, a coherent subsheaf
 $`G \subseteq \mathcal O_X^{m}`$ with $`c_1(G)\cdot H = 0`$ lies in a trivial subsheaf
-$`\mathcal O_X^{k} \subseteq \mathcal O_X^{m}`$ with $`k = \operatorname{rk} G`$.
+$`\mathcal O_X^{k} \subseteq \mathcal O_X^{m}`$ with $`k = \mathrm{rk}\,G`$.
 
 - **Lean:** statement `AbelianPetri.FlatInTrivial X L` (`AbelianPetri/NoFlat.lean`), proved by
   `AbelianPetri.flatInTrivial`, `AbelianPetri/FlatInTrivialProof.lean`. Status: proved.
@@ -199,4 +199,4 @@ meet with length one, their local equations generate the maximal ideal.
   statement does not use $`L`$.
 
 ---
-*Generated from [AbelianPetri@e4f20b81](https://github.com/marcellop71/AbelianPetri/tree/e4f20b81c07aefb1a0d6ff017e643a8a729148c9) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@302cdcb3](https://github.com/marcellop71/AbelianPetri/tree/302cdcb32957e5abe8ac502be6c19d28f281f7e9) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
