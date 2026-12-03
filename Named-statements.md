@@ -47,7 +47,7 @@ $`x \in K(L)`$; this is the reducedness of $`K(L)`$ (Cartier, characteristic $`0
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.MumfordRTwoStalkReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/b227a9500b88da36fd6446a0e17aa244dae28fe0/AbelianPetri/MumfordStalks.lean#L259">MumfordStalks.lean:259</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MumfordRTwoStalkReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/49759bc3211a93c8b140d34d7fadce2c30d25432/AbelianPetri/MumfordStalks.lean#L259">MumfordStalks.lean:259</a>)</summary>
 
 ```lean
 def MumfordRTwoStalkReduced : Prop :=
@@ -73,7 +73,7 @@ restriction to each curve $`C_c`$ at a point $`(c, D)`$ is $`\mathcal{O}(D)`$.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/b227a9500b88da36fd6446a0e17aa244dae28fe0/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/49759bc3211a93c8b140d34d7fadce2c30d25432/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
 
 ```lean
 def ExistsBNStratumPoincare : Prop :=
@@ -82,6 +82,13 @@ def ExistsBNStratumPoincare : Prop :=
 ```
 
 </details>
+
+The relative Picard atlas is [proved](Results#sard) (the Hilbert scheme of divisors of degree
+$`d + 2n`$ of the universal curve over the smooth locus, twisted by $`L^{-1}`$: on a curve of genus
+$`n + 1`$ every class of degree $`\ge g`$ is effective), as are the $`h^0`$ of the family on each fibre
+and the invariance under $`\mathcal{O}(D) \cong \mathcal{O}(D')`$. Two statements are left inside it:
+base-point freeness is open on each stratum, and the failure of the Petri map is cut out by minors
+there.
 
 Grauert over $`\mathbb{C}[\varepsilon]`$ (constant $`h^0`$ on the fibres of a proper flat family over a
 reduced base gives $`h^0 \ge 2m`$ at every $`\mathbb{C}[\varepsilon]`$-point) is
@@ -109,7 +116,7 @@ where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Se
 >
 > CA: `OpenPareschi18Split`: `9ezQq85SPTgUxXWLAuZWrFtDSP4chu9kHKibJQWQunm9` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/b227a9500b88da36fd6446a0e17aa244dae28fe0/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/49759bc3211a93c8b140d34d7fadce2c30d25432/AbelianPetri/InfinitesimalProof.lean#L152">InfinitesimalProof.lean:152</a>)</summary>
 
 ```lean
 def Pareschi18Split (n : ℕ) : Prop :=
@@ -131,4 +138,4 @@ def Pareschi18Split (n : ℕ) : Prop :=
 </details>
 
 ---
-*Generated from [AbelianPetri@b227a950](https://github.com/marcellop71/AbelianPetri/tree/b227a9500b88da36fd6446a0e17aa244dae28fe0) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@49759bc3](https://github.com/marcellop71/AbelianPetri/tree/49759bc3211a93c8b140d34d7fadce2c30d25432) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
