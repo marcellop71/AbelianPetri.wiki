@@ -58,7 +58,7 @@ annihilator, is proved; the point of $`X`$ is what is left.)
 >
 > CA: `OpenDualPointOfNonReduced`: `E6nFL53675xSSyWb5aq7Nmm2UgTQUae9i2SmFfMqDb8j` (open)
 
-<details><summary>Lean: <code>AbelianPetri.DualPointOfNonReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/737aa1c626982900832d9a1dadcd451572f05722/AbelianPetri/KLReduced.lean#L393">KLReduced.lean:393</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.DualPointOfNonReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0d43b1e2e5d9993c4bedab57b0f8384e28cbc74a/AbelianPetri/KLReduced.lean#L393">KLReduced.lean:393</a>)</summary>
 
 ```lean
 def DualPointOfNonReduced : Prop :=
@@ -87,7 +87,7 @@ restriction to each curve $`C_c`$ at a point $`(c, D)`$ is $`\mathcal{O}(D)`$.
 
 > **Named statement**, not yet proved.
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/737aa1c626982900832d9a1dadcd451572f05722/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0d43b1e2e5d9993c4bedab57b0f8384e28cbc74a/AbelianPetri/SardGrauert.lean#L671">SardGrauert.lean:671</a>)</summary>
 
 ```lean
 def ExistsBNStratumPoincare : Prop :=
@@ -116,7 +116,7 @@ on every affine chart.
 >
 > CA: `OpenPetriClosedOnStratum`: `C24oJV8JcSBGFXV3rgoQTn9u7puUhHffcp43w5Q9ar37` (open)
 
-<details><summary>Lean: <code>AbelianPetri.PetriClosedOnStratum</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/737aa1c626982900832d9a1dadcd451572f05722/AbelianPetri/BNStrata.lean#L928">BNStrata.lean:928</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.PetriClosedOnStratum</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0d43b1e2e5d9993c4bedab57b0f8384e28cbc74a/AbelianPetri/BNStrata.lean#L928">BNStrata.lean:928</a>)</summary>
 
 ```lean
 def PetriClosedOnStratum : Prop :=
@@ -156,7 +156,7 @@ where $`\nu \colon H^0(N_C) \cong H^0(K_C) \cong H^1(\mathcal{O}_C)^\vee`$ is Se
 >
 > CA: `OpenPareschi18Vanishing`: `BTBV5vofPHCeuHsqE82rmWU84YTr7cLvN6FACh2RgBan` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Pareschi18Vanishing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/737aa1c626982900832d9a1dadcd451572f05722/AbelianPetri/PareschiSplit.lean#L167">PareschiSplit.lean:167</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Pareschi18Vanishing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/0d43b1e2e5d9993c4bedab57b0f8384e28cbc74a/AbelianPetri/PareschiSplit.lean#L167">PareschiSplit.lean:167</a>)</summary>
 
 ```lean
 def Pareschi18Vanishing (n : ℕ) (nT : ∀ t : Γ(L, ⊤), TangentVector X → H0N L t) : Prop :=
@@ -175,4 +175,4 @@ def Pareschi18Vanishing (n : ℕ) (nT : ∀ t : Γ(L, ⊤), TangentVector X → 
 </details>
 
 ---
-*Generated from [AbelianPetri@737aa1c6](https://github.com/marcellop71/AbelianPetri/tree/737aa1c626982900832d9a1dadcd451572f05722) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@0d43b1e2](https://github.com/marcellop71/AbelianPetri/tree/0d43b1e2e5d9993c4bedab57b0f8384e28cbc74a) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
