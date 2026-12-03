@@ -20,7 +20,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_61` | conditional on 2 open points | `85niyiRJy4cS7AU2R1XrrMQyHH8GtyAYE4ARe72WRRoP` |
 | `mainTheorem_of_62` | conditional on 1 open points | `Ekm7zXQsro8Rd43yCSacWsbk9yfAU4gqNZgB7cdgSQWP` |
 | `mainTheorem_of_63` | conditional on 1 open points | `41mJUzZcxDgRCLgHiomZHbBrpWFEFUHxdTdGArRhotEj` |
-| [Paris 2000](Home#main) | conditional on 8 open points | `5HkrDyXdCe4Spfppwbsgiyri7J2pKpwJeMLA6YZiffke` |
+| [Paris 2000](Home#main) | conditional on 8 open points | `GaZnifGJ9bgkRo8EqGzHUSWc23YThhXBi1j6MMYwWrbM` |
 | `mainTheorem_of_openPoints_baseLocus` | conditional on 7 open points | `4wg3yz6yyN9nw1Qzqnytzsv1Qim7EAgcCe6Jh7DE9tws` |
 | `mainTheorem_of_openPoints_bertini` | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
@@ -30,6 +30,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_deformations` | conditional on 4 open points | `HqMV2Tnasa3DEyvSHq2JLtSU99rukipbXe1KR1Kbg9WC` |
 | `mainTheorem_of_openPoints_family` | conditional on 6 open points | `6eichW3mE9G9dgBxXX3RLsUyEDHUFvy2WZ3Ni7pE5VK2` |
 | `mainTheorem_of_openPoints_five` | conditional on 5 open points | `BxWPuVY7Cf3awE7Z3FTjzw7QgwrFmyJmSEKCop7p8uuL` |
+| `mainTheorem_of_openPoints_kl` | conditional on 8 open points | `5HkrDyXdCe4Spfppwbsgiyri7J2pKpwJeMLA6YZiffke` |
 | `mainTheorem_of_openPoints_pairing` | conditional on 8 open points | `4V5yeh7kLty7WyhK2UVMWVkE3upEJNqzauwPbmErsH3P` |
 | `mainTheorem_of_openPoints_pieces` | conditional on 9 open points | `4r4UdCzU8aq7D4r6rbVHNRCMwzVXqnFL9kHD2YLc5a8r` |
 | `mainTheorem_of_openPoints_sard` | conditional on 4 open points | `9emDoXWyUaLMfBX1tRbV7yTLm1nqhKVzSW1dwZyPjPWY` |
@@ -38,6 +39,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_smooth` | conditional on 4 open points | `H4FkEdCtaGvp4KgJdSRuUgrne6F5irjTVxZvoCgRAT4R` |
 | `mainTheorem_of_openPoints_three` | conditional on 3 open points | `91mH8Zjh3dioPvuyGXQJneCaBtikDehmFcVmpczkp5j` |
 | `openCanonicalMap_of` | conditional on 2 open points | `5wG4YdVM6psze7JWNcroWWUWhVovksUSugkPpTrsBqdd` |
+| `openKLTranslations_of` | conditional on 2 open points | `8ju78iYAZ6SbbfpFZ4k1UnqfhyFABcvSNvGtQHNPRMoN` |
 | `openProp315_of` | conditional on 2 open points | `FpGCB19N3TfZ7cg22w4JAQgnxQtyEc5N9RC8uDNJWD2K` |
 | `OpenBaseLengthBound` | open | `7ouUauJ27JptNaHbyFCWCvybhtAAZmTHDMuVjQr9sTtE` |
 | `OpenBaseLocus` | open | `EVjENqpQc39DAPqxEA2zRQ3EjrjAxfjPiWcABcUYEK4q` |
@@ -54,6 +56,8 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenExistsBNPieces` | open | `FNvhMZhGPJz2w4mFHdEzJw2RCqVnk3b68GxKLm6sn67A` |
 | `OpenExistsPiecesWithTangents` | open | `7fuDYV2oQJyZA885Aru7XBRx5qUnrVSzx4kbvDeMq2Zg` |
 | `OpenInfinitesimalCriterion` | open | `9Y8R3hLr8onsh9ZyAPBV2yNDgfapZLKEGnpDygvPVZtC` |
+| `OpenKLOrderChi` | open | `22CZRn3ikwsBSG7KQhQGfgKHwoxvFuyqY4PbzxBtpKGT` |
+| `OpenKLOrderChiLower` | open | `411goJj92xS5fQ7j4o3HDJUXSnmAJayexihm7BGjWe3d` |
 | `OpenKLTranslations` | open | `H7aqK3FE1EqgvPg7XMv8H4XZqHmx1Xob13dJ5dWLkrt1` |
 | `OpenLMStableE` | open | `A4tBrwDqgxaFcRbSdVWpLJJjzhBtTZUmLfkEEzzk5CTR` |
 | `OpenLinearIsDirection` | open | `GUJKP8eBMpeF5uW7EdpjH23ZDonmQMGs1nan1XLwd5fa` |
@@ -91,6 +95,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `InfBN.normalIsCanonical` | proved | `5ffK6Ahu6Mqn2amAHczHNVqJRMH5sa9EyyLY1G3D3NNd` |
 | `InfBN.nu_separates` | proved | `C1L4tK9TzXrKRQhmYuk5SRkjw6fEcCSDLWXXRachP98Z` |
 | `InfBN.pareschi18_of_normal` | proved | `CZoUQVXPUCurQvwmG7kfhA9ijJ7561vcGTwS9het3h9K` |
+| `KL.mapsTo_commonZeroSet` | proved | `9fvr6Cg7CZSPnYtJRdA2L6Mms3YSXXuyP8o2RNBY74iN` |
 | `LMDualAlgebra.nonempty_ker_linearEquiv_of_surjective` | proved | `4KHRvmvC5Ysw3SEeS3sXoW2xkxBt3dCC1qJs3Kw9AkNa` |
 | `OpenBogomolovSemistable` | proved | `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` |
 | `OpenChiEndFormula` | proved | `6nFqTJzr633rSMNP1CYL1cpQv79PVT474F5vMmcYHf5R` |
@@ -230,4 +235,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@dbdc8083](https://github.com/marcellop71/AbelianPetri/tree/dbdc8083c0428d97dd5d1899af6be5fc17ed6a00) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@acd9cb05](https://github.com/marcellop71/AbelianPetri/tree/acd9cb05587223ac524a293856a532fe2d29455e) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
