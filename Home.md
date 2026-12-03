@@ -21,11 +21,11 @@ with $`n \ge 2`$, so that every smooth $`C \in |H|`$ has genus $`g = n+1`$. Then
 
 In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic}\,X = \mathbb{Z}[L] + \mathrm{Pic}^0 X`$; the curves of $`|L|`$ are the zero schemes $`C_t`$ of the sections $`t \ne 0`$; *generic* means off the zero set of a nonzero polynomial in the coordinates of a basis of $`H^0(X, L)`$.
 
-> **Proved from** the named statements [The canonical sequence](Named-statements#cs), [Multiplicities](Named-statements#len), [Deformations inside $`L`$](Named-statements#lin), [Brill–Noether pieces over $`L`$](Named-statements#sard), [Flat base change for $`H^0`$](Named-statements#triv), [Prop. 1.8 [Pareschi]](Named-statements#par).
+> **Proved from** the named statements [The canonical sequence](Named-statements#cs), [The Koszul identity](Named-statements#len), [Lengths](Named-statements#zdl), [Length one](Named-statements#llo), [Closed fibre](Named-statements#lin), [Same zero scheme](Named-statements#unit), [Sections over $`\mathbb{C}[\varepsilon]`$](Named-statements#heps), [Prop. 1.8 [Pareschi]](Named-statements#par).
 >
-> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `DJHHTUERQed8Wt4pF3HQrXdQqczHcfUGjj11zkXTz8Sn` (conditional)
+> CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem_of_openPoints`: `2mxyuPSDHuAuAbD7BPi82wBz6HDi7vWmeV9J462NBmxw` (conditional)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/756826adcf0195317f93853bf3ed785d59578a00/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/4bd45fbb912d2e4e8426ed84abd3bcadd6414871/AbelianPetri/Statement.lean#L155">Statement.lean:155</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,28 +50,29 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/756826adcf0195317f93853bf3ed785d59578a00/AbelianPetri/OpenPoints.lean#L580">OpenPoints.lean:580</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem_of_openPoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/4bd45fbb912d2e4e8426ed84abd3bcadd6414871/AbelianPetri/OpenPoints.lean#L636">OpenPoints.lean:636</a>)</summary>
 
 ```lean
-theorem mainTheorem_of_openPoints (hc : OpenTwistFamily)
-    (hlen : OpenBaseLengthBound) (hk : OpenKLChiProduct) (hl : OpenKLChiKernelLe)
-    (hA : OpenLinearIsDirection) (hP : OpenExistsPiecesWithTangents) (hT : Sard.TrivialH0)
-    (hp : OpenPareschi18Explicit) : MainTheorem
+theorem mainTheorem_of_openPoints (hc : OpenTwistFamily) (hk : OpenKoszulIdentity)
+    (hz : OpenZeroDimLength) (hl : OpenLocalLengthOne) (hkun : OpenKLChiProduct)
+    (hler : OpenKLChiKernelLe) (hF : Sard.ZeroSchemeClosedFibre) (hU : Sard.SameZeroSchemeUnit)
+    (hE : Sard.H0EpsUpperBound) (hB : OpenPiecesWithTangentBounds) (hp : OpenPareschi18Split) :
+    MainTheorem
 ```
 
 </details>
 
 ## Where the proof stands
 
-The theorem is proved from **8 named statements**: propositions the formalization does not
+The theorem is proved from **11 named statements**: propositions the formalization does not
 prove yet. Each is a hypothesis of the theorems that use it, never an axiom, so `#print axioms`
 shows only `propext`, `Classical.choice` and `Quot.sound`, and the list of named statements is
 exactly what the theorem still rests on.
 
 | kind | statements |
 |---|---|
-| named statements | 8: [The canonical sequence](Named-statements#cs), [Multiplicities](Named-statements#len), [Künneth for χ](Named-statements#kun), [Leray along the first factor](Named-statements#kl), [Brill–Noether pieces over $`L`$](Named-statements#sard), [Deformations inside $`L`$](Named-statements#lin), [Flat base change for $`H^0`$](Named-statements#triv), [Prop. 1.8 [Pareschi]](Named-statements#par) |
-| CA status of the theorem | conditional, on 8 open points |
+| named statements | 11: [The canonical sequence](Named-statements#cs), [The Koszul identity](Named-statements#len), [Lengths](Named-statements#zdl), [Length one](Named-statements#llo), [Künneth for χ](Named-statements#kun), [Leray along the first factor](Named-statements#kl), [Brill–Noether pieces over $`L`$](Named-statements#sard), [Sections over $`\mathbb{C}[\varepsilon]`$](Named-statements#heps), [Closed fibre](Named-statements#lin), [Same zero scheme](Named-statements#unit), [Prop. 1.8 [Pareschi]](Named-statements#par) |
+| CA status of the theorem | conditional, on 11 open points |
 
 ## How to read these pages
 
@@ -96,4 +97,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@756826ad](https://github.com/marcellop71/AbelianPetri/tree/756826adcf0195317f93853bf3ed785d59578a00) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@4bd45fbb](https://github.com/marcellop71/AbelianPetri/tree/4bd45fbb912d2e4e8426ed84abd3bcadd6414871) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
