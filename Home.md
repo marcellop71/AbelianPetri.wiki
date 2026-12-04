@@ -25,7 +25,7 @@ In Lean the polarization is an ample $`L`$ with $`h^0(L) = n`$ and $`\mathrm{Pic
 >
 > CA: `MainTheorem`: `GVr72fsMAoYU33ezD1T7BEtfxoSdQp5mvV2RhUcUdSNB` (definition); `mainTheorem`: `56xtt1MELewNkQNc4A1qUUDQX8chaVCk7YMjdW6Pokq5` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3e35fb7817a65275e6f76f88179891614104ab56/AbelianPetri/Statement.lean#L159">Statement.lean:159</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/9960a484ba4660bd7576b593969aba1d33ac5329/AbelianPetri/Statement.lean#L159">Statement.lean:159</a>)</summary>
 
 ```lean
 def MainTheorem : Prop :=
@@ -50,7 +50,7 @@ def MainTheorem : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/3e35fb7817a65275e6f76f88179891614104ab56/AbelianPetri/Petri/MainProof.lean#L35">Petri/MainProof.lean:35</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mainTheorem</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/9960a484ba4660bd7576b593969aba1d33ac5329/AbelianPetri/Petri/MainProof.lean#L35">Petri/MainProof.lean:35</a>)</summary>
 
 ```lean
 theorem mainTheorem : MainTheorem
@@ -96,4 +96,4 @@ The typeset statement is our reading of that Lean text; the Lean text is what is
 - [Content addresses](Content-addresses)
 
 ---
-*Generated from [AbelianPetri@3e35fb78](https://github.com/marcellop71/AbelianPetri/tree/3e35fb7817a65275e6f76f88179891614104ab56) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@9960a484](https://github.com/marcellop71/AbelianPetri/tree/9960a484ba4660bd7576b593969aba1d33ac5329) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
