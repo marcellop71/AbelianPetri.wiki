@@ -16,7 +16,7 @@ $`K_X \cong \mathcal{O}_X`$ and Kodaira vanishing.
 >
 > CA: `chi_eq_h0`: `5X3L2N9JPSe5tkM7ChPRJjv58tQTqjWyx1DzL3La72xn` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.chi_eq_h0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/Kodaira.lean#L68">Kodaira.lean:68</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.chi_eq_h0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/Kodaira.lean#L68">Kodaira.lean:68</a>)</summary>
 
 ```lean
 theorem chi_eq_h0 (hdim : topologicalKrullDim X.left = 2) (L : X.left.Modules)
@@ -44,7 +44,7 @@ $`h^0(\Omega^1_X) = 2`$.
 >
 > CA: `chi_unit_eq`: `Cbo3VkGBsAH4WL3ioJr1KGF175jFGTSTrUYv33LiJwaG` (proved); `hi_unit_one_le_two`: `HqohFgthu2NcSn8MXjsn5HYUFNCccKKn8ftkKBYas7U6` (proved); `chiStructureZero_iff`: `GEQMAMY9Wt5pTyY7kaTjVx7fiePspCidn3qZ8aQs1WDN` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.chi_unit_eq</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/StructureChi.lean#L103">StructureChi.lean:103</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.chi_unit_eq</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/StructureChi.lean#L103">StructureChi.lean:103</a>)</summary>
 
 ```lean
 theorem chi_unit_eq :
@@ -52,14 +52,14 @@ theorem chi_unit_eq :
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.hi_unit_one_le_two</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/StructureChi.lean#L179">StructureChi.lean:179</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.hi_unit_one_le_two</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/StructureChi.lean#L179">StructureChi.lean:179</a>)</summary>
 
 ```lean
 theorem hi_unit_one_le_two : hi X (structureModule X.left) 1 ≤ 2
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.chiStructureZero_iff</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/StructureChi.lean#L198">StructureChi.lean:198</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.chiStructureZero_iff</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/StructureChi.lean#L198">StructureChi.lean:198</a>)</summary>
 
 ```lean
 theorem chiStructureZero_iff : ChiStructureZero X ↔ H1StructureTwo X
@@ -83,7 +83,7 @@ $`2h^0(\Omega^1_X) \le b_1 = h^0(\Omega^1_X) + h^1(\mathcal{O}_X)`$.
 >
 > CA: `OpenChiStructureZero`: `5DFxa48LkbpYD33aDHJ9xDLwWp5rFqBo3vHZh9HpMXwC` (proved); `chiStructureZero`: `FXmCttEyPU18Eux4KoVtAjMJgJduhEFp5KgKPpqFuJjp` (proved); `finrank_differentials_le_finrank_unit_one_of_surface`: `4pEBoVug4C1WeSCiw2LWxQUfS9LAiDcc5bqWK3o7dS8a` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.ChiStructureZero</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/Trivial.lean#L28">Trivial.lean:28</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiStructureZero</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/Trivial.lean#L28">Trivial.lean:28</a>)</summary>
 
 ```lean
 def ChiStructureZero (X : Over (Spec (.of ℂ))) : Prop :=
@@ -91,7 +91,7 @@ def ChiStructureZero (X : Over (Spec (.of ℂ))) : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.chiStructureZero</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/HodgeSymmetry.lean#L122">HodgeSymmetry.lean:122</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.chiStructureZero</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/HodgeSymmetry.lean#L122">HodgeSymmetry.lean:122</a>)</summary>
 
 ```lean
 theorem chiStructureZero (hdim : topologicalKrullDim X.left = 2)
@@ -100,7 +100,7 @@ theorem chiStructureZero (hdim : topologicalKrullDim X.left = 2)
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.finrank_differentials_le_finrank_unit_one_of_surface</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/HodgeSymmetry.lean#L43">HodgeSymmetry.lean:43</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.finrank_differentials_le_finrank_unit_one_of_surface</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/HodgeSymmetry.lean#L43">HodgeSymmetry.lean:43</a>)</summary>
 
 ```lean
 theorem finrank_differentials_le_finrank_unit_one_of_surface
@@ -129,7 +129,7 @@ hence integral of dimension one, and
 >
 > CA: `Adjunction`: `4NoqPdGLXf1z3wHFFoe4oPWJvCZR6kpRDvZSPK1RNGzA` (definition); `adjunction_of`: `9t7yZFvAcmunX4RiuLTgUtwQtXCkxAZTyEZHaXTfbyTT` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.Adjunction</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/NoLineBundle.lean#L43">NoLineBundle.lean:43</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Adjunction</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/NoLineBundle.lean#L43">NoLineBundle.lean:43</a>)</summary>
 
 ```lean
 def Adjunction : Prop :=
@@ -137,7 +137,7 @@ def Adjunction : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.adjunction_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/CurveGenus.lean#L87">CurveGenus.lean:87</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.adjunction_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/CurveGenus.lean#L87">CurveGenus.lean:87</a>)</summary>
 
 ```lean
 theorem adjunction_of (hdim : topologicalKrullDim X.left = 2) (L : X.left.Modules)
@@ -162,7 +162,7 @@ sequences
 >
 > CA: `CurveDegree`: `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` (definition); `curveDegree_of`: `8mR4oc7HmNmstXBqqNZJDXfGPi21NMD2etJFCP7d9Jx2` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.CurveDegree</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/PushedDegree.lean#L110">PushedDegree.lean:110</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CurveDegree</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/PushedDegree.lean#L110">PushedDegree.lean:110</a>)</summary>
 
 ```lean
 def CurveDegree (X : Over (Spec (.of ℂ))) [IsIntegral X.left] (L : X.left.Modules)
@@ -177,7 +177,7 @@ def CurveDegree (X : Over (Spec (.of ℂ))) [IsIntegral X.left] (L : X.left.Modu
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.curveDegree_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/SurfaceDuality.lean#L140">SurfaceDuality.lean:140</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.curveDegree_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/SurfaceDuality.lean#L140">SurfaceDuality.lean:140</a>)</summary>
 
 ```lean
 theorem curveDegree_of (hdim : topologicalKrullDim X.left = 2) (L : X.left.Modules)
@@ -202,7 +202,7 @@ reflexive, and on a regular surface reflexive coherent sheaves are locally free 
 >
 > CA: `finrank_dual_eq`: `FJ7PgLCkYkXdT8crTigZyT463zwPqwa4earMDg6EuLQm` (proved); `chi_dual_eq`: `2a11gM9mjVHAaVfeg3nzZ2RGyRn2CaCPCRT8RexNFJpu` (proved); `isFiniteLocallyFree_lmE`: `FaDmqbeao7ZMwwGWovsTAxaGADhoiggziduah5AUX3yK` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.finrank_dual_eq</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/BundleDuality.lean#L35">BundleDuality.lean:35</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.finrank_dual_eq</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/BundleDuality.lean#L35">BundleDuality.lean:35</a>)</summary>
 
 ```lean
 theorem finrank_dual_eq (F : X.left.Modules)
@@ -214,7 +214,7 @@ theorem finrank_dual_eq (F : X.left.Modules)
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.chi_dual_eq</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/BundleDuality.lean#L82">BundleDuality.lean:82</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.chi_dual_eq</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/BundleDuality.lean#L82">BundleDuality.lean:82</a>)</summary>
 
 ```lean
 theorem chi_dual_eq (F : X.left.Modules)
@@ -223,7 +223,7 @@ theorem chi_dual_eq (F : X.left.Modules)
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.isFiniteLocallyFree_lmE</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/BundleDuality.lean#L123">BundleDuality.lean:123</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.isFiniteLocallyFree_lmE</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/BundleDuality.lean#L123">BundleDuality.lean:123</a>)</summary>
 
 ```lean
 theorem isFiniteLocallyFree_lmE {M : X.left.Modules} {h : ℕ} (s : Fin h → M.sections)
@@ -249,7 +249,7 @@ $`c_1 \cdot H = \sum m_Z (H \cdot Z)`$, and dévissage reduces every coherent sh
 >
 > CA: `OpenDegreeDivisible`: `ETWnFtJzczG3Lw16pQmfz2XQL16Nk9hSpBifxB6WdKM1` (proved); `degreeDivisible`: `Fcf4d1JawyRU6nnWPrQSCwbVmcrh13FJBcz11hTBMhqV` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.DegreeDivisible</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/Stability.lean#L28">Stability.lean:28</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.DegreeDivisible</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/Stability.lean#L28">Stability.lean:28</a>)</summary>
 
 ```lean
 def DegreeDivisible : Prop :=
@@ -257,7 +257,7 @@ def DegreeDivisible : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.degreeDivisible</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/DegreeDivisibleProof.lean#L695">DegreeDivisibleProof.lean:695</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.degreeDivisible</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/DegreeDivisibleProof.lean#L695">DegreeDivisibleProof.lean:695</a>)</summary>
 
 ```lean
 theorem degreeDivisible (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVariety ℂ X]
@@ -284,7 +284,7 @@ $`c_1 \cdot H = \sum_Z m_Z (L \cdot Z)`$ (Stacks 0BEN) and $`L \cdot Z > 0`$ (St
 >
 > CA: `TorsionDegreeNonneg`: `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` (definition); `torsionDegreeNonneg`: `CAnEseQBxiS9FpN2VG9ALEQgTFseagNrd4ao5by2pYHW` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.TorsionDegreeNonneg</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/SameRank.lean#L57">SameRank.lean:57</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.TorsionDegreeNonneg</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/SameRank.lean#L57">SameRank.lean:57</a>)</summary>
 
 ```lean
 def TorsionDegreeNonneg : Prop :=
@@ -292,7 +292,7 @@ def TorsionDegreeNonneg : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.torsionDegreeNonneg</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/TorsionDegree.lean#L139">TorsionDegree.lean:139</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.torsionDegreeNonneg</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/TorsionDegree.lean#L139">TorsionDegree.lean:139</a>)</summary>
 
 ```lean
 theorem torsionDegreeNonneg [IsProper X.hom] [IsLocallyNoetherian X.left]
@@ -313,7 +313,7 @@ $`\chi(Q \otimes L^m) = 0`$ for every $`m`$, and such a $`Q`$ is zero.
 >
 > CA: `MonoEndIsIso`: `HB69xmkP1QcNRUHrQr2gMTKbE76f7CV4frp6MYJvJjE6` (definition); `monoEndIsIso`: `5F7mkdKhmPS868NCS6fkFyFXXRKBKe9VfUmoyLovqVJe` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.MonoEndIsIso</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/StableSimple.lean#L69">StableSimple.lean:69</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.MonoEndIsIso</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/StableSimple.lean#L69">StableSimple.lean:69</a>)</summary>
 
 ```lean
 def MonoEndIsIso (X : Over (Spec (.of ℂ))) : Prop :=
@@ -321,7 +321,7 @@ def MonoEndIsIso (X : Over (Spec (.of ℂ))) : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.monoEndIsIso</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/MonoEnd.lean#L183">MonoEnd.lean:183</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.monoEndIsIso</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/MonoEnd.lean#L183">MonoEnd.lean:183</a>)</summary>
 
 ```lean
 theorem monoEndIsIso [IsProper X.hom] (hdimX : topologicalKrullDim X.left = 2)
@@ -341,7 +341,7 @@ A nonzero endomorphism of a $`\mu_H`$-stable sheaf is an isomorphism.
 >
 > CA: `StableIsSimple`: `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` (definition); `stableIsSimple_of`: `Fq4q2unhdk5g95CQAZbD8s3a7y45uffJDfCEE9bGvVmx` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.StableIsSimple</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/HomFromKernels.lean#L112">HomFromKernels.lean:112</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.StableIsSimple</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/HomFromKernels.lean#L112">HomFromKernels.lean:112</a>)</summary>
 
 ```lean
 def StableIsSimple : Prop :=
@@ -349,7 +349,7 @@ def StableIsSimple : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.stableIsSimple_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/StableSimple.lean#L115">StableSimple.lean:115</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.stableIsSimple_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/StableSimple.lean#L115">StableSimple.lean:115</a>)</summary>
 
 ```lean
 theorem stableIsSimple_of [IsProper X.hom] [IsLocallyNoetherian X.left] (hM : MonoEndIsIso X) :
@@ -368,7 +368,7 @@ A subsheaf of $`\mathcal{O}_X^m`$ has $`c_1 \cdot H \le 0`$.
 >
 > CA: `TrivialSemistable`: `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` (definition); `trivialSemistable_of`: `949FfJP5RMnvia1zkEtgptkjAFNqBJpbpJXVGWjhi1Fq` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.TrivialSemistable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/NoFlat.lean#L57">NoFlat.lean:57</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.TrivialSemistable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/NoFlat.lean#L57">NoFlat.lean:57</a>)</summary>
 
 ```lean
 def TrivialSemistable : Prop :=
@@ -377,7 +377,7 @@ def TrivialSemistable : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.trivialSemistable_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/TrivialSemistable.lean#L103">TrivialSemistable.lean:103</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.trivialSemistable_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/TrivialSemistable.lean#L103">TrivialSemistable.lean:103</a>)</summary>
 
 ```lean
 theorem trivialSemistable_of [IsProper X.hom] [IsLocallyNoetherian X.left]
@@ -403,7 +403,7 @@ points, where $`X`$ has depth $`2`$, so every map $`I \to \mathcal{O}_X`$ extend
 >
 > CA: `OpenFlatInTrivial`: `DjC6ytQuwvEs6CAji8ZThQH79cyvtD53SGKGNhif2Qsq` (proved); `flatInTrivial`: `HNzo1JWKpXXFfvUj6tqTZShZzrKbpJ3ba3iWq5U9w2gU` (proved); `hartogsUnit`: `F6nD3rUdEN69fqLG9ayX26dPFXCSBMqEWpD5yE6v1dcw` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.FlatInTrivial</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/NoFlat.lean#L62">NoFlat.lean:62</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.FlatInTrivial</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/NoFlat.lean#L62">NoFlat.lean:62</a>)</summary>
 
 ```lean
 def FlatInTrivial : Prop :=
@@ -414,7 +414,7 @@ def FlatInTrivial : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.flatInTrivial</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/FlatInTrivialProof.lean#L491">FlatInTrivialProof.lean:491</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.flatInTrivial</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/FlatInTrivialProof.lean#L491">FlatInTrivialProof.lean:491</a>)</summary>
 
 ```lean
 theorem flatInTrivial [IsProper X.hom] [IsLocallyNoetherian X.left] [IsNormal X.left]
@@ -423,7 +423,7 @@ theorem flatInTrivial [IsProper X.hom] [IsLocallyNoetherian X.left] [IsNormal X.
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.hartogsUnit</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/FlatInTrivialProof.lean#L457">FlatInTrivialProof.lean:457</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.hartogsUnit</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/FlatInTrivialProof.lean#L457">FlatInTrivialProof.lean:457</a>)</summary>
 
 ```lean
 theorem hartogsUnit [IsProper X.hom] [IsLocallyNoetherian X.left] [IsNormal X.left]
@@ -447,7 +447,7 @@ least order allowed at $`x`$; at the generic point, any nonzero section.
 >
 > CA: `exists_section_span_germ_eq_top`: `BiLR47D7Bgh8r7myL4UkEaQTsmzSH42icKEcH4HjpMvN` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.exists_section_span_germ_eq_top</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/CurveGeneration.lean#L118">CurveGeneration.lean:118</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.exists_section_span_germ_eq_top</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/CurveGeneration.lean#L118">CurveGeneration.lean:118</a>)</summary>
 
 ```lean
 theorem exists_section_span_germ_eq_top {C : Scheme.{0}} (g : C ⟶ Spec (.of ℂ)) [IsProper g]
@@ -474,7 +474,7 @@ the coordinate of a meromorphic section.
 >
 > CA: `exists_epi_evalMap`: `9ngBvz4L2Wd1ou3YAs2oGC26jBXSirVdacFhhBNnhCbR` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.exists_epi_evalMap</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/EvalEpi.lean#L161">EvalEpi.lean:161</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.exists_epi_evalMap</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/EvalEpi.lean#L161">EvalEpi.lean:161</a>)</summary>
 
 ```lean
 theorem exists_epi_evalMap {X : Over (Spec (.of ℂ))} (L : X.left.Modules) (t : Γ(L, ⊤))
@@ -501,7 +501,7 @@ The quotient of $`i_*A`$ by a nonzero subsheaf has support of dimension $`\le 0`
 >
 > CA: `CurveQuotientZeroDim`: `C1p8qNSUM9JZzbMfVUYhGjVLsJMYripXPrmQsyLnaTJa` (definition); `curveQuotientZeroDim`: `GL6VxLjMMYdtrpKPz7xALjvaVieW1pah1qj1CgRuRzvq` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.CurveQuotientZeroDim</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/CurveQuotient.lean#L30">CurveQuotient.lean:30</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CurveQuotientZeroDim</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/CurveQuotient.lean#L30">CurveQuotient.lean:30</a>)</summary>
 
 ```lean
 def CurveQuotientZeroDim (X : Over (Spec (.of ℂ))) [IsIntegral X.left] (L : X.left.Modules)
@@ -515,7 +515,7 @@ def CurveQuotientZeroDim (X : Over (Spec (.of ℂ))) [IsIntegral X.left] (L : X.
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.curveQuotientZeroDim</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/CurveQuotientZero.lean#L141">CurveQuotientZero.lean:141</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.curveQuotientZeroDim</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/CurveQuotientZero.lean#L141">CurveQuotientZero.lean:141</a>)</summary>
 
 ```lean
 theorem curveQuotientZeroDim (X : Over (Spec (.of ℂ))) [IsIntegral X.left]
@@ -537,7 +537,7 @@ $`d \ne g - 1`$.
 >
 > CA: `petri_of_base_case`: `DUf8Y7cbEDFBTsxP7DeQQqQhmtFMtbzvSVGg5QhNHKZk` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.petri_of_base_case</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/Curves.lean#L184">Curves.lean:184</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.petri_of_base_case</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/Curves.lean#L184">Curves.lean:184</a>)</summary>
 
 ```lean
 theorem petri_of_base_case {C : Scheme.{0}} (f : C ⟶ Spec (.of ℂ)) [IsProper f] [Smooth f]
@@ -568,7 +568,7 @@ $`H^0(\mathcal{O}_X) = \mathbb{C}`$ and give a linear relation among the basis, 
 >
 > CA: `OpenLMGeneration`: `35KzbdJxz9S1h8eLi778QWiivsqYcdh6YTBPyytZsM7s` (proved); `lmGeneration`: `8xmFAsghP714mTim2q2mYDPCkSAjzDuBDc1ZCjGvYMYf` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.LMGeneration</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/LMKernel.lean#L70">LMKernel.lean:70</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.LMGeneration</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/LMKernel.lean#L70">LMKernel.lean:70</a>)</summary>
 
 ```lean
 def LMGeneration : Prop :=
@@ -582,7 +582,7 @@ def LMGeneration : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.lmGeneration</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/LMGenerationProof.lean#L141">LMGenerationProof.lean:141</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.lmGeneration</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/LMGenerationProof.lean#L141">LMGenerationProof.lean:141</a>)</summary>
 
 ```lean
 theorem lmGeneration : LMGeneration X L
@@ -606,7 +606,7 @@ $`c_1(G) \cdot H \le -c_1(Q) \cdot H = c_1(K) \cdot H - c_1(F) \cdot H`$ with $`
 >
 > CA: `OpenLMStability`: `2PiLquc8oTsRixXtfkjjEKzjKsM4HNLiGyjrWTa3YhVE` (proved); `lmStability_of`: `969KmT6G2Nqr1YFYjJHeyEpd43DaSQMRvJjBo6DzvtYS` (proved); `isMuStable_dualSheaf`: `6Jv8XccisEd5rxoFywxkMTasnqrGaDSre2t7h9XhVAfH` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.LMStability</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/LMStable.lean#L28">LMStable.lean:28</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.LMStability</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/LMStable.lean#L28">LMStable.lean:28</a>)</summary>
 
 ```lean
 def LMStability (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left] (L : X.left.Modules)
@@ -620,7 +620,7 @@ def LMStability (X : Over (Spec (.of ℂ))) [GrpObj X] [IsIntegral X.left] (L : 
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.lmStability_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/LMStabilityProof.lean#L215">LMStabilityProof.lean:215</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.lmStability_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/LMStabilityProof.lean#L215">LMStabilityProof.lean:215</a>)</summary>
 
 ```lean
 theorem lmStability_of (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVariety ℂ X]
@@ -631,7 +631,7 @@ theorem lmStability_of (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVariety 
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.isMuStable_dualSheaf</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/LMStabilityProof.lean#L66">LMStabilityProof.lean:66</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.isMuStable_dualSheaf</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/LMStabilityProof.lean#L66">LMStabilityProof.lean:66</a>)</summary>
 
 ```lean
 theorem isMuStable_dualSheaf (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVariety ℂ X]
@@ -661,7 +661,7 @@ $`\chi(W \otimes L) + \chi(W \otimes L^{-1}) - 2\chi(W) = 2\mathrm{rk}(W)\chi(L)
 >
 > CA: `lmStableE_of`: `5pmQezN2J61XDurSwGSy5PAZHzH23SvXdZHQ9D7DjNen` (proved); `lmDual_invariants`: `2jJtwE2v2tibsARJzJ5LxaFh38KfKc3ag2BpGpb5bYzY` (proved); `isFiniteLocallyFree_lmDual`: `AqweKooy8f3uKS6kE6G5KvhkdgptT5SQ6ar6Z2gF8hE9` (proved); `degH_dual`: `EWsz8HGpisGU6xnjrmoQW14qNE8b8EZ5t6YRniDHSHqt` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.lmStableE_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/LMStable.lean#L38">LMStable.lean:38</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.lmStableE_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/LMStable.lean#L38">LMStable.lean:38</a>)</summary>
 
 ```lean
 theorem lmStableE_of (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVariety ℂ X]
@@ -671,7 +671,7 @@ theorem lmStableE_of (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVariety �
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.lmDual_invariants</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/LMDualFree.lean#L383">LMDualFree.lean:383</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.lmDual_invariants</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/LMDualFree.lean#L383">LMDualFree.lean:383</a>)</summary>
 
 ```lean
 theorem lmDual_invariants (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVariety ℂ X]
@@ -688,7 +688,7 @@ theorem lmDual_invariants (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVarie
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.isFiniteLocallyFree_lmDual</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/LMDualFree.lean#L333">LMDualFree.lean:333</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.isFiniteLocallyFree_lmDual</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/LMDualFree.lean#L333">LMDualFree.lean:333</a>)</summary>
 
 ```lean
 theorem isFiniteLocallyFree_lmDual {X : Over (Spec (.of ℂ))} [IsIntegral X.left]
@@ -702,7 +702,7 @@ theorem isFiniteLocallyFree_lmDual {X : Over (Spec (.of ℂ))} [IsIntegral X.lef
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.degH_dual</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/DegDual.lean#L287">DegDual.lean:287</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.degH_dual</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/DegDual.lean#L287">DegDual.lean:287</a>)</summary>
 
 ```lean
 theorem degH_dual (hdim : topologicalKrullDim X.left = 2) (L : X.left.Modules)
@@ -729,7 +729,7 @@ $`T(F^\vee, F) = T(\det F, \det F^\vee) = -(c_1(F) \cdot H)^2 / H^2`$ since $`\m
 >
 > CA: `OpenChiEndFormula`: `6nFqTJzr633rSMNP1CYL1cpQv79PVT474F5vMmcYHf5R` (proved); `chiEndFormula`: `2hsGBJE3xCzKKo3HcWtZqU8Bb3VbPJBjk6cpE96ek43p` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.ChiEndFormula</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/BogomolovProof.lean#L580">BogomolovProof.lean:580</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ChiEndFormula</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/BogomolovProof.lean#L580">BogomolovProof.lean:580</a>)</summary>
 
 ```lean
 def ChiEndFormula : Prop :=
@@ -740,7 +740,7 @@ def ChiEndFormula : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.chiEndFormula</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/ChiEndProof.lean#L454">ChiEndProof.lean:454</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.chiEndFormula</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/ChiEndProof.lean#L454">ChiEndProof.lean:454</a>)</summary>
 
 ```lean
 theorem chiEndFormula (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVariety ℂ X]
@@ -755,7 +755,7 @@ theorem chiEndFormula (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVariety �
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.detCore</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/ChiEndProof.lean#L206">ChiEndProof.lean:206</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.detCore</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/ChiEndProof.lean#L206">ChiEndProof.lean:206</a>)</summary>
 
 ```lean
 theorem detCore [IsProper X.hom] (hdim : topologicalKrullDim X.left = 2) (F : X.left.Modules)
@@ -783,7 +783,7 @@ $`\mathcal{O}_X \to \mathrm{End}\,F \to \mathcal{O}_X`$. Hence $`\lambda = (h^1(
 >
 > CA: `OpenBogomolovSemistable`: `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` (proved); `bogomolovSemistable_of_chiEndFormula`: `9aBnqhakhPvqNLecmg5LkUHECzSKM3tjtqf3R95SEYC8` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.BogomolovSemistable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/NoLineBundle.lean#L96">NoLineBundle.lean:96</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.BogomolovSemistable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/NoLineBundle.lean#L96">NoLineBundle.lean:96</a>)</summary>
 
 ```lean
 def BogomolovSemistable : Prop :=
@@ -791,7 +791,7 @@ def BogomolovSemistable : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.bogomolovSemistable_of_chiEndFormula</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/BogomolovProof.lean#L1116">BogomolovProof.lean:1116</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.bogomolovSemistable_of_chiEndFormula</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/BogomolovProof.lean#L1116">BogomolovProof.lean:1116</a>)</summary>
 
 ```lean
 theorem bogomolovSemistable_of_chiEndFormula (X : Over (Spec (.of ℂ))) [GrpObj X]
@@ -802,7 +802,7 @@ theorem bogomolovSemistable_of_chiEndFormula (X : Over (Spec (.of ℂ))) [GrpObj
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.endCohomology</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/BogomolovProof.lean#L1100">BogomolovProof.lean:1100</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.endCohomology</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/BogomolovProof.lean#L1100">BogomolovProof.lean:1100</a>)</summary>
 
 ```lean
 theorem endCohomology (hdim : topologicalKrullDim X.left = 2)
@@ -831,7 +831,7 @@ bundles on a proper integral curve is an isomorphism.
 >
 > CA: `OpenImageOnCurve`: `BvEyNF3GVdTVrLfanXaFdZVV2ZUY5zRAiDj3KkgurHZE` (proved); `imageOnCurve`: `Djaj7EsQU7G9pXZXFA1ApWoFySthDnHYbLQtDKEHhEpD` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.ImageOnCurve</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/LMBundleMaps.lean#L88">LMBundleMaps.lean:88</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ImageOnCurve</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/LMBundleMaps.lean#L88">LMBundleMaps.lean:88</a>)</summary>
 
 ```lean
 def ImageOnCurve : Prop :=
@@ -846,7 +846,7 @@ def ImageOnCurve : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.imageOnCurve</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/ImageOnCurveProof.lean#L374">ImageOnCurveProof.lean:374</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.imageOnCurve</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/ImageOnCurveProof.lean#L374">ImageOnCurveProof.lean:374</a>)</summary>
 
 ```lean
 theorem imageOnCurve [IsLocallyNoetherian X.left] : ImageOnCurve X L
@@ -870,7 +870,7 @@ finite-dimensional $`\mathbb{C}`$-algebra whose nonzero elements are units is $`
 >
 > CA: `OpenHomCount`: `54E5yoXkQX7b2kBbJHHkHHvMaASfSAXH3tLt1K1gJZ9Y` (proved); `homCount`: `G8YhWpL5mPPYQTqxjypDnwMHEQXoLG9qiXSBvABVUXSU` (proved); `h0TwistLinearEquiv`: `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` (definition); `finrank_hom_eq_one`: `Hxitejr8u3AubVdx6JaXuPsL3Aq5ggwN5FnfwiejN8bc` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.HomCount</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/HomFromKernels.lean#L118">HomFromKernels.lean:118</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.HomCount</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/HomFromKernels.lean#L118">HomFromKernels.lean:118</a>)</summary>
 
 ```lean
 def HomCount : Prop :=
@@ -886,7 +886,7 @@ def HomCount : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.homCount</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/HomCountProof.lean#L349">HomCountProof.lean:349</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.homCount</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/HomCountProof.lean#L349">HomCountProof.lean:349</a>)</summary>
 
 ```lean
 theorem homCount (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVariety ℂ X] [IsIntegral X.left]
@@ -895,7 +895,7 @@ theorem homCount (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVariety ℂ X]
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.h0TwistLinearEquiv</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/HomCountProof.lean#L167">HomCountProof.lean:167</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.h0TwistLinearEquiv</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/HomCountProof.lean#L167">HomCountProof.lean:167</a>)</summary>
 
 ```lean
 noncomputable def h0TwistLinearEquiv (E : Y.Modules)
@@ -943,7 +943,7 @@ noncomputable def h0TwistLinearEquiv (E : Y.Modules)
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.finrank_hom_eq_one</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/HomCountProof.lean#L105">HomCountProof.lean:105</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.finrank_hom_eq_one</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/HomCountProof.lean#L105">HomCountProof.lean:105</a>)</summary>
 
 ```lean
 theorem finrank_hom_eq_one {C : Type*} [Category C] [Preadditive C] [Linear ℂ C] {E P : C}
@@ -974,7 +974,7 @@ that of $`L|_C`$, [above](#can)).
 >
 > CA: `OpenCanonicalSequence`: `DJkUAx7bExbP8jx5TAUKgKuGA27bDaFganvQVznUW2Sn` (open)
 
-<details><summary>Lean: <code>AbelianPetri.CanonicalSequence</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/Prop315Proof.lean#L304">Prop315Proof.lean:304</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.CanonicalSequence</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/Prop315Proof.lean#L304">Prop315Proof.lean:304</a>)</summary>
 
 ```lean
 def CanonicalSequence : Prop :=
@@ -989,7 +989,7 @@ def CanonicalSequence : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.canonicalSequence_of_cokernelOnCurve</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/CanonicalSequenceProof.lean#L332">CanonicalSequenceProof.lean:332</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.canonicalSequence_of_cokernelOnCurve</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/CanonicalSequenceProof.lean#L332">CanonicalSequenceProof.lean:332</a>)</summary>
 
 ```lean
 theorem canonicalSequence_of_cokernelOnCurve (X : Over (Spec (.of ℂ))) [GrpObj X]
@@ -1001,7 +1001,7 @@ theorem canonicalSequence_of_cokernelOnCurve (X : Over (Spec (.of ℂ))) [GrpObj
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mono_lmIota</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/CanonicalSequenceProof.lean#L228">CanonicalSequenceProof.lean:228</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mono_lmIota</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/CanonicalSequenceProof.lean#L228">CanonicalSequenceProof.lean:228</a>)</summary>
 
 ```lean
 theorem mono_lmIota {X : Over (Spec (.of ℂ))} [IsIntegral X.left] [IsLocallyNoetherian X.left]
@@ -1014,7 +1014,7 @@ theorem mono_lmIota {X : Over (Spec (.of ℂ))} [IsIntegral X.left] [IsLocallyNo
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.cokernel_lmIota_mem_essImage</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/CokernelImage.lean#L246">CokernelImage.lean:246</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.cokernel_lmIota_mem_essImage</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/CokernelImage.lean#L246">CokernelImage.lean:246</a>)</summary>
 
 ```lean
 theorem cokernel_lmIota_mem_essImage {X : Over (Spec (.of ℂ))} [IsIntegral X.left]
@@ -1028,7 +1028,7 @@ theorem cokernel_lmIota_mem_essImage {X : Over (Spec (.of ℂ))} [IsIntegral X.l
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.isInvertible_of_pushforward_iso_cokernel</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/CokernelInvertible.lean#L314">CokernelInvertible.lean:314</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.isInvertible_of_pushforward_iso_cokernel</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/CokernelInvertible.lean#L314">CokernelInvertible.lean:314</a>)</summary>
 
 ```lean
 theorem isInvertible_of_pushforward_iso_cokernel {X : Over (Spec (.of ℂ))} [IsIntegral X.left]
@@ -1046,7 +1046,7 @@ theorem isInvertible_of_pushforward_iso_cokernel {X : Over (Spec (.of ℂ))} [Is
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.cokernelClassInv_of_pairing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/CokernelPairing.lean#L88">CokernelPairing.lean:88</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.cokernelClassInv_of_pairing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/CokernelPairing.lean#L88">CokernelPairing.lean:88</a>)</summary>
 
 ```lean
 theorem cokernelClassInv_of_pairing (X : Over (Spec (.of ℂ))) [GrpObj X]
@@ -1057,7 +1057,7 @@ theorem cokernelClassInv_of_pairing (X : Over (Spec (.of ℂ))) [GrpObj X]
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.cokernelClassInv_of_twistMap</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/CokernelTwist.lean#L75">CokernelTwist.lean:75</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.cokernelClassInv_of_twistMap</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/CokernelTwist.lean#L75">CokernelTwist.lean:75</a>)</summary>
 
 ```lean
 theorem cokernelClassInv_of_twistMap (X : Over (Spec (.of ℂ))) [GrpObj X]
@@ -1068,7 +1068,7 @@ theorem cokernelClassInv_of_twistMap (X : Over (Spec (.of ℂ))) [GrpObj X]
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.twistFamily_of_stalkTwistRelation</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/TwistFamilyProof.lean#L332">TwistFamilyProof.lean:332</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.twistFamily_of_stalkTwistRelation</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/TwistFamilyProof.lean#L332">TwistFamilyProof.lean:332</a>)</summary>
 
 ```lean
 theorem twistFamily_of_stalkTwistRelation (X : Over (Spec (.of ℂ))) [GrpObj X]
@@ -1077,14 +1077,14 @@ theorem twistFamily_of_stalkTwistRelation (X : Over (Spec (.of ℂ))) [GrpObj X]
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.stalkTwistRelation</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/StalkTwist.lean#L226">StalkTwist.lean:226</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.stalkTwistRelation</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/StalkTwist.lean#L226">StalkTwist.lean:226</a>)</summary>
 
 ```lean
 theorem stalkTwistRelation : StalkTwistRelation
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.twistFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/BNStrata.lean#L1216">BNStrata.lean:1216</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.twistFamily</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/BNStrata.lean#L1216">BNStrata.lean:1216</a>)</summary>
 
 ```lean
 noncomputable def twistFamily [Stacks.Ample.IsInvertibleModule X.left L] (b : Fin n → Γ(L, ⊤))
@@ -1116,7 +1116,7 @@ $`F \to F/G`$ extends a quotient of $`\mathcal{O}^m`$, against minimality.
 >
 > CA: `OpenExtensionStable`: `2h8neUPkzUiumtdANS5iRdDMmViKM7QA6UXfMM92WXVJ` (proved); `extensionStable`: `3ozscbrSLYQ1qkwyzmGLXCw1Lg6PbGUzZwnTWc59M2QU` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.ExtensionStable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/HomFromKernels.lean#L83">HomFromKernels.lean:83</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExtensionStable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/HomFromKernels.lean#L83">HomFromKernels.lean:83</a>)</summary>
 
 ```lean
 def ExtensionStable : Prop :=
@@ -1133,7 +1133,7 @@ def ExtensionStable : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.extensionStable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/ExtensionStableProof.lean#L319">ExtensionStableProof.lean:319</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.extensionStable</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/ExtensionStableProof.lean#L319">ExtensionStableProof.lean:319</a>)</summary>
 
 ```lean
 theorem extensionStable (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVariety ℂ X]
@@ -1171,7 +1171,7 @@ $`s_i \notin \mathfrak{m}^2`$), and the same argument goes through.
 >
 > CA: `OpenProp315`: `82rLAicrKKYC1mQ9TKAZvS4myGAKfkh9BYPZww6q5bnj` (open)
 
-<details><summary>Lean: <code>AbelianPetri.Prop315</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/HomFromKernels.lean#L97">HomFromKernels.lean:97</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Prop315</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/HomFromKernels.lean#L97">HomFromKernels.lean:97</a>)</summary>
 
 ```lean
 def Prop315 : Prop :=
@@ -1189,7 +1189,7 @@ def Prop315 : Prop :=
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.prop315_of_canonicalSequence</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/Prop315Proof.lean#L361">Prop315Proof.lean:361</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.prop315_of_canonicalSequence</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/Prop315Proof.lean#L361">Prop315Proof.lean:361</a>)</summary>
 
 ```lean
 theorem prop315_of_canonicalSequence (hdim : topologicalKrullDim X.left = 2)
@@ -1198,7 +1198,7 @@ theorem prop315_of_canonicalSequence (hdim : topologicalKrullDim X.left = 2)
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.homIsOne_of_canonicalSequence</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/Prop315Proof.lean#L384">Prop315Proof.lean:384</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.homIsOne_of_canonicalSequence</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/Prop315Proof.lean#L384">Prop315Proof.lean:384</a>)</summary>
 
 ```lean
 theorem homIsOne_of_canonicalSequence (hdim : topologicalKrullDim X.left = 2)
@@ -1235,7 +1235,7 @@ member is still regular there, and the same argument gives a smooth generic memb
 >
 > CA: `baseLocus_of`: `swcR8F2QTQy5gzgVnE85uB4ZZCehBdSHHcoU5cMsyJ7` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.forGeneral_smooth_of_charZero</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/CharZeroBertini.lean#L828">CharZeroBertini.lean:828</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.forGeneral_smooth_of_charZero</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/CharZeroBertini.lean#L828">CharZeroBertini.lean:828</a>)</summary>
 
 ```lean
 theorem forGeneral_smooth_of_charZero [Smooth D.toBase] [CharZero D.k] [CompactSpace D.X]
@@ -1247,7 +1247,7 @@ theorem forGeneral_smooth_of_charZero [Smooth D.toBase] [CharZero D.k] [CompactS
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.genericSmoothCurve_of_generates</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/CharZeroBertini.lean#L859">CharZeroBertini.lean:859</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.genericSmoothCurve_of_generates</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/CharZeroBertini.lean#L859">CharZeroBertini.lean:859</a>)</summary>
 
 ```lean
 theorem genericSmoothCurve_of_generates [GrpObj X] [IsAbelianVariety ℂ X]
@@ -1257,7 +1257,7 @@ theorem genericSmoothCurve_of_generates [GrpObj X] [IsAbelianVariety ℂ X]
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.forGeneral_smooth_of_simpleBasePoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/SimpleBasePoints.lean#L582">SimpleBasePoints.lean:582</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.forGeneral_smooth_of_simpleBasePoints</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/SimpleBasePoints.lean#L582">SimpleBasePoints.lean:582</a>)</summary>
 
 ```lean
 theorem forGeneral_smooth_of_simpleBasePoints [Smooth D.toBase] [CharZero D.k] [IsAlgClosed D.k]
@@ -1269,7 +1269,7 @@ theorem forGeneral_smooth_of_simpleBasePoints [Smooth D.toBase] [CharZero D.k] [
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.baseLocus_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/BaseLocusCount.lean#L213">BaseLocusCount.lean:213</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.baseLocus_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/BaseLocusCount.lean#L213">BaseLocusCount.lean:213</a>)</summary>
 
 ```lean
 theorem baseLocus_of [IsIntegral X.left] (n : ℕ) (hcl : BasePointsClosed X L)
@@ -1277,7 +1277,7 @@ theorem baseLocus_of [IsIntegral X.left] (n : ℕ) (hcl : BasePointsClosed X L)
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.basePointsClosed_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/BasePointsClosed.lean#L346">BasePointsClosed.lean:346</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.basePointsClosed_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/BasePointsClosed.lean#L346">BasePointsClosed.lean:346</a>)</summary>
 
 ```lean
 theorem basePointsClosed_of (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVariety ℂ X]
@@ -1292,7 +1292,7 @@ theorem basePointsClosed_of (X : Over (Spec (.of ℂ))) [GrpObj X] [IsAbelianVar
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.twoMembers_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/LengthBound.lean#L115">LengthBound.lean:115</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.twoMembers_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/LengthBound.lean#L115">LengthBound.lean:115</a>)</summary>
 
 ```lean
 theorem twoMembers_of (hdim : topologicalKrullDim X.left = ((2 : ℕ) : WithBot ℕ∞))
@@ -1305,7 +1305,7 @@ theorem twoMembers_of (hdim : topologicalKrullDim X.left = ((2 : ℕ) : WithBot 
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.lengthOneSimple_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/LengthBound.lean#L206">LengthBound.lean:206</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.lengthOneSimple_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/LengthBound.lean#L206">LengthBound.lean:206</a>)</summary>
 
 ```lean
 theorem lengthOneSimple_of (hdim : topologicalKrullDim X.left = ((2 : ℕ) : WithBot ℕ∞))
@@ -1313,14 +1313,14 @@ theorem lengthOneSimple_of (hdim : topologicalKrullDim X.left = ((2 : ℕ) : Wit
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.zeroDimLength_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/ZeroDim.lean#L85">ZeroDim.lean:85</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.zeroDimLength_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/ZeroDim.lean#L85">ZeroDim.lean:85</a>)</summary>
 
 ```lean
 theorem zeroDimLength_of : ZeroDimLength X
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.localLengthOne_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/LocalLength.lean#L59">LocalLength.lean:59</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.localLengthOne_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/LocalLength.lean#L59">LocalLength.lean:59</a>)</summary>
 
 ```lean
 theorem localLengthOne_of {X : Over (Spec (.of ℂ))} [GrpObj X] [IsAbelianVariety ℂ X]
@@ -1328,7 +1328,7 @@ theorem localLengthOne_of {X : Over (Spec (.of ℂ))} [GrpObj X] [IsAbelianVarie
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.curveCut_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/CurveCut.lean#L204">CurveCut.lean:204</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.curveCut_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/CurveCut.lean#L204">CurveCut.lean:204</a>)</summary>
 
 ```lean
 theorem curveCut_of (hdim : topologicalKrullDim X.left = ((2 : ℕ) : WithBot ℕ∞))
@@ -1360,7 +1360,7 @@ $`X[\varepsilon]`$ with $`R^2`$ of length 2 is trivial, by top-degree Serre dual
 >
 > CA: `openKLCurveIsotropic`: `AhrpFWt3qneF7BBN9n8MQA5ndNYTACYBCPoZfFZwLG8i` (proved); `openKLClosed`: `Kego2HaYS33b76j6Z5MNbfWQV1T17BnLKKbXoiZ3db2` (proved); `seesawOpen`: `53J28sDoRjJGQc4FhUtoB4FK1ycKLt6Ns1ySmomLD6E` (proved); `openKLFinite`: `9UriLNHJTWwX8Na4pjY4qBRZvhVi234uYogSsv6G9qwA` (proved); `openTangentKernelZeroPic`: `49at9FkL4hrStWKP5J9kKfmc8UssNa8BnF6LF6nY2Aj5` (proved); `openKLStalkReduced_of_dualPoint`: `FxJz5RgGAgibKZbCF7EBb1bjvYW1iHvPzZMozM58DKRN` (proved); `openDualPointOfNonReduced`: `FFGxj5SM91x1fyHyqsYnjvj9Q2HzzWPDFEoBK6tMQb7y` (proved); `openKLStalkReduced`: `B4bd6neTnxatCtNpgAo8WcbtW37NN9KXT2xsnhXDYQ1J` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.phi_mul</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/KLPhi.lean#L68">KLPhi.lean:68</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.phi_mul</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/KLPhi.lean#L68">KLPhi.lean:68</a>)</summary>
 
 ```lean
 theorem phi_mul (a b : 𝟙_ (Over (Spec (.of ℂ))) ⟶ X) :
@@ -1368,14 +1368,14 @@ theorem phi_mul (a b : 𝟙_ (Over (Spec (.of ℂ))) ⟶ X) :
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.shearChi</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/KLRiemannRoch.lean#L165">KLRiemannRoch.lean:165</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.shearChi</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/KLRiemannRoch.lean#L165">KLRiemannRoch.lean:165</a>)</summary>
 
 ```lean
 theorem shearChi : ShearChi X L
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.chiProduct_holds</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/KLLeray.lean#L623">KLLeray.lean:623</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.chiProduct_holds</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/KLLeray.lean#L623">KLLeray.lean:623</a>)</summary>
 
 ```lean
 theorem chiProduct_holds (hdim : topologicalKrullDim X.left = 2)
@@ -1383,14 +1383,14 @@ theorem chiProduct_holds (hdim : topologicalKrullDim X.left = 2)
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.lerayEdgeLinear</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/KLEdge.lean#L94">KLEdge.lean:94</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.lerayEdgeLinear</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/KLEdge.lean#L94">KLEdge.lean:94</a>)</summary>
 
 ```lean
 theorem lerayEdgeLinear : LerayEdgeLinear
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mumfordVanish_of_global</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/KLMumford.lean#L76">KLMumford.lean:76</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mumfordVanish_of_global</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/KLMumford.lean#L76">KLMumford.lean:76</a>)</summary>
 
 ```lean
 theorem mumfordVanish_of_global (hg : GlobalVanishM X L) (hs : RqSuppFinite X L) :
@@ -1398,7 +1398,7 @@ theorem mumfordVanish_of_global (hg : GlobalVanishM X L) (hs : RqSuppFinite X L)
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.hi_eq_zero</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/KLVanish.lean#L197">KLVanish.lean:197</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.hi_eq_zero</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/KLVanish.lean#L197">KLVanish.lean:197</a>)</summary>
 
 ```lean
 theorem hi_eq_zero (P : X.left.Modules) [Stacks.Ample.IsInvertibleModule X.left P]
@@ -1406,7 +1406,7 @@ theorem hi_eq_zero (P : X.left.Modules) [Stacks.Ample.IsInvertibleModule X.left 
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.globalVanishM</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/KLVanish.lean#L514">KLVanish.lean:514</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.globalVanishM</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/KLVanish.lean#L514">KLVanish.lean:514</a>)</summary>
 
 ```lean
 theorem globalVanishM (hdim : topologicalKrullDim X.left = 2)
@@ -1414,49 +1414,49 @@ theorem globalVanishM (hdim : topologicalKrullDim X.left = 2)
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mumfordBaseChange</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/KLBaseChange.lean#L99">KLBaseChange.lean:99</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mumfordBaseChange</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/KLBaseChange.lean#L99">KLBaseChange.lean:99</a>)</summary>
 
 ```lean
 theorem mumfordBaseChange : MumfordBaseChange X L
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.mumfordTopBaseChange</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/MumfordStalks.lean#L694">MumfordStalks.lean:694</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.mumfordTopBaseChange</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/MumfordStalks.lean#L694">MumfordStalks.lean:694</a>)</summary>
 
 ```lean
 theorem mumfordTopBaseChange : MumfordTopBaseChange X L
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.openKLCurveIsotropic</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/OpenPoints.lean#L1051">OpenPoints.lean:1051</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.openKLCurveIsotropic</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/OpenPoints.lean#L1051">OpenPoints.lean:1051</a>)</summary>
 
 ```lean
 theorem openKLCurveIsotropic : OpenKLCurveIsotropic
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.openKLClosed</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/OpenPoints.lean#L1055">OpenPoints.lean:1055</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.openKLClosed</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/OpenPoints.lean#L1055">OpenPoints.lean:1055</a>)</summary>
 
 ```lean
 theorem openKLClosed : OpenKLClosed
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.seesawOpen</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/KLSeesaw.lean#L390">KLSeesaw.lean:390</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.seesawOpen</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/KLSeesaw.lean#L390">KLSeesaw.lean:390</a>)</summary>
 
 ```lean
 theorem seesawOpen : SeesawOpen
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.openKLFinite</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/OpenPoints.lean#L1123">OpenPoints.lean:1123</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.openKLFinite</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/OpenPoints.lean#L1123">OpenPoints.lean:1123</a>)</summary>
 
 ```lean
 theorem openKLFinite : OpenKLFinite
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.openTangentKernelZeroPic</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/KLOrigin.lean#L1708">KLOrigin.lean:1708</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.openTangentKernelZeroPic</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/KLOrigin.lean#L1708">KLOrigin.lean:1708</a>)</summary>
 
 ```lean
 theorem openTangentKernelZeroPic :
@@ -1464,35 +1464,35 @@ theorem openTangentKernelZeroPic :
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.dualTopTrivial</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/KLDualTop.lean#L587">KLDualTop.lean:587</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.dualTopTrivial</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/KLDualTop.lean#L587">KLDualTop.lean:587</a>)</summary>
 
 ```lean
 theorem dualTopTrivial (hdim : topologicalKrullDim X.left = 2) : DualTopTrivial X
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.openKLStalkReduced_of_dualPoint</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/KLReduced.lean#L488">KLReduced.lean:488</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.openKLStalkReduced_of_dualPoint</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/KLReduced.lean#L488">KLReduced.lean:488</a>)</summary>
 
 ```lean
 theorem openKLStalkReduced_of_dualPoint (h1 : OpenDualPointOfNonReduced) : OpenKLStalkReduced
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.openDualPointOfNonReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/KLFirstOrder.lean#L554">KLFirstOrder.lean:554</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.openDualPointOfNonReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/KLFirstOrder.lean#L554">KLFirstOrder.lean:554</a>)</summary>
 
 ```lean
 theorem openDualPointOfNonReduced : OpenDualPointOfNonReduced
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.openKLStalkReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/KLFirstOrder.lean#L566">KLFirstOrder.lean:566</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.openKLStalkReduced</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/KLFirstOrder.lean#L566">KLFirstOrder.lean:566</a>)</summary>
 
 ```lean
 theorem openKLStalkReduced : OpenKLStalkReduced
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.klTranslations_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/KLGroup.lean#L107">KLGroup.lean:107</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.klTranslations_of</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/KLGroup.lean#L107">KLGroup.lean:107</a>)</summary>
 
 ```lean
 theorem klTranslations_of [LocallyOfFiniteType X.hom] (n : ℕ)
@@ -1524,7 +1524,7 @@ trivial: proved).
 >
 > CA: `Costruzione.finrank_ker_delta_add`: `EUBWFRXL34fdfWN3CznSnHbU7y6x41B7F1iMryaDU77X` (proved); `infinitesimalCriterion_of_corollary19`: `2y1svKLGGfcTvSBJG7iVgoM7qTAe6Jh4foCZmHxSzvZB` (proved); `Sard.h0BaseChangeComplex`: `97vuBTuhpmgSeUoCJFZNL2gu1XFxLggHNJq11uZZp5ob` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.Costruzione.finrank_ker_delta_add</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/Lemma110.lean#L206">Lemma110.lean:206</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Costruzione.finrank_ker_delta_add</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/Lemma110.lean#L206">Lemma110.lean:206</a>)</summary>
 
 ```lean
 theorem Costruzione.finrank_ker_delta_add
@@ -1541,7 +1541,7 @@ theorem Costruzione.finrank_ker_delta_add
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.infinitesimalCriterion_of_corollary19</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/Lemma110.lean#L310">Lemma110.lean:310</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.infinitesimalCriterion_of_corollary19</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/Lemma110.lean#L310">Lemma110.lean:310</a>)</summary>
 
 ```lean
 theorem infinitesimalCriterion_of_corollary19 {X : Over (Spec (.of ℂ))} {L : X.left.Modules}
@@ -1549,7 +1549,7 @@ theorem infinitesimalCriterion_of_corollary19 {X : Over (Spec (.of ℂ))} {L : X
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.corollary19_of_round2</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/SardStrata.lean#L387">SardStrata.lean:387</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.corollary19_of_round2</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/SardStrata.lean#L387">SardStrata.lean:387</a>)</summary>
 
 ```lean
 theorem corollary19_of_round2 [IsIntegral X.left] [IsProper X.hom]
@@ -1559,14 +1559,14 @@ theorem corollary19_of_round2 [IsIntegral X.left] [IsProper X.hom]
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.epsSequence</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/SardFamily.lean#L516">SardFamily.lean:516</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.epsSequence</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/SardFamily.lean#L516">SardFamily.lean:516</a>)</summary>
 
 ```lean
 theorem epsSequence : EpsSequence
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.universalCurveBaseChange</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/SardFamily.lean#L196">SardFamily.lean:196</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.universalCurveBaseChange</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/SardFamily.lean#L196">SardFamily.lean:196</a>)</summary>
 
 ```lean
 theorem universalCurveBaseChange [Stacks.Ample.IsInvertibleModule X.left L] :
@@ -1574,42 +1574,42 @@ theorem universalCurveBaseChange [Stacks.Ample.IsInvertibleModule X.left L] :
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.kernelDimDualNumbers</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/SardGrauert.lean#L540">SardGrauert.lean:540</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.kernelDimDualNumbers</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/SardGrauert.lean#L540">SardGrauert.lean:540</a>)</summary>
 
 ```lean
 theorem kernelDimDualNumbers : KernelDimDualNumbers
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.Sard.h0BaseChangeComplex</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/SardH0Proof.lean#L94">SardH0Proof.lean:94</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.Sard.h0BaseChangeComplex</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/SardH0Proof.lean#L94">SardH0Proof.lean:94</a>)</summary>
 
 ```lean
 theorem Sard.h0BaseChangeComplex : Sard.H0BaseChangeComplex
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.sameZeroSchemeUnit</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/SardUniversal.lean#L96">SardUniversal.lean:96</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.sameZeroSchemeUnit</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/SardUniversal.lean#L96">SardUniversal.lean:96</a>)</summary>
 
 ```lean
 theorem sameZeroSchemeUnit : SameZeroSchemeUnit
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.zeroSchemeClosedFibre</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/SardUniversal.lean#L141">SardUniversal.lean:141</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.zeroSchemeClosedFibre</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/SardUniversal.lean#L141">SardUniversal.lean:141</a>)</summary>
 
 ```lean
 theorem zeroSchemeClosedFibre : ZeroSchemeClosedFibre
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.trivialH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/SardBaseChange.lean#L92">SardBaseChange.lean:92</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.trivialH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/SardBaseChange.lean#L92">SardBaseChange.lean:92</a>)</summary>
 
 ```lean
 theorem trivialH0 : TrivialH0
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.sectionsDualBaseChange</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/SardBaseChange.lean#L36">SardBaseChange.lean:36</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.sectionsDualBaseChange</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/SardBaseChange.lean#L36">SardBaseChange.lean:36</a>)</summary>
 
 ```lean
 theorem sectionsDualBaseChange {C : Scheme.{0}} (fC : C ⟶ Spec (.of ℂ)) [CompactSpace C]
@@ -1619,7 +1619,7 @@ theorem sectionsDualBaseChange {C : Scheme.{0}} (fC : C ⟶ Spec (.of ℂ)) [Com
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.restrictionCodim</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/PareschiSplit.lean#L86">PareschiSplit.lean:86</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.restrictionCodim</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/PareschiSplit.lean#L86">PareschiSplit.lean:86</a>)</summary>
 
 ```lean
 theorem restrictionCodim {X : Over (Spec (.of ℂ))} [GrpObj X] [IsAbelianVariety ℂ X]
@@ -1629,7 +1629,7 @@ theorem restrictionCodim {X : Over (Spec (.of ℂ))} [GrpObj X] [IsAbelianVariet
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.linearZero_flat</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/PareschiExplicit.lean#L280">PareschiExplicit.lean:280</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.linearZero_flat</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/PareschiExplicit.lean#L280">PareschiExplicit.lean:280</a>)</summary>
 
 ```lean
 theorem linearZero_flat [Flat X.hom] [LocallyOfFinitePresentation X.hom] [IsIntegral X.left]
@@ -1638,7 +1638,7 @@ theorem linearZero_flat [Flat X.hom] [LocallyOfFinitePresentation X.hom] [IsInte
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.pareschi18For_of_explicit</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/PareschiExplicit.lean#L672">PareschiExplicit.lean:672</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.pareschi18For_of_explicit</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/PareschiExplicit.lean#L672">PareschiExplicit.lean:672</a>)</summary>
 
 ```lean
 theorem pareschi18For_of_explicit (h : Pareschi18Explicit X L n) :
@@ -1646,21 +1646,21 @@ theorem pareschi18For_of_explicit (h : Pareschi18Explicit X L n) :
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.degreeBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/SardDegree.lean#L162">SardDegree.lean:162</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.degreeBound</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/SardDegree.lean#L162">SardDegree.lean:162</a>)</summary>
 
 ```lean
 theorem degreeBound : DegreeBound
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.lineBundleH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/SardLineBundle.lean#L126">SardLineBundle.lean:126</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.lineBundleH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/SardLineBundle.lean#L126">SardLineBundle.lean:126</a>)</summary>
 
 ```lean
 theorem lineBundleH0 (X : Over (Spec (.of ℂ))) (L : X.left.Modules) : LineBundleH0 X L
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.nu_separates</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/NormalSections.lean#L82">NormalSections.lean:82</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.nu_separates</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/NormalSections.lean#L82">NormalSections.lean:82</a>)</summary>
 
 ```lean
 theorem nu_separates (α : normalBundle L t ≅ omegaC L t)
@@ -1669,21 +1669,21 @@ theorem nu_separates (α : normalBundle L t ≅ omegaC L t)
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.normalIsCanonical</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/CanonicalNormal.lean#L33">CanonicalNormal.lean:33</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.normalIsCanonical</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/CanonicalNormal.lean#L33">CanonicalNormal.lean:33</a>)</summary>
 
 ```lean
 theorem normalIsCanonical (hdim : topologicalKrullDim X.left = 2) : NormalIsCanonical X L
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.liftAtSmoothPoint</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/SardDecomposition.lean#L421">SardDecomposition.lean:421</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.liftAtSmoothPoint</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/SardDecomposition.lean#L421">SardDecomposition.lean:421</a>)</summary>
 
 ```lean
 theorem liftAtSmoothPoint : LiftAtSmoothPoint
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.existsSmoothPiece</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/SardStrata.lean#L220">SardStrata.lean:220</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.existsSmoothPiece</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/SardStrata.lean#L220">SardStrata.lean:220</a>)</summary>
 
 ```lean
 theorem existsSmoothPiece : ExistsSmoothPiece
@@ -1710,35 +1710,35 @@ complementary family $`\mathcal{A}^\vee \otimes \mathrm{pr}_X^*L`$ has class $`K
 >
 > CA: `openSmoothLocus`: `5xkTtUbLPYXL8mnZBcoBBDvAYhiS6ZUC38TMfrjWFDNq` (proved); `openPicardAtlas`: `6osKdUf3yZWQ16zyawFX5iUQfKE2ihZ6WwUC5ZMxwtJE` (proved); `openBPFOpenOnStratum`: `DgZ1quYaRKezpVsVuHJefJgN8rZYrA6ucx74TqMNfLBg` (proved); `openPetriClosedOnStratum`: `5NvLJNPZEu783q5mmb4yKVcxqBpmg43AWx5jbXzHxBnA` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.openSmoothLocus</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/BNStrata.lean#L2203">BNStrata.lean:2203</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.openSmoothLocus</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/BNStrata.lean#L2203">BNStrata.lean:2203</a>)</summary>
 
 ```lean
 theorem openSmoothLocus : OpenSmoothLocus
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.openPicardAtlas</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/BNStrata.lean#L2214">BNStrata.lean:2214</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.openPicardAtlas</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/BNStrata.lean#L2214">BNStrata.lean:2214</a>)</summary>
 
 ```lean
 theorem openPicardAtlas : OpenPicardAtlas
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.fibreH0EqH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/BNStrata.lean#L476">BNStrata.lean:476</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.fibreH0EqH0</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/BNStrata.lean#L476">BNStrata.lean:476</a>)</summary>
 
 ```lean
 theorem fibreH0EqH0 [Stacks.Ample.IsInvertibleModule X.left L] : FibreH0EqH0 X L n
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.openBPFOpenOnStratum</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/BPFOpen.lean#L1124">BPFOpen.lean:1124</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.openBPFOpenOnStratum</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/BPFOpen.lean#L1124">BPFOpen.lean:1124</a>)</summary>
 
 ```lean
 theorem openBPFOpenOnStratum : OpenBPFOpenOnStratum
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.fibreNV_locally_open</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/BPFOpen.lean#L846">BPFOpen.lean:846</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.fibreNV_locally_open</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/BPFOpen.lean#L846">BPFOpen.lean:846</a>)</summary>
 
 ```lean
 theorem fibreNV_locally_open {S P : Scheme.{0}} [IsLocallyNoetherian S] (q : P ⟶ S) [IsProper q]
@@ -1754,14 +1754,14 @@ theorem fibreNV_locally_open {S P : Scheme.{0}} [IsLocallyNoetherian S] (q : P �
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.kernelMulModelHolds'</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/Petri/KernelMul.lean#L658">Petri/KernelMul.lean:658</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.kernelMulModelHolds'</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/Petri/KernelMul.lean#L658">Petri/KernelMul.lean:658</a>)</summary>
 
 ```lean
 theorem kernelMulModelHolds' : KernelMulModelHolds
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.openPetriClosedOnStratum</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/Petri/MainProof.lean#L23">Petri/MainProof.lean:23</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.openPetriClosedOnStratum</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/Petri/MainProof.lean#L23">Petri/MainProof.lean:23</a>)</summary>
 
 ```lean
 theorem openPetriClosedOnStratum : OpenPetriClosedOnStratum
@@ -1788,21 +1788,21 @@ $`\mathbb{C}[\varepsilon_1, \varepsilon_2]`$) and $`T_0K(L) = 0`$.
 >
 > CA: `openPareschi18Vanishing`: `7dvwNotjczT1gDeLnzxeZwgo5Nc86gJK768NBEd4c3v9` (proved); `openPareschi18Split`: `3oEFY1E17aQkem5HzMw7TvjtuAvdVqPMfos6tRi2Ruug` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.openPareschi18Vanishing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/Pareschi/Vanishing.lean#L32">Pareschi/Vanishing.lean:32</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.openPareschi18Vanishing</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/Pareschi/Vanishing.lean#L32">Pareschi/Vanishing.lean:32</a>)</summary>
 
 ```lean
 theorem openPareschi18Vanishing : OpenPareschi18Vanishing
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.openPareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/Pareschi/Vanishing.lean#L58">Pareschi/Vanishing.lean:58</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.openPareschi18Split</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/Pareschi/Vanishing.lean#L58">Pareschi/Vanishing.lean:58</a>)</summary>
 
 ```lean
 theorem openPareschi18Split : OpenPareschi18Split
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.nTransAdd</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/03763be96bf33d892a6e23cd5cd766a4471a1cb0/AbelianPetri/TwoParam.lean#L473">TwoParam.lean:473</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.nTransAdd</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/1a8e7b68a7a41b30700d6799e034702a4fdfabd9/AbelianPetri/TwoParam.lean#L473">TwoParam.lean:473</a>)</summary>
 
 ```lean
 theorem nTransAdd [SheafOfModules.IsInvertible X.left.sheaf.obj X.left.ringCatSheaf.property L] :
@@ -1812,4 +1812,4 @@ theorem nTransAdd [SheafOfModules.IsInvertible X.left.sheaf.obj X.left.ringCatSh
 </details>
 
 ---
-*Generated from [AbelianPetri@03763be9](https://github.com/marcellop71/AbelianPetri/tree/03763be96bf33d892a6e23cd5cd766a4471a1cb0) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@1a8e7b68](https://github.com/marcellop71/AbelianPetri/tree/1a8e7b68a7a41b30700d6799e034702a4fdfabd9) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
