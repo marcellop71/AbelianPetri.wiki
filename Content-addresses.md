@@ -110,12 +110,12 @@ project stating it over the same definitions, the status follows from the ids al
 | `GenericAlg.genericSmoothCurve_of_generates` | proved | `4yc9LzFxFnyTgQD4Lkczk6i1jvKa6duY9oLwLDCd55vE` |
 | `InfBN.ENU.embeddedNormalUnique` | proved | `3fTiusk9tFhoURYWExHggienUU3gMVqNPsWUdZo3mqxb` |
 | `InfBN.TPD.nTransAdd` | proved | `EmRnZm6rsrSwNsrVFF8iBe83ixQFCRC4i4w3dFJBLewG` |
-| `InfBN.TPD.twoParamDecomp` | proved | `6q1gp5fAKrCveGF36m1gUU224LAmm9hp9kQAfsLc9R3E` |
+| `InfBN.TPD.twoParamDecomp` | proved | `DcPLvBB3pRZEHZUwekxDUKQDrCZ8XXLuxMnprrruFNyD` |
 | `InfBN.corollary19_of` | proved | `GqxPrG1nQJcGHrd4bXYmZ5BaX5TsUsyYTszpUFqgXRMP` |
 | `InfBN.linearZero_flat` | proved | `GiqE7ipcqMdh9jgFQHjc6qBaMLp1QefjZkEpBmFM8evC` |
 | `InfBN.nTransSMul` | proved | `8cXtkfc1yoM9U2vt1SqHbAoYdc6QeSkFWejZszj7fYpc` |
 | `InfBN.normalIsCanonical` | proved | `5ffK6Ahu6Mqn2amAHczHNVqJRMH5sa9EyyLY1G3D3NNd` |
-| `InfBN.nu_separates` | proved | `C1L4tK9TzXrKRQhmYuk5SRkjw6fEcCSDLWXXRachP98Z` |
+| `InfBN.nu_separates` | proved | `AXvFETbZ2t72LypUSkkhRzbicUpidpx2BSHhNEeH9zjh` |
 | `InfBN.pareschi18For_of_explicit` | proved | `CsqS2U2eG6tGuxqivrpQa6o8DdL9WBqridnRpfBS17xD` |
 | `InfBN.pareschi18_of_normal` | proved | `CZoUQVXPUCurQvwmG7kfhA9ijJ7561vcGTwS9het3h9K` |
 | `InfBN.restrictionCodim` | proved | `FzztFnTQUBoSL6oD88x7Z9JpAyvEobNrq3DPKgd1AqAW` |
@@ -182,7 +182,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `Sard.trivialExtends_of` | conditional on 1 open points | `7VNQ928VL1ab8ZkGB2cRSUHEFE73T5R2XiWVdQvVZMjN` |
 | `Sard.zeroSchemeClosedFibre` | proved | `A2RXvsWiYTiNXZGS9rDLXDdYeG9B9uNkpXMh5SzAjtB1` |
 | `SimpleBertini.forGeneral_smooth_of_simpleBasePoints` | proved | `FPNPUK2Dc5bS8D2PqoTLq18ApJmL4wp7tCwovY2B2BRc` |
-| `TwistProof.translationTwist` | proved | `BLYVnd4rkfMmTAL6ghQ7JrJ1fHbKJAMUNxgau98KibiN` |
+| `TwistProof.translationTwist` | proved | `6ympME8ACeCwAPJYdTy3guD1Q7cxQwZ6ogtAQAapJvtY` |
 | [Adjunction](Results#r-adj) | proved | `9t7yZFvAcmunX4RiuLTgUtwQtXCkxAZTyEZHaXTfbyTT` |
 | [Bertini in characteristic 0 and the base locus](Results#bert) | proved | `swcR8F2QTQy5gzgVnE85uB4ZZCehBdSHHcoU5cMsyJ7` |
 | `basePointRemoval` | proved | `CjTHWFgHC7BfdG5ZPehQGKM5sWYDn2ZCZeEMrT1qQRd6` |
@@ -216,7 +216,7 @@ project stating it over the same definitions, the status follows from the ids al
 | [Flat subsheaves of trivial sheaves](Results#flat) | proved | `HNzo1JWKpXXFfvUj6tqTZShZzrKbpJ3ba3iWq5U9w2gU` |
 | [The base case on the generic curve](The-argument#genericpetri) | proved | `CWjaJptAwEiB8rtkprj6UhdshyfPTq96Wyu8avH2bPwC` |
 | `h0TwoTermComplex` | proved | `2Bkbp63Cy27kay8unPaa8iCqPymnj2u23ordMszMtFB8` |
-| `h0_sub_h0_canonical` | proved | `9RK6NA2nMTcQKTNSN1otYP8zEAmSTAZeCvT431NYy7r8` |
+| `h0_sub_h0_canonical` | proved | `CzuNETftuVnffXXKQasWJTebcxdAVUwtN9FzK8AwvMEM` |
 | `h1StructureTwo` | proved | `DJUKHdApFzodEcA3xCHFfCUNynSZpLUcwUgkBXq9vFTX` |
 | [Flat subsheaves of trivial sheaves](Results#flat) | proved | `F6nD3rUdEN69fqLG9ayX26dPFXCSBMqEWpD5yE6v1dcw` |
 | [The Euler characteristic of the structure sheaf](Results#r-chi) | proved | `HqohFgthu2NcSn8MXjsn5HYUFNCccKKn8ftkKBYas7U6` |
@@ -361,4 +361,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@d32d9f84](https://github.com/marcellop71/AbelianPetri/tree/d32d9f843ba668f6ca3c0466cfaf05db00a0a619) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@3e35fb78](https://github.com/marcellop71/AbelianPetri/tree/3e35fb7817a65275e6f76f88179891614104ab56) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
