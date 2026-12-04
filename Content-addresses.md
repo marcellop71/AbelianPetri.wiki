@@ -90,7 +90,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `Sard.GrauertDualNumbers` | open | `47SNmd4qcukyRp5PLrkYKhumfXBSCsDBj8yTFBArirkf` |
 | `Sard.H0EpsUpperBound` | open | `NRGma6nnADSw5TAYGbccfgP2pq6my17kViL7f235d5E` |
 | `Bogo.bogomolovSemistable_of_bogomolov` | proved | `97w91EyKzcn6bCG9n862vWUVpjp1fRKDT28J78UgFpNG` |
-| `Bogo.stableReflexiveReduction` | proved | `BDqfTKo8WYw4HQ6zMr41itcNQTQ47mKe3tv2QUfCTCAB` |
+| `Bogo.stableReflexiveReduction` | proved | `EXdNQrYEPUgwf46NfdkGmeyZDeTrKsLCfcC2nsdvErod` |
 | `CanSeq.canonicalSequence_of_cokernelOnCurve` | proved | `9hEDskBfbgD5SmRrokJBL7SRVa9rkWQT8xQsgk6KXgMG` |
 | `CanSeq.chi_cokernel_lmIota` | proved | `CWq8MdsABqYwqqoahxceDbDF1L662DM5uesLpe8udHf6` |
 | `CanSeq.cokernelClassInv_of_pairing` | proved | `GKRrpCXv4dy59kcWchwebwDFMG6scYRHLFDKg3KxXLU7` |
@@ -361,4 +361,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@59c13338](https://github.com/marcellop71/AbelianPetri/tree/59c1333811dc59380409a4117ddefb28afbe7b2e) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@5a0720ab](https://github.com/marcellop71/AbelianPetri/tree/5a0720ab3c602839aac081bb6c79ced27a96c2c5) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
