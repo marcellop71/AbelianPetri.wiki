@@ -201,4 +201,4 @@ meet with length one, their local equations generate the maximal ideal of the lo
   statement does not use $`L`$.
 
 ---
-*Generated from [AbelianPetri@2399c615](https://github.com/marcellop71/AbelianPetri/tree/2399c61516de6ca8de9abfa1033c60d5a4db3b48) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@5b1b7952](https://github.com/marcellop71/AbelianPetri/tree/5b1b7952923f7850a0fc82271d37f43e18a06e02) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
