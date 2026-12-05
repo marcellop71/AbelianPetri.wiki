@@ -72,4 +72,4 @@ repository depends on; they are not results of this repository.
 when the Lean docstrings cite them.
 
 ---
-*Generated from [AbelianPetri@e13ccaa4](https://github.com/marcellop71/AbelianPetri/tree/e13ccaa4054afefbb045d70c0f7e2c5bd633d117) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@6b538a2e](https://github.com/marcellop71/AbelianPetri/tree/6b538a2e3977f6ad30a7fad7f6fccf3a6a7f3d94) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
