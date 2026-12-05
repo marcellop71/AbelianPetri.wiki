@@ -65,16 +65,16 @@ restriction to each curve $`C_c`$ at a point $`(c, D)`$ is $`\mathcal{O}(D)`$.
 >
 > CA: `openBNStratumPoincare`: `AEj5HUtYDgnGcx1kC3c9kqM79w3RziZnYDwTE6sqSoPj` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c3e61ddc5fa73867219dec64802a9789af7f6e28/AbelianPetri/SardGrauert.lean#L676">SardGrauert.lean:676</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.ExistsBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/e13ccaa4054afefbb045d70c0f7e2c5bd633d117/AbelianPetri/SardGrauert.lean#L676">SardGrauert.lean:676</a>)</summary>
 
 ```lean
 def ExistsBNStratumPoincare : Prop :=
-  ∀ b : Fin n → Γ(L, ⊤), IsCoordBasis X L b → ∀ r d : ℕ, 1 ≤ r → d < n →
+  ∀ b : Fin n → Γ(L, ⊤), IsCoordBasis X L b → ∀ r d : ℕ, 1 ≤ r →
     Nonempty (BNStratumPoincare X L n b r d)
 ```
 
 </details>
-<details><summary>Lean: <code>AbelianPetri.openBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/c3e61ddc5fa73867219dec64802a9789af7f6e28/AbelianPetri/Petri/MainProof.lean#L28">Petri/MainProof.lean:28</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.openBNStratumPoincare</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/e13ccaa4054afefbb045d70c0f7e2c5bd633d117/AbelianPetri/Petri/MainProof.lean#L28">Petri/MainProof.lean:28</a>)</summary>
 
 ```lean
 theorem openBNStratumPoincare : OpenBNStratumPoincare
@@ -115,4 +115,4 @@ a translation by $`\varepsilon`$ times its normal section). The normal sections 
 independent modulo $`H^0(L)|_C`$ ($`T_0K(L) = 0`$).
 
 ---
-*Generated from [AbelianPetri@c3e61ddc](https://github.com/marcellop71/AbelianPetri/tree/c3e61ddc5fa73867219dec64802a9789af7f6e28) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@e13ccaa4](https://github.com/marcellop71/AbelianPetri/tree/e13ccaa4054afefbb045d70c0f7e2c5bd633d117) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
