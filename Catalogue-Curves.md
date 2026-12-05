@@ -117,4 +117,4 @@ together.
   curve, but it is published only for the curves of $`|L|`$.
 
 ---
-*Generated from [AbelianPetri@6b538a2e](https://github.com/marcellop71/AbelianPetri/tree/6b538a2e3977f6ad30a7fad7f6fccf3a6a7f3d94) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@1edbe7a4](https://github.com/marcellop71/AbelianPetri/tree/1edbe7a432570ac62d489bb7a33d574bbee79396) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*

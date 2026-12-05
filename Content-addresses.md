@@ -18,41 +18,41 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_openPoints_baseLocus` | conditional on 7 open points | `4wg3yz6yyN9nw1Qzqnytzsv1Qim7EAgcCe6Jh7DE9tws` |
 | `mainTheorem_of_openPoints_bertini` | conditional on 6 open points | `2NtrDDFKS5MFpmifAKDv5DFGEc78tvFaTcUwjtggm71e` |
 | `mainTheorem_of_openPoints_bogomolov` | conditional on 3 open points | `DDtj7fyeqLGKLYmDL18Cp15psejwpTwYcV5EKfbTcVQC` |
-| `mainTheorem_of_openPoints_chiKernel` | conditional on 3 open points | `3wuyDvUweA8dwahDiHMpK4VaKahjkAhL13jQx7j2qsMy` |
-| `mainTheorem_of_openPoints_chiProduct` | conditional on 6 open points | `DuiL15WBzo1NiBRb9cBm1RPozkfA98hTy4QpiZ7rFfMv` |
+| `mainTheorem_of_openPoints_chiKernel` | conditional on 3 open points | `D5FAhzFMgmMRJyezbxSDebHARDWQPe81feZLvvuZtKp3` |
+| `mainTheorem_of_openPoints_chiProduct` | conditional on 6 open points | `FvUc73ArKCmLaYWrqVtWTkMnFKQrATx7dPY7riJFqBhJ` |
 | `mainTheorem_of_openPoints_class` | conditional on 6 open points | `AiuxhT9RH38LPcggVHVzeyMrKfhmiU7zLn74wXn83puj` |
 | `mainTheorem_of_openPoints_classInv` | conditional on 7 open points | `4sMgasFSXvCLxxAKaCm7Aon4GiMdmVwU9TY6N9pBe35K` |
-| `mainTheorem_of_openPoints_closed` | conditional on 8 open points | `2tPN7ejcrgs68pTFgY7DmMTLWV49xMnhWh5riDMu3pFu` |
+| `mainTheorem_of_openPoints_closed` | conditional on 8 open points | `G3MDvSuTyXTjPmjvhBhEyYU4Swk8osHQD8nUSbzrnr6k` |
 | `mainTheorem_of_openPoints_cokernel` | conditional on 4 open points | `imPymc4ex7Sze7WAq3rrgvFK6abiCoDmfEncmRR2qU1` |
-| `mainTheorem_of_openPoints_curveCut` | conditional on 8 open points | `hX7MpWN8aXvSKiFiZjiLM4i7xgixtTUeP8xuqqGWfot` |
+| `mainTheorem_of_openPoints_curveCut` | conditional on 8 open points | `7VYMdf5UDNBD6XDuCvoRsmRPtaWHuwGB4o2taCdR318Y` |
 | `mainTheorem_of_openPoints_deformations` | conditional on 4 open points | `HqMV2Tnasa3DEyvSHq2JLtSU99rukipbXe1KR1Kbg9WC` |
 | `mainTheorem_of_openPoints_family` | conditional on 6 open points | `6eichW3mE9G9dgBxXX3RLsUyEDHUFvy2WZ3Ni7pE5VK2` |
 | `mainTheorem_of_openPoints_five` | conditional on 5 open points | `BxWPuVY7Cf3awE7Z3FTjzw7QgwrFmyJmSEKCop7p8uuL` |
-| `mainTheorem_of_openPoints_grauert` | conditional on 4 open points | `5Q9iFfGWNZbWZW53VoJ4HsErZm317aVF6S3jAbbDfMxN` |
-| `mainTheorem_of_openPoints_kl` | conditional on 8 open points | `5HkrDyXdCe4Spfppwbsgiyri7J2pKpwJeMLA6YZiffke` |
-| `mainTheorem_of_openPoints_koszul` | conditional on 11 open points | `2mxyuPSDHuAuAbD7BPi82wBz6HDi7vWmeV9J462NBmxw` |
-| `mainTheorem_of_openPoints_length` | conditional on 8 open points | `DJHHTUERQed8Wt4pF3HQrXdQqczHcfUGjj11zkXTz8Sn` |
-| `mainTheorem_of_openPoints_normalSpan` | conditional on 8 open points | `GaZnifGJ9bgkRo8EqGzHUSWc23YThhXBi1j6MMYwWrbM` |
-| `mainTheorem_of_openPoints_orderChi` | conditional on 7 open points | `8kJ3yyoVKrWkzRyEynUe8MVuMuqn4Xrf9f4STxWznnYc` |
-| `mainTheorem_of_openPoints_pairing` | conditional on 8 open points | `4V5yeh7kLty7WyhK2UVMWVkE3upEJNqzauwPbmErsH3P` |
+| `mainTheorem_of_openPoints_grauert` | conditional on 4 open points | `5t3Aw7UwQgBJqYEJam9mFHKjgx7dXoabXzKLYZYTuKhg` |
+| `mainTheorem_of_openPoints_kl` | conditional on 8 open points | `Gb7WeJTqxpNitippeQWY7fk3qAmnQEvRy2nTiJiiCMVn` |
+| `mainTheorem_of_openPoints_koszul` | conditional on 11 open points | `AvrcvAsPabBFFLAevbCqy2FJg9bdnEqNcgFtESEeZTnu` |
+| `mainTheorem_of_openPoints_length` | conditional on 8 open points | `CdGRZEGqfiMtA1Z6WRrrFeQEwaaRiHikcqAwH8XawppG` |
+| `mainTheorem_of_openPoints_normalSpan` | conditional on 8 open points | `7pAozt1GbLmDVoSJxAJLqmH7sBtneGURhYWzbJqrNz5C` |
+| `mainTheorem_of_openPoints_orderChi` | conditional on 7 open points | `Jp3KfCKGfPgDek3LXGPzqmQtcbGYFAYsuAYyd17Z2er` |
+| `mainTheorem_of_openPoints_pairing` | conditional on 8 open points | `6LH1HpABrCJt2M48PbN6tzK3vWfXNyEk9bB6SPvYcBck` |
 | `mainTheorem_of_openPoints_pieces` | conditional on 9 open points | `4r4UdCzU8aq7D4r6rbVHNRCMwzVXqnFL9kHD2YLc5a8r` |
 | `mainTheorem_of_openPoints_sard` | conditional on 4 open points | `9emDoXWyUaLMfBX1tRbV7yTLm1nqhKVzSW1dwZyPjPWY` |
 | `mainTheorem_of_openPoints_sequence` | conditional on 3 open points | `AfswTh7A5WQ3stmVAJfxeG1UTciWbM69PHGBw7JXD1J5` |
 | `mainTheorem_of_openPoints_six` | conditional on 6 open points | `GRXTXtaWuQeUkwEv8VipbKGtQCKLbyFRXkMnJbj4Atrb` |
 | `mainTheorem_of_openPoints_smooth` | conditional on 4 open points | `H4FkEdCtaGvp4KgJdSRuUgrne6F5irjTVxZvoCgRAT4R` |
-| `mainTheorem_of_openPoints_stalk` | conditional on 7 open points | `GdbWb6frPJguwSZZz78AptdousiVisQ7hLuTY7Uiy8j` |
+| `mainTheorem_of_openPoints_stalk` | conditional on 7 open points | `2ucZsgVgF8tDoHynvYbxfRxcmFs5FfbG7ieByigPirWf` |
 | `mainTheorem_of_openPoints_three` | conditional on 3 open points | `91mH8Zjh3dioPvuyGXQJneCaBtikDehmFcVmpczkp5j` |
-| `mainTheorem_of_openPoints_twist` | conditional on 9 open points | `5FL9ume7nDrhPHfDzJUBe3RssZeFsvVZUQHRXij4n2Sr` |
-| `mainTheorem_of_openPoints_twoTerm` | conditional on 4 open points | `ELQwzhMQV2wwW6gu9M2wgKGYiBwxtfvK7A6jbSUiUy4V` |
-| `mainTheorem_of_openPoints_univ` | conditional on 5 open points | `8AEYvMw33DbFeHfXN7TEQKcZWKMQJQ3jAtFThjZhPBKN` |
-| `mainTheorem_of_openPoints_zeroScheme` | conditional on 9 open points | `GyhmZA9RX3Ef3XFu9zbAz9GsM3oM8Lfu1PBgw5xfrd5z` |
+| `mainTheorem_of_openPoints_twist` | conditional on 9 open points | `3Bv2czyfBtYydRtrMTAjTwD1qmRnXa6Rvmv1GfCYGbJo` |
+| `mainTheorem_of_openPoints_twoTerm` | conditional on 4 open points | `9FjZngZ8aES3WjDmbgWp7wP7gykM4c662PqpSgYNFjhc` |
+| `mainTheorem_of_openPoints_univ` | conditional on 5 open points | `EoPM3acWpBpynSc78UTtXQJv4NBZGSLKczEhiFwvwCTV` |
+| `mainTheorem_of_openPoints_zeroScheme` | conditional on 9 open points | `94xNoRSNHCd59EKatikYwd4Te1ezZUxzuwL4nAxTEzhN` |
 | `openBaseLengthBound_of` | conditional on 3 open points | `4BD6p7jCc2Uh22sPdFNQGHxzceZZEXfcysVqQ3iSb5A1` |
 | `openCanonicalMap_of` | conditional on 2 open points | `5wG4YdVM6psze7JWNcroWWUWhVovksUSugkPpTrsBqdd` |
 | `openKLOrderChiLower_of_kunneth_le` | conditional on 2 open points | `6rby4PBTTEuGYqZ9XHQsmptjMfftopaURHhU3mvi982i` |
 | `openKLTranslations_of` | conditional on 2 open points | `8ju78iYAZ6SbbfpFZ4k1UnqfhyFABcvSNvGtQHNPRMoN` |
 | `openProp315_of` | conditional on 2 open points | `FpGCB19N3TfZ7cg22w4JAQgnxQtyEc5N9RC8uDNJWD2K` |
 | `CanSeq.TwistFam.StalkTwistRelation` | open | `DGEQZZQfuTMTqVk3sLBFkQEzpPRcuJcJDmNeFsxMid4C` |
-| `OpenBNStratumFamily` | open | `5wLzaAmHmpRmbXCJBKDLKmj9BYiT8qFcc7zbwTQoiVtu` |
+| `OpenBNStratumFamily` | open | `AtwyHM5wiSFciPMS8a3zG6jeCmiEYtAJAHZ48xZr3AZv` |
 | `OpenBaseLengthBound` | open | `7ouUauJ27JptNaHbyFCWCvybhtAAZmTHDMuVjQr9sTtE` |
 | `OpenBaseLocus` | open | `EVjENqpQc39DAPqxEA2zRQ3EjrjAxfjPiWcABcUYEK4q` |
 | `OpenBertiniInput` | open | `4pnXyLsLPUjANzijj9XukAqq9kwDdLdEisDjmg36Lhb1` |
@@ -65,7 +65,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenCokernelPairing` | open | `BzMTs2vLJJBYAXALhFEyqyWJ1e5xY8adRwnvPVsy9EML` |
 | `OpenExistsBNFamily` | open | `51UG54oPrdAHfCfGoGWoMgBMEimrAMCcC9CCgv3rXDY8` |
 | `OpenExistsBNPieces` | open | `FNvhMZhGPJz2w4mFHdEzJw2RCqVnk3b68GxKLm6sn67A` |
-| `OpenExistsPiecesWithTangents` | open | `7fuDYV2oQJyZA885Aru7XBRx5qUnrVSzx4kbvDeMq2Zg` |
+| `OpenExistsPiecesWithTangents` | open | `RLFw7x1JSF4jxDhSgmh9M4DGKnLo6ZcBdToRLF1buBg` |
 | `OpenInfinitesimalCriterion` | open | `9Y8R3hLr8onsh9ZyAPBV2yNDgfapZLKEGnpDygvPVZtC` |
 | `OpenKLChiKernel` | open | `Dk1H6A8JC41J83WHeahQDJZajjv3MbbLtbWPCZnteSY9` |
 | `OpenKLChiKernelLe` | open | `A1poByuYb4HeGAgBKKjPCnib6EptweQaYtCKck591ioe` |
@@ -80,8 +80,8 @@ project stating it over the same definitions, the status follows from the ids al
 | `OpenPareschi18Explicit` | open | `HxVjwbkVrSGCHsY6Rx8L2U4wTo5UiYPJkxxWeqtAMnP` |
 | `OpenPareschi18Normal` | open | `547Nj43iEBVMtr32wtyPGL7Jw9h3PG35sDMrcQPfQ3gC` |
 | `OpenPareschi18NormalSpan` | open | `Aws1KPSorAXzPN8fTFwEvaQDxfj3dyzw8mUNd72w2cof` |
-| `OpenPiecesUniversal` | open | `2uPyymwmFUsz5z1z8BGkVYExjBn4VJWpQcPS48uRBAC4` |
-| `OpenPiecesWithTangentBounds` | open | `3c972KGpTE1VySg1g28ndac5TEEgih1hFStNPtKzGcQa` |
+| `OpenPiecesUniversal` | open | `87tSCezcXVxy9iKSQ2YpLePKjufxfwMKzN8MypgCcm57` |
+| `OpenPiecesWithTangentBounds` | open | `HVR8P4Ehtm3YK6P6RSaMsKrEXsnT57GcVFC99dgTv8aE` |
 | `OpenProp314` | open | `2GhUzqMC9hYrUvetagiKXgpKKj2v67dcJbjHDcepjgjo` |
 | `OpenProp315` | open | `82rLAicrKKYC1mQ9TKAZvS4myGAKfkh9BYPZww6q5bnj` |
 | `OpenSardStep` | open | `31LR4hMeMFxaKuJj1r5tspU787iv7BQGEsn9cdBoLwmA` |
@@ -130,7 +130,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `Koszul.selfIntersection_eq_curve` | proved | `Du29uamBsjvjpXAdWUR7JkpRnbx1SrFt11nwSSrcxJb8` |
 | `LMDualAlgebra.nonempty_ker_linearEquiv_of_surjective` | proved | `4KHRvmvC5Ysw3SEeS3sXoW2xkxBt3dCC1qJs3Kw9AkNa` |
 | `LengthBoundProof.twoMembers_of` | proved | `4Nmuq6A7vRkm2X3UZ1Aig4pwkFmVDe5wE8YVAQ6fFAix` |
-| `OpenBNStratumPoincare` | proved | `EXJq8MjBFUZF3afhbkMdzT7xahkyocWTWkfwwVKuRGE2` |
+| `OpenBNStratumPoincare` | proved | `CyjiBFsqRQ8Nz2m3wEFwa995JDvoyvnaBLgjN8Gub282` |
 | `OpenBPFOpenOnStratum` | proved | `51M6AazU83jVyyJNz5oc6T8ETFp4biqETdUoYPzsDL4r` |
 | `OpenBasePointsClosed` | proved | `sqi6N5j4zEoAUDrvSuZzHdmX1b8m6MKriDVzChrQNPq` |
 | `OpenBogomolovSemistable` | proved | `HUqL5fQXrazqWaDEbMgaW1nMCJq7bDEqaVDXSUAuFJv4` |
@@ -169,7 +169,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `Sard.ZeroSchemeClosedFibre` | proved | `XmqUDNLsR4L3FB4UpDTSKeoeBehTE9Y8mkkMJ4sFEfm` |
 | `Sard.corollary19_of_decomposed` | conditional on 1 open points | `BihcXSPfhdYpkpSQPBeDiZNnSHoHxRkrcsqwC255aVNK` |
 | `Sard.epsSequence` | proved | `8zoAt1kGWhPAo99HQKYCDAic8npVXwKHobRV4zENQCuC` |
-| `Sard.existsBNPieces_of` | proved | `HiESWVqjYzeMi7s1T6pskpzcHQRSEaTRwe4CfdvnkedX` |
+| `Sard.existsBNPieces_of` | proved | `4ieaDiayKsRnHVgCtgobKD2fnswm4zUADFJXZNJ3Luze` |
 | `Sard.fibreH0EqH0` | proved | `7mJGCtm2zKVz6FyM1UkG4ic3QYNYiEx28neEy6b5juEs` |
 | [Lemma 1.10 and the infinitesimal criterion](Results#l110) | proved | `97vuBTuhpmgSeUoCJFZNL2gu1XFxLggHNJq11uZZp5ob` |
 | `Sard.h0TwoTermComplex_of` | proved | `6pDxc7As6ZcU2dtg96Fch1gEJjqJGFR8uRGhHu4iSW2v` |
@@ -265,20 +265,20 @@ project stating it over the same definitions, the status follows from the ids al
 | `mainTheorem_of_59` | conditional on 2 open points | `D9oxRdsfPCMjWBhgqFqB5NGmDUzFe7WcqsGaRzwuPGH5` |
 | `mainTheorem_of_60` | conditional on 2 open points | `C9rctAq1gRpSPH6GR4i7Wst72QbYyXnZ7pzZuy76A3Ek` |
 | `mainTheorem_of_61` | conditional on 2 open points | `85niyiRJy4cS7AU2R1XrrMQyHH8GtyAYE4ARe72WRRoP` |
-| `mainTheorem_of_62` | conditional on 1 open points | `Ekm7zXQsro8Rd43yCSacWsbk9yfAU4gqNZgB7cdgSQWP` |
-| `mainTheorem_of_63` | conditional on 1 open points | `41mJUzZcxDgRCLgHiomZHbBrpWFEFUHxdTdGArRhotEj` |
-| `mainTheorem_of_64` | conditional on 1 open points | `5KY4FbYFdk8orSLcMEa4BtAdsVCsMzgfkGbyQsCAShm8` |
+| `mainTheorem_of_62` | conditional on 1 open points | `9UCtPZwtHjeas5CsX9VfGmAL7MmjF48UFmWJcj4cthQL` |
+| `mainTheorem_of_63` | conditional on 1 open points | `3UssrGvwXSYXDC61BuXpJBxNhLjip8j6hYaQJhmLNmVS` |
+| `mainTheorem_of_64` | conditional on 1 open points | `2J45j7Q1nydgo2GKN3s7JDZsuQp8ihYw4LsAcDnieVhh` |
 | `mainTheorem_of_openPoints` | conditional on 2 open points | `GxiEpQM5piuG4jHYP1DQwHT9X9FUsz6bBkjdZu1U5q2q` |
 | `mainTheorem_of_openPoints_dualPetriVan` | conditional on 3 open points | `2x6wva7P9HN7WV2bJo3yjV2ijXmEeWt529fAqk4fF2vD` |
 | `mainTheorem_of_openPoints_klStalk` | conditional on 3 open points | `AZp8mctTh7VV7jwH46V59wetRAD7vfdVWLJ5dWRz6Kvn` |
-| `mainTheorem_of_openPoints_split` | conditional on 3 open points | `36PAQTcafirzDtaufoNyyKy1GwBeSTvP68FDzkWGYJom` |
-| `mainTheorem_of_openPoints_strata` | conditional on 3 open points | `E5NmzfrEWZWWFaAEkYT9xzphhZfWh4rN4rXrx1Zb3qfo` |
+| `mainTheorem_of_openPoints_split` | conditional on 3 open points | `Gdct95bhDPaqZGj8LrERFhDwWZGQV1yfBuWU36BrKamL` |
+| `mainTheorem_of_openPoints_strata` | conditional on 3 open points | `HhWLr76DChDDP2sarj7CJN8kpAbd8mjY7fUYR6YX2Dek` |
 | `mainTheorem_of_petriClosed` | conditional on 1 open points | `3XxWTS7jo5djeUwvNjgG29df8o7TJMYmboCitnrR7fCF` |
 | [Injective endomorphisms](Results#r-monoend) | proved | `5F7mkdKhmPS868NCS6fkFyFXXRKBKe9VfUmoyLovqVJe` |
 | [The zero section is not a curve](Notes-on-the-thesis#zero) | proved | `5vj85smGtFxCdfoxvNGvQQEuHApZDXLa5r4HCEDEzxZR` |
-| [Brill–Noether strata over $`L`$ (reduced)](Named-statements#strata) | proved | `AEj5HUtYDgnGcx1kC3c9kqM79w3RziZnYDwTE6sqSoPj` |
-| `openBNStratumPoincare_of_petri` | conditional on 1 open points | `7qdpgh6QNuPmWgnpXnXs8QcU9LsNh9ydkUdjaszKH8Wf` |
-| `openBNStratumPoincare_of_split` | conditional on 2 open points | `3MkigfUU6HJfh6ARNqm4HrEajPyV2gpQw9R1NJdR38iZ` |
+| [Brill–Noether strata over $`L`$ (reduced)](Named-statements#strata) | proved | `9MHuBCfhPwwNf8eWbkqTeSnJjcGdsZJLgqpQQkqwJbP` |
+| `openBNStratumPoincare_of_petri` | conditional on 1 open points | `5aMGpAixFdwEjfoCiU4NutAmAGr6XnqBfY9zvXKVydys` |
+| `openBNStratumPoincare_of_split` | conditional on 2 open points | `APcknS6ttFpXRTQMuPD9U62era5w41NQdwsQnCiWv4uu` |
 | [The Brill–Noether strata over $`L`$](Results#sard) | proved | `DgZ1quYaRKezpVsVuHJefJgN8rZYrA6ucx74TqMNfLBg` |
 | `openBasePointsClosed` | proved | `6b8eUxMBZXQ1nNK93EaHk61WRqMxTQtqy6pp2t7hjsbM` |
 | `openBogomolovSemistable` | proved | `G3NppNFGVytXPUuJ19PUGjJJEHbv5joAL5p121AWjoMV` |
@@ -321,7 +321,7 @@ project stating it over the same definitions, the status follows from the ids al
 | `openPareschi18Split_of_vanishing` | conditional on 1 open points | `By5Nv2RFXXyKiR5f9XS8ajsvafnFm541Ji2zmDD2DJM6` |
 | [Prop. 1.8 [Pareschi]](Results#par18) | proved | `7dvwNotjczT1gDeLnzxeZwgo5Nc86gJK768NBEd4c3v9` |
 | [The Brill–Noether strata over $`L`$](Results#sard) | proved | `5NvLJNPZEu783q5mmb4yKVcxqBpmg43AWx5jbXzHxBnA` |
-| [The Brill–Noether strata over $`L`$](Results#sard) | proved | `6osKdUf3yZWQ16zyawFX5iUQfKE2ihZ6WwUC5ZMxwtJE` |
+| [The Brill–Noether strata over $`L`$](Results#sard) | proved | `B75gaiMyfw8t6W1V2DdrCqsKSU8DBU4H5azvUSLg3BuT` |
 | [The Brill–Noether strata over $`L`$](Results#sard) | proved | `5xkTtUbLPYXL8mnZBcoBBDvAYhiS6ZUC38TMfrjWFDNq` |
 | [The group $`K(L)`$](Results#kl) | proved | `49at9FkL4hrStWKP5J9kKfmc8UssNa8BnF6LF6nY2Aj5` |
 | `openTwistFamily` | proved | `CNiRg6rYWoDFuxL7yprxi6TZUSKba2hieUtyuBVxX6Bw` |
@@ -361,4 +361,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@6b538a2e](https://github.com/marcellop71/AbelianPetri/tree/6b538a2e3977f6ad30a7fad7f6fccf3a6a7f3d94) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@1edbe7a4](https://github.com/marcellop71/AbelianPetri/tree/1edbe7a432570ac62d489bb7a33d574bbee79396) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
