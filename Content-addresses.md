@@ -361,4 +361,4 @@ project stating it over the same definitions, the status follows from the ids al
 | [Counting homomorphisms (§3)](Results#count) | definition | `HzfrwGYzeNJPyMe9UDUQwKvhgUw54mYGuoghAym5m7Fy` |
 
 ---
-*Generated from [AbelianPetri@b4b2cac5](https://github.com/marcellop71/AbelianPetri/tree/b4b2cac58cd17a578402ad0ebc308a1bf83e571b) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@e0e33161](https://github.com/marcellop71/AbelianPetri/tree/e0e33161e64ad2b0416390bda6529dbeea68478a) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
