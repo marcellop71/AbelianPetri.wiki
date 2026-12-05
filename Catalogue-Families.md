@@ -224,4 +224,4 @@ $`\mathrm{Ext}^1(R/(f), R) \cong R/(f)`$ read on a presentation.
   Status: proved.
 
 ---
-*Generated from [AbelianPetri@75aceb58](https://github.com/marcellop71/AbelianPetri/tree/75aceb58f4ad06dfdc318042230a5ee0aaaa3122) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@de7450dc](https://github.com/marcellop71/AbelianPetri/tree/de7450dc9aa2d069084cf916a0b4b2b79adb1b22) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
