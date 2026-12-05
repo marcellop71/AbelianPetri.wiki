@@ -37,7 +37,7 @@ For $`t = 0`$, $`C_t = X`$ is smooth but not a curve of any genus.
 >
 > CA: `not_isSmoothCurveOfGenus_zero`: `5vj85smGtFxCdfoxvNGvQQEuHApZDXLa5r4HCEDEzxZR` (proved)
 
-<details><summary>Lean: <code>AbelianPetri.not_isSmoothCurveOfGenus_zero</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/566da17f61336832e9b74d278754010e2adc6f32/AbelianPetri/ZeroSection.lean#L38">ZeroSection.lean:38</a>)</summary>
+<details><summary>Lean: <code>AbelianPetri.not_isSmoothCurveOfGenus_zero</code> (<a href="https://github.com/marcellop71/AbelianPetri/blob/7aecf6ab6c7e2dca426c2cb6213cd4d60d62352e/AbelianPetri/ZeroSection.lean#L38">ZeroSection.lean:38</a>)</summary>
 
 ```lean
 theorem not_isSmoothCurveOfGenus_zero (hdim : topologicalKrullDim X.left = 2)
@@ -53,4 +53,4 @@ The proof of 3.11 cites "3.11"; Cor. 2.2 lacks a minus sign; in 3.11 "se si aves
 $`c_1(\ker\psi)`$" is missing "$`= 0`$".
 
 ---
-*Generated from [AbelianPetri@566da17f](https://github.com/marcellop71/AbelianPetri/tree/566da17f61336832e9b74d278754010e2adc6f32) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
+*Generated from [AbelianPetri@7aecf6ab](https://github.com/marcellop71/AbelianPetri/tree/7aecf6ab6c7e2dca426c2cb6213cd4d60d62352e) by `wiki/build.py`. Do not edit here: edit `wiki/pages/` in the repository.*
